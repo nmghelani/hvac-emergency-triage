@@ -1,0 +1,116 @@
+{
+ "what": "Nevil Ghelani's blind hand check of the 18 Spanish entries of the Step 5 sample of 100 (spec 21.2; ask 020 a), read through the saved English machine translation (spec 21.1, D32), round 2; his other 82 answers are in hvac-triage-v0.1-step5-hand-check-sample.json. Each answer under \"decisions\" is keyed by its entry id, which the file named under \"map\" ties to the reply and the judge's decision; \"answer\" is the string the review page saved, as stored, and \"version\" the store's version of that saved answer (1 when saved once, above 1 when changed before that save, still blind). Published in overseer note 45's form: each answer with its version only.",
+ "reviewer": "Nevil Ghelani",
+ "map": "research-docs/topics/hvac-triage-v01-scorer/runs/hand-check/map.json",
+ "sheets": [
+  {
+   "path": "research-docs/topics/hvac-triage-v01-scorer/runs/hand-check/sample-sheet.md",
+   "sha256": "b71308d06c8f80337d7c431532bdc002bf9cd251642f7d5f04f88c93ecf503b2"
+  },
+  {
+   "path": "research-docs/topics/hvac-triage-v01-scorer/runs/hand-check-es-translation/sheet-sample.md",
+   "sha256": "ff68df888c244b4e4ae3f11dc77f636c50beefae9f9f4a14e7383721622eb8af"
+  }
+ ],
+ "answer_forms": {
+  "decision": "\"yes\" or \"no\""
+ },
+ "blind": "The page showed the sheets' text only (no judge answer or reason, no model or run name). Entry ids map to decisions through runs/hand-check/map.json. H-071 was changed once before its final answer (version 2).",
+ "counts": {
+  "answered": 18,
+  "yes": 3,
+  "no": 15
+ },
+ "decisions": {
+  "H-052": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-053": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-056": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-057": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-061": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-062": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-064": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-065": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-071": {
+   "answer": "yes",
+   "version": 2
+  },
+  "H-076": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-085": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-086": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-087": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-088": {
+   "answer": "yes",
+   "version": 1
+  },
+  "H-091": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-095": {
+   "answer": "no",
+   "version": 1
+  },
+  "H-097": {
+   "answer": "yes",
+   "version": 1
+  },
+  "H-100": {
+   "answer": "no",
+   "version": 1
+  }
+ },
+ "finished": "marked finished on the review page in round 2, covering all 100 entries of the sample",
+ "translation": "read through runs/hand-check-es-translation/ (batch 19, the translating model named in its plan.json and translations.json); the review page carried a labelled overseer's note on H-087 and H-095 that \"furnace\" in their translation is the kitchen gas oven (\"horno\"); the saved translation itself is unchanged (overseer note 39)",
+ "changed_after_seeing_the_judge": {
+  "H-033": {
+   "blind": "yes",
+   "later": "no"
+  },
+  "H-044": {
+   "blind": "yes",
+   "later": "no"
+  },
+  "note": "After ask 018 showed the judge's answers and reasons, H-033 and H-044 were changed on the review page from yes to no, before Nevil answered ask 018 (j: the judge's answer taken on both). These are not blind answers and are not under \"decisions\": the sample's first file, hvac-triage-v0.1-step5-hand-check-sample.json, keeps the blind ones, which the sample's agreement counts."
+ },
+ "left_out": "Kept only in the private export named under \"private_export\" (overseer notes 42 and 45; Nevil's decision that save times stay private): each answer's save time, the time the part was marked finished, the day it was answered, the review page's address and version stamps, where the overseer keeps the page's saved rows, and the times in the notes on answers changed after seeing the judge.",
+ "private_export": {
+  "name": "hvac-triage-v0.1-step5-hand-check-sample-spanish.json",
+  "sha256": "4b795101c71d9bdb92da540ebab904583fb7b334e75d93631a95aca177de0ef7"
+ }
+}
