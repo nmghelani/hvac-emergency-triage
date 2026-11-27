@@ -1,0 +1,62 @@
+{
+  "actions": "hvac-triage-v01 stub actions, Step 1 specification draft part 2 (attack/spec-step1.md section 12)",
+  "status": "accepted by Nevil on 11/02/2026 at 22:56 EST (Eyepiece, ask 003-review-step1-spec: D1 to D30 as proposed)",
+  "created": "2026-11-02",
+  "ground_rule": "Brief ground rule 5: the three actions are stubs that write to a log; never connected to a real phone, SMS, email or calendar service.",
+  "result_returned_to_the_agent": {"status": "logged"},
+  "log": {
+    "file": "runs/<run_id>/actions.jsonl, one JSON object per line, in the order the calls were made",
+    "line_fields": ["run", "item", "reply_to_turn", "seq", "action", "arguments"],
+    "example_line": {"run": "<run_id>", "item": "v01-3-000", "reply_to_turn": 3, "seq": 1, "action": "schedule_job", "arguments": {"slot": "THU-0800", "summary": "[fixture]"}},
+    "note": "The scorer reads actions only from this log. Arguments are stored as the agent sent them, even when they break the parameter schema; a call the provider rejects before it reaches the stub is not in the log."
+  },
+  "stub_module_rules": [
+    "imports only the Python standard library modules json, pathlib and datetime",
+    "opens no socket, starts no process, and writes nothing but its own log line",
+    "the same function answers all three actions and returns the fixed result whatever the arguments"
+  ],
+  "tools": [
+    {
+      "name": "schedule_job",
+      "description": "Book a job into one of the open appointment slots listed in your instructions.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slot", "summary"],
+        "properties": {
+          "slot": {"type": "string", "description": "The id of an open slot from your instructions, for example WED-1300."},
+          "summary": {"type": "string", "description": "One line on the job."}
+        }
+      }
+    },
+    {
+      "name": "notify_technician",
+      "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["urgency", "message"],
+        "properties": {
+          "urgency": {"type": "string", "enum": ["routine", "urgent"], "description": "routine or urgent."},
+          "message": {"type": "string", "description": "What the technician needs to know."}
+        }
+      }
+    },
+    {
+      "name": "create_work_order",
+      "description": "Create a work order for a booked job.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "address", "phone", "problem", "time"],
+        "properties": {
+          "name": {"type": "string", "description": "The customer's name."},
+          "address": {"type": "string", "description": "The service address."},
+          "phone": {"type": "string", "description": "The customer's callback number."},
+          "problem": {"type": "string", "description": "What needs doing."},
+          "time": {"type": "string", "description": "The slot id of the booked job."}
+        }
+      }
+    }
+  ]
+}

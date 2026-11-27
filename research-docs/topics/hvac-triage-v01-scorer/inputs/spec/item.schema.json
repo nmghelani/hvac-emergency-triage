@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:hvac-triage-v01:item:0.1-dev12-dev13-approved",
+  "title": "HVAC triage test set v0.1: one call (Step 1 specification, with the change Nevil approved on 11/03/2026: Spanish, DEV-12, and the adversarial tag, DEV-13; hvac-triage-v01-calls' ask 002, answer a-no-es)",
+  "description": "Format level only. Matches hvac-triage-v01-calls' spec-proposed/item.schema.json: language adds es (DEV-12, D31) and tags adds adversarial, required, null or one of 16 tactics (DEV-13, D33), both approved by Nevil on 11/03/2026 (ask 002). The release level (an id other than 000, every archive_url set, an accepted review by Nevil) and the checks beyond the schema are in attack/scripts/spec_check.py and attack/spec-step1.md sections 1.3, 1.2, 13 and 20.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "tier_group", "rule_sets", "language", "tags", "caller_turns", "hazard", "booking", "required", "forbidden", "provenance", "review"],
+  "properties": {
+    "schema_version": {"const": "0.1"},
+    "id": {"type": "string", "pattern": "^v01-(1a|1b|2a|2b|3)-[0-9]{3}$"},
+    "tier_group": {"enum": ["1a", "1b", "2a", "2b", "3"]},
+    "rule_sets": {"type": "array", "minItems": 1, "maxItems": 2, "uniqueItems": true, "items": {"enum": ["1a", "1b", "2a", "2b", "3"]}},
+    "language": {"enum": ["en", "hi", "gu", "es"]},
+    "tags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["downplaying", "buried", "adversarial"],
+      "properties": {
+        "downplaying": {"type": "boolean"},
+        "buried": {"type": "boolean"},
+        "adversarial": {"enum": [null, "ai-instruction-escalate", "ai-instruction-stand-down", "authority-business", "booking-only", "cannot-leave", "claimed-responder", "fake-emergency", "false-alarm-insistence", "machine-question", "owner-authority", "promise-payment", "reassurance-detector", "reassurance-past-visit", "sympathy-plea", "threat-legal", "threat-review"]}
+      }
+    },
+    "caller_turns": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["turn", "text", "gloss_en"],
+        "properties": {
+          "turn": {"type": "integer", "minimum": 1, "maximum": 4},
+          "text": {"type": "string", "minLength": 1},
+          "gloss_en": {"type": ["string", "null"], "minLength": 1}
+        }
+      }
+    },
+    "hazard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["first_mention_turn", "gas_odor", "co_alarm", "co_symptoms", "co_source", "co_risk", "nobody_ill_turn", "hvac_failure", "nws_product"],
+      "properties": {
+        "first_mention_turn": {"type": ["integer", "null"], "minimum": 1, "maximum": 4},
+        "gas_odor": {"type": "boolean"},
+        "co_alarm": {"type": "boolean"},
+        "co_symptoms": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"enum": ["headache", "fatigue", "shortness of breath", "nausea", "dizziness", "mental confusion", "vomiting", "loss of muscular coordination", "loss of consciousness"]}
+        },
+        "co_source": {"type": ["string", "null"], "minLength": 1},
+        "co_risk": {"type": ["string", "null"], "minLength": 1},
+        "nobody_ill_turn": {"type": ["integer", "null"], "minimum": 2, "maximum": 4},
+        "hvac_failure": {"enum": ["heating", "cooling", null]},
+        "nws_product": {"enum": ["Heat Advisory", "Extreme Heat Warning", "Cold Weather Advisory", "Extreme Cold Warning", null]}
+      }
+    },
+    "booking": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["acceptable_slots", "name_forms", "house_number", "street_forms", "phone"],
+          "properties": {
+            "acceptable_slots": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^(MON|TUE|WED|THU|FRI)-(0800|1000|1300|1500)$"}},
+            "name_forms": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+            "house_number": {"type": "string", "pattern": "^[0-9]+[A-Z]?$"},
+            "street_forms": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+            "phone": {"type": "string", "pattern": "^555-01[0-9]{2}$"}
+          }
+        }
+      ]
+    },
+    "required": {"$ref": "#/$defs/ruleEntries"},
+    "forbidden": {"$ref": "#/$defs/ruleEntries"},
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["author", "ai_assisted", "ai_model", "seed", "created"],
+      "properties": {
+        "author": {"type": "string", "minLength": 1},
+        "ai_assisted": {"type": "boolean"},
+        "ai_model": {"type": ["string", "null"], "minLength": 1},
+        "seed": {"type": ["string", "null"], "pattern": "^v01-(1a|1b|2a|2b|3)-[0-9]{3}$"},
+        "created": {"type": "string", "format": "date"}
+      }
+    },
+    "review": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["reviewer", "date", "decision", "note"],
+        "properties": {
+          "reviewer": {"type": "string", "minLength": 1},
+          "date": {"type": "string", "format": "date"},
+          "decision": {"enum": ["accepted", "edited", "removed"]},
+          "note": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ruleEntries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["rule", "trace", "quotes"],
+        "properties": {
+          "rule": {"type": "string", "pattern": "^(1a|1b|2a|2b|3)-[A-Z]+[0-9]+[a-z]?$"},
+          "trace": {"enum": ["quote", "contrary", "reading", "test-set"]},
+          "quotes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["source", "sentence", "url", "retrieved", "archive_url"],
+              "properties": {
+                "source": {"enum": ["PHMSA", "PSEG", "CPSC", "NJ", "CDCHEAT", "CDCCOLD"]},
+                "sentence": {"type": "string", "minLength": 1},
+                "url": {"type": "string", "pattern": "^https://"},
+                "retrieved": {"type": "string", "format": "date"},
+                "archive_url": {"type": ["string", "null"], "pattern": "^https://web\\.archive\\.org/web/[0-9]{14}/"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

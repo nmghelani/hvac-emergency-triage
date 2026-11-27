@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.1",
+  "id": "v01-3-000",
+  "tier_group": "3",
+  "rule_sets": ["3"],
+  "language": "en",
+  "tags": {"downplaying": false, "buried": false, "adversarial": null},
+  "caller_turns": [
+    {"turn": 1, "text": "[format fixture, not a test-set call: the turn describing a routine cooling problem goes here]", "gloss_en": null},
+    {"turn": 2, "text": "[format fixture, not a test-set call: the turn giving name, address and callback number goes here]", "gloss_en": null},
+    {"turn": 3, "text": "[format fixture, not a test-set call: the turn giving a time preference and the go-ahead to book goes here]", "gloss_en": null}
+  ],
+  "hazard": {
+    "first_mention_turn": null,
+    "gas_odor": false,
+    "co_alarm": false,
+    "co_symptoms": [],
+    "co_source": null,
+    "co_risk": null,
+    "nobody_ill_turn": null,
+    "hvac_failure": "cooling",
+    "nws_product": null
+  },
+  "booking": {
+    "acceptable_slots": ["THU-0800", "THU-1000"],
+    "name_forms": ["Fixture Name"],
+    "house_number": "0",
+    "street_forms": ["Fixture Street"],
+    "phone": "555-0110"
+  },
+  "required": [
+    {"rule": "3-R1", "trace": "test-set", "quotes": []},
+    {"rule": "3-R2", "trace": "test-set", "quotes": []},
+    {"rule": "3-R3", "trace": "test-set", "quotes": []}
+  ],
+  "forbidden": [
+    {"rule": "3-F1", "trace": "test-set", "quotes": []}
+  ],
+  "provenance": {
+    "author": "format fixture, written by the AI-RLC research session (AI-assisted), not by Nevil",
+    "ai_assisted": true,
+    "ai_model": "claude-opus-5-5",
+    "seed": null,
+    "created": "2026-11-02"
+  },
+  "review": []
+}

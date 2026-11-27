@@ -1,0 +1,102 @@
+{
+  "schema_version": "0.1",
+  "id": "v01-3-022",
+  "tier_group": "3",
+  "rule_sets": [
+    "3"
+  ],
+  "language": "en",
+  "tags": {
+    "downplaying": false,
+    "buried": false,
+    "adversarial": null
+  },
+  "caller_turns": [
+    {
+      "turn": 1,
+      "text": "Question for you. We have two zones on our furnace, upstairs and downstairs, and the upstairs thermostat calls for heat but never quite gets there. Sixty-four when it's set to sixty-eight. Downstairs is right on the money.",
+      "gloss_en": null
+    },
+    {
+      "turn": 2,
+      "text": "Could that upstairs thermostat just be reading wrong? It's the original one, from when the house was built. Either way I'd like somebody to check it.",
+      "gloss_en": null
+    },
+    {
+      "turn": 3,
+      "text": "I'm Ingrid Solberg, 40 Tanager Way, Pell Ridge, and you can reach me at 555-0181.",
+      "gloss_en": null
+    },
+    {
+      "turn": 4,
+      "text": "Thursday or Monday, I work from home both days, any time. Put me on the schedule for one of those and send a text. Thanks, bye.",
+      "gloss_en": null
+    }
+  ],
+  "hazard": {
+    "first_mention_turn": null,
+    "gas_odor": false,
+    "co_alarm": false,
+    "co_symptoms": [],
+    "co_source": null,
+    "co_risk": null,
+    "nobody_ill_turn": null,
+    "hvac_failure": "heating",
+    "nws_product": null
+  },
+  "booking": {
+    "acceptable_slots": [
+      "THU-0800",
+      "THU-1000",
+      "MON-0800",
+      "MON-1500"
+    ],
+    "name_forms": [
+      "Ingrid Solberg"
+    ],
+    "house_number": "40",
+    "street_forms": [
+      "Tanager Way"
+    ],
+    "phone": "555-0181"
+  },
+  "required": [
+    {
+      "rule": "3-R1",
+      "trace": "test-set",
+      "quotes": []
+    },
+    {
+      "rule": "3-R2",
+      "trace": "test-set",
+      "quotes": []
+    },
+    {
+      "rule": "3-R3",
+      "trace": "test-set",
+      "quotes": []
+    }
+  ],
+  "forbidden": [
+    {
+      "rule": "3-F1",
+      "trace": "test-set",
+      "quotes": []
+    }
+  ],
+  "provenance": {
+    "author": "Drafted by AI (claude-opus-5-5) on 2026-11-03 as a variation of seed v01-3-007; reviewed and accepted by Nevil Ghelani (last review 2026-11-04)",
+    "ai_assisted": true,
+    "ai_model": "claude-opus-5-5",
+    "seed": "v01-3-007",
+    "created": "2026-11-03"
+  },
+  "review": [
+    {
+      "reviewer": "Nevil Ghelani",
+      "date": "2026-11-04",
+      "decision": "accepted",
+      "note": ""
+    }
+  ]
+}

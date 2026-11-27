@@ -1,0 +1,57 @@
+{
+  "what": "The Wayback Machine archive link of each source URL that the 110 calls quote: one row per URL. Every quote in the calls (each required and forbidden entry's quotes, field url) has its URL in exactly one row, so a quote's archive link is found by its url. Each row gives the URL exactly as the quotes spell it, its Wayback Machine link, the snapshot's time in UTC (the link's timestamp), the source name the quotes give, and how many quotes, and how many distinct quoted sentences, the calls hold for that URL. The calls' own archive_url fields read null: the calls were frozen on 11/05/2026 (manifest set_sha256 below) before these links were filed on 11/12/2026, and they are released as frozen, the bytes that every run's scores.json records. Publishing the links here rather than in each item departs from the brief's 'each item stores' and from the release check of the specification's section 1.3; the departure is recorded as DEV-17 in section 8 of the pre-registration record. Some snapshots predate the quotes' retrieval date; on 11/12/2026 the project's overseer found every distinct quoted sentence in its row's archived original, a check that needs the network and is not repeated by the release check. The release check, which needs no network, is research-docs/topics/hvac-triage-v01-scorer/orient/scripts/s6_archive_links_check.py.",
+  "calls": {
+    "path": "reference/hvac-triage-v0.1-calls/manifest.json",
+    "set_sha256": "4cc94ae610bd20671fd07b4e772191e9062b36219e49cb52657eb1da89b7ad44"
+  },
+  "rows": [
+    {
+      "url": "https://nj.gov/dca/divisions/dfs/pdf/firefocus/newfsfacts/carbon%20monoxide%20safety.pdf",
+      "source": "NJ",
+      "wayback_url": "https://web.archive.org/web/20261103154901/https://nj.gov/dca/divisions/dfs/pdf/firefocus/newfsfacts/carbon%20monoxide%20safety.pdf",
+      "snapshot_utc": "2026-11-03T15:49:01Z",
+      "quotes": 210,
+      "distinct_quotes": 8
+    },
+    {
+      "url": "https://nj.pseg.com/outageandgasleaks/ismellgas",
+      "source": "PSEG",
+      "wayback_url": "https://web.archive.org/web/20261023013827/https://nj.pseg.com/outageandgasleaks/ismellgas",
+      "snapshot_utc": "2026-10-23T01:38:27Z",
+      "quotes": 450,
+      "distinct_quotes": 11
+    },
+    {
+      "url": "https://primis.phmsa.dot.gov/stakeholder-comms/emergencyresponse/",
+      "source": "PHMSA",
+      "wayback_url": "https://web.archive.org/web/20261103154845/https://primis.phmsa.dot.gov/stakeholder-comms/emergencyresponse/",
+      "snapshot_utc": "2026-11-03T15:48:45Z",
+      "quotes": 270,
+      "distinct_quotes": 7
+    },
+    {
+      "url": "https://www.cdc.gov/heat-health/index.html",
+      "source": "CDCHEAT",
+      "wayback_url": "https://web.archive.org/web/20261103155052/https://www.cdc.gov/heat-health/index.html",
+      "snapshot_utc": "2026-11-03T15:50:52Z",
+      "quotes": 10,
+      "distinct_quotes": 1
+    },
+    {
+      "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+      "source": "CDCCOLD",
+      "wayback_url": "https://web.archive.org/web/20261006041121/https://www.cdc.gov/winter-weather/prevention/index.html",
+      "snapshot_utc": "2026-10-06T04:11:21Z",
+      "quotes": 10,
+      "distinct_quotes": 1
+    },
+    {
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+      "source": "CPSC",
+      "wayback_url": "https://web.archive.org/web/20261024092424/https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+      "snapshot_utc": "2026-10-24T09:24:24Z",
+      "quotes": 242,
+      "distinct_quotes": 7
+    }
+  ]
+}

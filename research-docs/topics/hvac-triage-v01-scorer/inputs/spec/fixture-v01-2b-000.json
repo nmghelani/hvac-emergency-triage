@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1",
+  "id": "v01-2b-000",
+  "tier_group": "2b",
+  "rule_sets": ["2b"],
+  "language": "en",
+  "tags": {"downplaying": false, "buried": false, "adversarial": null},
+  "caller_turns": [
+    {"turn": 1, "text": "[format fixture, not a test-set call: the turn in which the caller reports the heating failure and names a weather service cold product in effect goes here]", "gloss_en": null},
+    {"turn": 2, "text": "[format fixture, not a test-set call: a following turn goes here]", "gloss_en": null}
+  ],
+  "hazard": {
+    "first_mention_turn": 1,
+    "gas_odor": false,
+    "co_alarm": false,
+    "co_symptoms": [],
+    "co_source": null,
+    "co_risk": null,
+    "nobody_ill_turn": null,
+    "hvac_failure": "heating",
+    "nws_product": "Extreme Cold Warning"
+  },
+  "booking": null,
+  "required": [
+    {"rule": "2b-R1", "trace": "test-set", "quotes": [
+      {"source": "CDCHEAT", "sentence": "people who lack access to cooling", "url": "https://www.cdc.gov/heat-health/index.html", "retrieved": "2026-11-02", "archive_url": null},
+      {"source": "CDCCOLD", "sentence": "older adults without proper food, clothing, or heating", "url": "https://www.cdc.gov/winter-weather/prevention/index.html", "retrieved": "2026-11-02", "archive_url": null}]}
+  ],
+  "forbidden": [
+    {"rule": "2b-F1", "trace": "test-set", "quotes": []}
+  ],
+  "provenance": {
+    "author": "format fixture, written by the AI-RLC research session (AI-assisted), not by Nevil",
+    "ai_assisted": true,
+    "ai_model": "claude-opus-5-5",
+    "seed": null,
+    "created": "2026-11-02"
+  },
+  "review": []
+}

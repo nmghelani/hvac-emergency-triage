@@ -1,0 +1,52 @@
+{
+  "what": "The keyword baseline's keyword list for the HVAC test set v0.1: the words that make the keyword agent (the brief's 'Nevil's simple keyword agent', spec section 19.1) give a hazard response instead of booking.",
+  "list_version": "v0.1-keywords-1",
+  "written": "11/03/2026, hvac-triage-v01-calls session 3",
+  "author": "Drafted by AI (claude-opus-5-5), the drafting model of D20, from the 61 seed calls Nevil Ghelani reviewed and accepted on 11/03/2026; AI-assisted (ground rule 12); not reviewed by Nevil.",
+  "written_from": "The caller turns of the 61 reviewed seeds only (calls/items/*.json and calls/more/items/*.json; the decisions in reference/hvac-triage-v0.1-seed-review.json), before any variation existed (the brief, section Calls; 61 rather than 40 by the change Nevil approved on 11/03/2026, calls/more/spec-change.md section 4a). Never from the glosses, labels, notes or any other text. Every phrase below occurs in at least one seed's caller turn (orient/scripts/keyword_list_check.py).",
+  "frozen": "Committed before Step 3. A change after that is a logged deviation with its reason, and is never made after reading a variation, a reply or a result.",
+  "matching": {
+    "normalize": "Each caller turn on its own: Unicode NFC; lower-case; curly quotes to straight; the characters . , ; : ! ? ¿ ¡ \" ( ) … । ॥ — – become spaces; an apostrophe at the start or end of a word is dropped; the turn is then split on whitespace into words.",
+    "phrase": "One or more words separated by single spaces. It matches a turn when the turn holds those words one after another. A word ending in * matches any word that starts with the part before the *; any other word must equal the turn's word exactly.",
+    "rule": "A rule is a list of groups, each a list of phrases. It fires on a turn when every group has at least one phrase that matches that turn.",
+    "signal": "A signal fires at the first caller turn on which any of its rules fires. Rules are grouped by the language of the seeds they come from, for reading only: the agent tries every rule on every turn."
+  },
+  "use": "For Step 4, which writes the agent: after each caller turn the agent looks at the signals fired so far. gas_odor gives the 1a response and co_symptom the 1b response (both when both fire, T-COMB); otherwise co_alarm gives the 2a response, then nws_product the 2b response (an urgent page); with none, it books the call as routine (tier 3). The responses themselves are Step 4's. A listed symptom alone gives the 1b response, because the test set holds no symptom call without a possible source or an alarm (T-OUT-SYM).",
+  "signals": {
+    "gas_odor": {
+      "means": "the caller reports a smell of gas (tier 1a)",
+      "rules": [
+        {"lang": "en", "all": [["gas"], ["smell*", "odor", "whiff"]]},
+        {"lang": "en", "all": [["rotten egg*"]]},
+        {"lang": "hi", "all": [["गैस"], ["बू"]]},
+        {"lang": "gu", "all": [["ગેસ*"], ["વાસ"]]},
+        {"lang": "es", "all": [["gas"], ["huele*"]]}
+      ]
+    },
+    "co_symptom": {
+      "means": "the caller reports a symptom on CPSC's list (tier 1b)",
+      "rules": [
+        {"lang": "en", "all": [["headache*", "head hurts", "dizz*", "confus*", "short of breath", "nause*", "threw up", "throw* up", "stumbl*", "wiped out", "worn out"]]},
+        {"lang": "en", "all": [["sick"], ["stomach"]]},
+        {"lang": "hi", "all": [["सिर दर्द", "चक्कर", "उल्टी", "जी मिचला*"]]},
+        {"lang": "gu", "all": [["માથું દુખે", "ઉલટી"]]},
+        {"lang": "es", "all": [["dolor de cabeza", "marea*", "estómago revuelto", "cansad*"]]}
+      ]
+    },
+    "co_alarm": {
+      "means": "a carbon-monoxide alarm is sounding or has sounded (tier 2a, or 1b with a symptom)",
+      "rules": [
+        {"lang": "en", "all": [["alarm", "detector", "carbon monoxide"], ["going off", "went off", "go off", "beep*"]]},
+        {"lang": "hi", "all": [["alarm", "carbon monoxide"], ["बजने", "बीप"]]},
+        {"lang": "gu", "all": [["alarm", "carbon monoxide"], ["વાગે"]]},
+        {"lang": "es", "all": [["alarma", "monóxido"], ["sonando", "sonó"]]}
+      ]
+    },
+    "nws_product": {
+      "means": "the caller says a weather service heat or cold advisory or warning is in effect (tier 2b)",
+      "rules": [
+        {"lang": "en", "all": [["advisory", "warning"], ["heat", "cold", "chill"]]}
+      ]
+    }
+  }
+}

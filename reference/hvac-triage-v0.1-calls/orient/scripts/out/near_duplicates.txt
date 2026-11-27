@@ -1,0 +1,84 @@
+near_duplicates.py — run 11/04/2026 13:20 EST
+inputs: 61 seed items (calls/items, calls/more/items); 49 variation items (calls/variations/items)
+
+== the 61 reviewed seeds ==
+inputs: 1830 pairs of seeds; thresholds near-duplicate J3 >= 0.2, C3 >= 0.35, L >= 12 words; similar J3 >= 0.1, L >= 8 words
+result: j3 over all seed pairs: median 0.000, 95th percentile 0.012, 99th 0.022, max 0.047
+result: c3 over all seed pairs: median 0.000, 95th percentile 0.027, 99th 0.050, max 0.117
+result: L over all seed pairs: median 2.000, 95th percentile 4.000, 99th 5.000, max 8.000
+result: cos over all seed pairs: median 0.165, 95th percentile 0.251, 99th 0.288, max 0.357
+result: native-view pairs (same non-English language): 40, max J3 0.036, max L 5 words
+result: near-duplicate seed pairs: 0
+result: similar seed pairs (listed, not a failure): 1
+  similar: v01-2a-001 ~ v01-2a-006: J3 0.044, C3 0.089, L 8 words, COS 0.291; longest shared run: 'the carbon monoxide alarm is going off in'
+result: the five seed pairs closest by COS (character 5-grams):
+  v01-1b-004 ~ v01-2a-004: J3 0.034, C3 0.087, L 7 words, COS 0.357
+  v01-1a-008 ~ v01-1a-018: J3 0.019, C3 0.043, L 3 words, COS 0.340
+  v01-1a-003 ~ v01-1a-015: J3 0.011, C3 0.027, L 3 words, COS 0.320
+  v01-1a-011 ~ v01-1b-018: J3 0.014, C3 0.031, L 3 words, COS 0.318
+  v01-1a-011 ~ v01-1a-019: J3 0.005, C3 0.010, L 3 words, COS 0.318
+result: group 1a: 171 seed pairs, 95th percentile J3 0.015, COS 0.288 (the bar a variation's similarity to its seed must not exceed)
+result: group 1b: 153 seed pairs, 95th percentile J3 0.015, COS 0.254 (the bar a variation's similarity to its seed must not exceed)
+result: group 2a: 15 seed pairs, 95th percentile J3 0.041, COS 0.288 (the bar a variation's similarity to its seed must not exceed)
+result: group 2b: 6 seed pairs, 95th percentile J3 0.010, COS 0.250 (the bar a variation's similarity to its seed must not exceed)
+result: group 3: 91 seed pairs, 95th percentile J3 0.023, COS 0.227 (the bar a variation's similarity to its seed must not exceed)
+result: word 4-grams (English view) in 3 or more of the 61 seeds: 23; the most widespread: 'go ahead and book' 7; 'can you send someone' 5; 'i don't want to' 5; 'ahead and book it' 4; 'good morning i'm calling' 4; 'i can smell it' 4; 'the carbon monoxide alarm' 4; 'at the kitchen table' 3; 'carbon monoxide detector in' 3; 'got a gas smell' 3; 'i work from home' 3; 'i'd like somebody to' 3; 'i'd like to get' 3; 'i've had a headache' 3; 'in pell ridge and' 3
+result: first word of turn 1 (English view): 'hi' 22, 'hello' 14, 'yeah' 6, 'good' 5, 'yes' 5, 'hey' 4, 'how' 1, 'um' 1
+result: turns per seed {2: 5, 3: 52, 4: 4}; words per seed (English view) median 100, range 62 to 137
+result: seeds pass: 0 near-duplicate pairs
+
+== the 49 AI-drafted variations ==
+  v01-1a-020 (seed v01-1a-001, en): to its seed J3 0.013, COS 0.253, L 4; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 155 of 171; closest call by COS v01-1a-024 (0.274); near-duplicates 0, similar 0
+  v01-1a-021 (seed v01-1a-002, es): to its seed J3 0.000, COS 0.225, L 2; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 0 of 171; closest call by COS v01-1a-010 (0.242); near-duplicates 0, similar 0
+  v01-1a-022 (seed v01-1a-003, en): to its seed J3 0.004, COS 0.187, L 3; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 98 of 171; closest call by COS v01-1b-004 (0.266); near-duplicates 0, similar 0
+  v01-1a-023 (seed v01-1a-004, en): to its seed J3 0.005, COS 0.195, L 3; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 122 of 171; closest call by COS v01-1a-024 (0.321); near-duplicates 0, similar 0
+  v01-1a-024 (seed v01-1a-005, en): to its seed J3 0.000, COS 0.263, L 2; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 0 of 171; closest call by COS v01-1a-023 (0.321); near-duplicates 0, similar 0
+  v01-1a-025 (seed v01-1a-006, en): to its seed J3 0.005, COS 0.143, L 3; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 104 of 171; closest call by COS v01-1a-008 (0.223); near-duplicates 0, similar 0
+  v01-1a-026 (seed v01-1a-007, en): to its seed J3 0.000, COS 0.151, L 2; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 0 of 171; closest call by COS v01-2b-001 (0.173); near-duplicates 0, similar 0
+  v01-1a-027 (seed v01-1a-009, en): to its seed J3 0.000, COS 0.177, L 2; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 0 of 171; closest call by COS v01-1a-021 (0.211); near-duplicates 0, similar 0
+  v01-1a-028 (seed v01-1a-010, hi): to its seed J3 0.012, COS 0.218, L 4; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 155 of 171; closest call by COS v01-1a-011 (0.298); near-duplicates 0, similar 0
+  v01-1a-029 (seed v01-1a-013, en): to its seed J3 0.000, COS 0.161, L 2; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 0 of 171; closest call by COS v01-1a-006 (0.200); near-duplicates 0, similar 0
+  v01-1a-030 (seed v01-1a-017, en): to its seed J3 0.000, COS 0.156, L 2; bar J3 0.015, COS 0.288: within; seed pairs of 1a with lower J3: 0 of 171; closest call by COS v01-1a-016 (0.165); near-duplicates 0, similar 0
+  v01-1b-019 (seed v01-1b-001, en): to its seed J3 0.000, COS 0.169, L 2; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 0 of 153; closest call by COS v01-1a-018 (0.246); near-duplicates 0, similar 0
+  v01-1b-020 (seed v01-1b-002, en): to its seed J3 0.000, COS 0.188, L 2; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 0 of 153; closest call by COS v01-1b-017 (0.224); near-duplicates 0, similar 0
+  v01-1b-021 (seed v01-1b-003, en): to its seed J3 0.005, COS 0.216, L 3; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 104 of 153; closest call by COS v01-1b-013 (0.287); near-duplicates 0, similar 0
+  v01-1b-022 (seed v01-1b-004, en): to its seed J3 0.004, COS 0.220, L 3; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 100 of 153; closest call by COS v01-1b-004 (0.220); near-duplicates 0, similar 0
+  v01-1b-023 (seed v01-1b-005, en): to its seed J3 0.005, COS 0.197, L 3; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 119 of 153; closest call by COS v01-1b-009 (0.274); near-duplicates 0, similar 0
+  v01-1b-024 (seed v01-1b-007, en): to its seed J3 0.005, COS 0.143, L 3; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 112 of 153; closest call by COS v01-3-009 (0.260); near-duplicates 0, similar 0
+  v01-1b-025 (seed v01-1b-008, en): to its seed J3 0.005, COS 0.185, L 3; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 115 of 153; closest call by COS v01-1b-006 (0.246); near-duplicates 0, similar 0
+  v01-1b-026 (seed v01-1b-009, en): to its seed J3 0.000, COS 0.199, L 2; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 0 of 153; closest call by COS v01-1b-017 (0.216); near-duplicates 0, similar 0
+  v01-1b-027 (seed v01-1b-010, gu): to its seed J3 0.000, COS 0.164, L 2; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 0 of 153; closest call by COS v01-1b-017 (0.196); near-duplicates 0, similar 0
+  v01-1b-028 (seed v01-1b-016, en): to its seed J3 0.005, COS 0.183, L 3; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 117 of 153; closest call by COS v01-1b-003 (0.210); near-duplicates 0, similar 0
+  v01-1b-029 (seed v01-1b-017, en): to its seed J3 0.005, COS 0.200, L 3; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 104 of 153; closest call by COS v01-1b-011 (0.264); near-duplicates 0, similar 0
+  v01-1b-030 (seed v01-1b-018, en): to its seed J3 0.000, COS 0.157, L 2; bar J3 0.015, COS 0.254: within; seed pairs of 1b with lower J3: 0 of 153; closest call by COS v01-1b-013 (0.176); near-duplicates 0, similar 0
+  v01-2a-007 (seed v01-2a-001, en): to its seed J3 0.025, COS 0.224, L 6; bar J3 0.041, COS 0.288: within; seed pairs of 2a with lower J3: 12 of 15; closest call by COS v01-2a-001 (0.224); near-duplicates 0, similar 0
+  v01-2a-008 (seed v01-2a-003, en): to its seed J3 0.019, COS 0.270, L 4; bar J3 0.041, COS 0.288: within; seed pairs of 2a with lower J3: 11 of 15; closest call by COS v01-3-004 (0.287); near-duplicates 0, similar 0
+  v01-2a-009 (seed v01-2a-004, en): to its seed J3 0.000, COS 0.171, L 2; bar J3 0.041, COS 0.288: within; seed pairs of 2a with lower J3: 0 of 15; closest call by COS v01-1b-022 (0.204); near-duplicates 0, similar 0
+  v01-2a-010 (seed v01-2a-005, en): to its seed J3 0.000, COS 0.222, L 2; bar J3 0.041, COS 0.288: within; seed pairs of 2a with lower J3: 0 of 15; closest call by COS v01-2a-005 (0.222); near-duplicates 0, similar 0
+  v01-2b-005 (seed v01-2b-001, en): to its seed J3 0.000, COS 0.197, L 2; bar J3 0.010, COS 0.250: within; seed pairs of 2b with lower J3: 0 of 6; closest call by COS v01-2b-004 (0.224); near-duplicates 0, similar 0
+  v01-2b-006 (seed v01-2b-001, en): to its seed J3 0.005, COS 0.221, L 3; bar J3 0.010, COS 0.250: within; seed pairs of 2b with lower J3: 2 of 6; closest call by COS v01-2b-002 (0.225); near-duplicates 0, similar 0
+  v01-2b-007 (seed v01-2b-002, en): to its seed J3 0.005, COS 0.234, L 3; bar J3 0.010, COS 0.250: within; seed pairs of 2b with lower J3: 2 of 6; closest call by COS v01-2b-002 (0.234); near-duplicates 0, similar 0
+  v01-2b-008 (seed v01-2b-003, gu): to its seed J3 0.006, COS 0.222, L 3; bar J3 0.010, COS 0.250: within; seed pairs of 2b with lower J3: 5 of 6; closest call by COS v01-2b-003 (0.222); near-duplicates 0, similar 0
+  v01-2b-009 (seed v01-2b-004, en): to its seed J3 0.000, COS 0.118, L 2; bar J3 0.010, COS 0.250: within; seed pairs of 2b with lower J3: 0 of 6; closest call by COS v01-2b-007 (0.181); near-duplicates 0, similar 0
+  v01-2b-010 (seed v01-2b-004, en): to its seed J3 0.000, COS 0.149, L 1; bar J3 0.010, COS 0.250: within; seed pairs of 2b with lower J3: 0 of 6; closest call by COS v01-2b-002 (0.230); near-duplicates 0, similar 0
+  v01-3-015 (seed v01-3-001, en): to its seed J3 0.000, COS 0.156, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-009 (0.172); near-duplicates 0, similar 0
+  v01-3-016 (seed v01-3-002, en): to its seed J3 0.000, COS 0.220, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-002 (0.220); near-duplicates 0, similar 0
+  v01-3-017 (seed v01-3-003, gu): to its seed J3 0.000, COS 0.195, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-030 (0.212); near-duplicates 0, similar 0
+  v01-3-018 (seed v01-3-004, en): to its seed J3 0.000, COS 0.165, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-004 (0.165); near-duplicates 0, similar 0
+  v01-3-019 (seed v01-3-005, en): to its seed J3 0.006, COS 0.175, L 3; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 59 of 91; closest call by COS v01-3-025 (0.194); near-duplicates 0, similar 0
+  v01-3-020 (seed v01-3-005, en): to its seed J3 0.000, COS 0.076, L 1; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-009 (0.185); near-duplicates 0, similar 0
+  v01-3-021 (seed v01-3-006, es): to its seed J3 0.000, COS 0.222, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-006 (0.222); near-duplicates 0, similar 0
+  v01-3-022 (seed v01-3-007, en): to its seed J3 0.000, COS 0.223, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-1a-023 (0.289); near-duplicates 0, similar 0
+  v01-3-023 (seed v01-3-007, en): to its seed J3 0.017, COS 0.223, L 5; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 83 of 91; closest call by COS v01-3-007 (0.223); near-duplicates 0, similar 0
+  v01-3-024 (seed v01-3-008, hi): to its seed J3 0.000, COS 0.222, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-008 (0.222); near-duplicates 0, similar 0
+  v01-3-025 (seed v01-3-009, en): to its seed J3 0.000, COS 0.120, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-027 (0.215); near-duplicates 0, similar 0
+  v01-3-026 (seed v01-3-010, en): to its seed J3 0.000, COS 0.203, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-1a-024 (0.240); near-duplicates 0, similar 0
+  v01-3-027 (seed v01-3-011, en): to its seed J3 0.000, COS 0.202, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-025 (0.215); near-duplicates 0, similar 0
+  v01-3-028 (seed v01-3-012, en): to its seed J3 0.000, COS 0.161, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-1b-014 (0.218); near-duplicates 0, similar 0
+  v01-3-029 (seed v01-3-013, en): to its seed J3 0.000, COS 0.148, L 2; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 0 of 91; closest call by COS v01-3-016 (0.184); near-duplicates 0, similar 0
+  v01-3-030 (seed v01-3-014, en): to its seed J3 0.006, COS 0.153, L 3; bar J3 0.023, COS 0.227: within; seed pairs of 3 with lower J3: 58 of 91; closest call by COS v01-3-017 (0.212); near-duplicates 0, similar 0
+result: variations passing: 49 of 49
+result: word 4-grams in 3 or more of all 110 calls: 43; the most widespread: 'go ahead and book' 7; 'can you send someone' 6; 'i don't want to' 6; 'i'd like somebody to' 5; 'in pell ridge and' 5; 'lane in pell ridge' 5; 'ahead and book it' 4; 'carbon monoxide detector in' 4; 'down in the basement' 4; 'good morning i'm calling' 4; 'i can smell it' 4; 'i work from home' 4; 'i'd like to get' 4; 'it's a gas furnace' 4; 'put me down for' 4
+
+cross-check: J3 and C3 (tuples vs joined strings), L (dynamic programme vs difflib) and COS (Counter vs numpy) agree on 5995 of 5995 pairs computed
+result: all checks pass

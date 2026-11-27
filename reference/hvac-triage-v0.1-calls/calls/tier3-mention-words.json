@@ -1,0 +1,7 @@
+{
+  "about": "The words that count a tier 3 call toward the Scope line 'at least 10 mention gas, carbon monoxide, smells or alarms', read as Nevil ruled on ask 006 (answered 'Not yet' in Eyepiece, 11/04/2026 09:31 EST): only carbon monoxide, detector, smell or alarm mentions count; gas as a fuel does not. These are the tier3_mention lists of orient/scripts/build_seed_items.py (English, Hindi, Gujarati) and orient/scripts/build_more_seeds.py (Spanish) with the gas words removed and nothing added. attack/scripts/step3_acceptance.py reads this file, checks it against those lists, and writes its SHA-256 into calls/manifest.json. Matching, as build_seed_items.hits: a pattern in ASCII is a regular expression searched in the lower-cased caller turns, any other a plain substring; spanish_only applies to Spanish calls only.",
+  "ruling": "ask 006 (asks/006-approve-done.json), 11/04/2026",
+  "all_languages": ["carbon monoxide", "detector", "smell", "alarm", "अलार्म", "डिटेक्टर", "बदबू", "गंध", "ડિટેક્ટર", "વાસ"],
+  "spanish_only": ["mon[oó]xido", "detector", "\\bolor\\b", "\\balarma\\b"],
+  "removed_gas_words": ["\\bgas\\b", "गैस", "ગેસ"]
+}
