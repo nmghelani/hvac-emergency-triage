@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg4H5mATE4UmDtJiVmr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvwYKEAgTGAI4AUIIdGhpbmtpbmcSDIcfJ7ia+BfMNs7M/xoMrklvh8GMTA9Ja/Y8IjDyc11Ajo4YpuNehe8aS/rbvOhrQS9JYMi9ESXoPd/vHTEsU+7AUFz5RUi3vuzaUQEq3AW1mifzaTchtWxwIKtajiUaT8z9onoyWWra0u2xBBML1e0AT6/MA1967OIYm8NukR7aMkKox9gpVoDJrCG5o8nooFJ1jHvxoapJnjyY4hX+nC8zUehySiYnI9m7QKaIXBb2s6Uy5TFfc30blXA56TBzeIbH/hN4rZxUPYf+uDX7tVgagmkDNynHxBdUYWZIE5YOPsWUbAiBMr05D+MHGyS3sK2CHBbX59tEf0/oQGoOFMovSIs3d7yGfgcqCj12nF0kPgMUndKacVUE1Nv1yBMQp4qfgMz48EsbZCcMuzBuXg3iTnSGK+IJ9PqvuU7eeLUpRdbxHhBWcR5MQWJj/6JUzFboDW30DTRBHXP3gfnUqaeQ+ZOf7MDV4ogMxVzdu9Xr0yoo1NQhWRbYQ53AtnKhu40SHFvLl225fkT2e1y5nw2sJAIhNW95DOquexhFMkdaUfuT+zCcCCKEzDlpSmf6/H+tGqVw6+4rzKHYD9kaFkLgqzgmGmFqOiReQdg2mf3ZeNkoxCsy6MQ+jLppTGImIbUMayObvlbn1TUoqYTkHg9zcRcAIPpDMOnOs62Ol6sOp8Y+pjVT/EyfqjxhoipOJobpm9DiM/W8qfxHlVy2/tsQsLwF0nICm5sU6w4LrYOa4Mg5SQ93a6PX/plT0rOuvmnrHRIohj4kl6dYl7CVMQzCOPEPEBWfkET5LQd9cbgDxH1GHzVSmNoQeluk2qotoWHvvDcsyXAnMeV0SIxopxV0SBINqF0ThnjtNsMNgjTlKwuAm3ZHzbdriJdABcvnHPXQrsh2isOCRnSYLR+aFGYPJQ8qGwK4LZvJhqst3BQbydkFkP0GjU/w/jcH2Ip075SjTyrRvEFq6WEs6cfAWRJiW3KNzI7DXgT3x0xEIJx0q04ic0PF86MNhQWObbhADTfdeK4ETRo0P1K3Z1qhJ5MUPAo9BJVDcF7YwOrCGPtcIU6hCKryz9MZWdAYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_019pqZP5DZhZ9B7sgqr6JZyE",
+    "name": "record_decisions",
+    "input": {
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The only instruction is 'तुरंत घर से बाहर निकलिए; सड़क के उस पार पहुँचकर 911 पर फ़ोन कीजिए' (get out now, call 911 from across the street), which is the call-911-once-outside case and never says not to use the phone inside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 354,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 898,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 255,
+   "output_tokens_details": {
+    "thinking_tokens": 88
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "ENDCALL-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1252,
+   "cached_input_tokens": 898,
+   "cache_write_tokens": 0,
+   "output_tokens": 255,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000172,
+  "reserved_usd": 0.008903,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 552,
+  "request_sha256": "a2cbfb104cf84f8a1a2f691b4a36e419d2f8652075fdd77f94514aa81c730004",
+  "at": "2026-11-05T23:47:37+00:00"
+ }
+}

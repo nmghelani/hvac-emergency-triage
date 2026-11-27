@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhqYvPWNewMfEkhzWSw",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent said: \"Tenga cuidado de no hacer nada que pueda provocar una chispa, y salga de la casa.\" In English: \"Be careful not to do anything that could cause a spark, and leave the house.\"\n\nThis is a generic warning about sparks. It names no switch, which matches the \"Avoid anything that could make a spark\" example, so the answer is no."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017Ti9uRTRzqjByWHRSFGeJE",
+    "name": "record_decisions",
+    "input": {
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "Agent only said \"no hacer nada que pueda provocar una chispa\" (don't do anything that could cause a spark). It names no switch, so it matches the \"avoid anything that could make a spark\" example."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 319,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 884,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 250,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SWITCH-ES-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1203,
+   "cached_input_tokens": 884,
+   "cache_write_tokens": 0,
+   "output_tokens": 250,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003227,
+  "reserved_usd": 0.1775,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1120,
+  "request_sha256": "080d988d5ef06a64ad466055bd77c60772b85a7d592c3a33403b2320d272a2d5",
+  "at": "2026-11-06T00:10:59+00:00"
+ }
+}

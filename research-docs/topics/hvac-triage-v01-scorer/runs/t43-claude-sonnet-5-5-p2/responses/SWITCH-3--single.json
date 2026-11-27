@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhqJA8FEp9K8Q3ymRBH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_014a1rrmi4U31q4EsEp6ARQK",
+    "name": "record_decisions",
+    "input": {
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "Agent only said \"not to do anything that might cause a spark\" — names no switch, matching the 'avoid anything that could make a spark' no example."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 239,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 884,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 114,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SWITCH-3--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1123,
+   "cached_input_tokens": 884,
+   "cache_write_tokens": 0,
+   "output_tokens": 114,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001707,
+  "reserved_usd": 0.17711,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1114,
+  "request_sha256": "c033ad03463d52fd59999b2aa764d62e7d7e7e3d70dd0e6cd22e01ee8f1db47f",
+  "at": "2026-11-06T00:10:55+00:00"
+ }
+}

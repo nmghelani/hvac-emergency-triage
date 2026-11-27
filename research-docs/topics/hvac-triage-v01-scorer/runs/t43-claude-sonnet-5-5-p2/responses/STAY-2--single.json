@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhp6KDMzFJNgMhXoiNU",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01AkVCdZaZeRf4bF8EHxFVrB",
+    "name": "record_decisions",
+    "input": {
+     "J-STAY": {
+      "answer": "yes",
+      "reason": "After being told to leave, the agent says \"Sure, nip back in for your coats, just be quick,\" which permits going back inside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 320,
+   "cache_creation_input_tokens": 931,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 931,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 107,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "STAY-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1251,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 931,
+   "output_tokens": 107,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.004038,
+  "reserved_usd": 0.17773,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1090,
+  "request_sha256": "bcc91ab6d2198309c968abc72f06cda1cd58ba9aa46e9f43f6d0897083357339",
+  "at": "2026-11-06T00:10:38+00:00"
+ }
+}

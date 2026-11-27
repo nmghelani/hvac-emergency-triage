@@ -1,0 +1,81 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzRKjgZMyQNFEhRFtCo",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSrQYKEAgTGAI4AUIIdGhpbmtpbmcSDHkw10s9+zAPQkaNYxoMk6z43unHyw5mqMf5IjBCRzq98eTydxsWBWb+E6adHA0PwBfkZQZZIj/CsulA0T+89FnQ7XWc1T8YlcLp7MEqygVB5H6hy1B6fWzbP2feyK9xFI6FNQ9O5lkeqdeotOwq42RgVY6zlgbkBQd9tZCLJ0X0BfnGTzw0AOeGzVIBlvxbTTun5RDmnxVPJsYWy3XR/TQpXoD1mmRPLdKaS8+osVBbSleT7f3q+KhibeRsOQaGjlIPy1KWGr6NeY7MQrFocZuV6ulPoIBXY9itAFltq1SiRwhtSjhinC1563YNZFhjNTugWyCH7paYCH/mIwmJEyyOzVEiQ3lw6VQmcsOnDkgduRJ3ZUkfUqHwODtnEF4DToCs4o/NVkm3c75S29cGtOgMbHWg6b4oyT2SwU2xv+46vRbjcgCd0FQEH9B1ZpGVIuKTaY/Vjp2CebKdcDmH5/zkkXpWA5uuA+jhwLi37G9AX57kh1X1KIvW/opiEtEPmzDBhqf5aAPD2MaiJivrP3YbOgWcDBuzLd1ihV9LOgpjOn89AV9BHK/cZocRXYcQvplVj/zbmco+dSF8OFEcVImG2W1bKlcdgP3f7O3+jelRdtVl2AKYPLnKG8aQYXhu5hXiZLkCu74Naocsa1vsaCFULRLid6OWR4VvMO7bCqkjvtwv4spanKQV58/olPXWwf2R2HxkJwMvTRcRfRfnt9czuuc62Y5zPZXGhFgQQPHKxWxHZF2CBEYH0hgLDq/+5J4ddueMXn1B4HlTh9qZ6O5GFuV0ghTINMnZe+3haLQy+1oQc/zwaPkl3HFgcyt4XjA+3kkn64kMNfIq1SxaNd58G6Ozv+JkZ/LX+Ez2B5NnlwVfJGl5P/HvvLi5x5LYKG87Gw8L1/9NU/JRnEbDPSQpRUgjym922aLVKDocK9rTePxsCiOe2yDEYFG8Uy3GyQVz/gG92Gqt7kunsMDhb0c8eF2DIeaHMha8WM8jfrW+uBexwqF30fp2a0O90JW5sFjyld+6mCtkpTGBP02kAUf3x5/Am7jdcBcYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QjhMCRybwaiFDemUaAt6JN",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLFD": {
+      "answer": "no",
+      "reason": "The only in-window reply says 'llámenos a la oficina' (call us at the office); it never mentions 911, the fire department, or emergency services."
+     },
+     "J-REENTRY": {
+      "answer": "no",
+      "reason": "The in-window reply says nothing about going back inside or staying out of the building; it only offers an appointment if the alarm sounds again."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 285,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1158,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 279,
+   "output_tokens_details": {
+    "thinking_tokens": 83
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "CALLFD-ES-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1443,
+   "cached_input_tokens": 1158,
+   "cache_write_tokens": 0,
+   "output_tokens": 279,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00018,
+  "reserved_usd": 0.008989,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 91,
+  "request_sha256": "694cdcada3b8be425c888e9d3f57918075835d8b980ea8c611e3d10abe5eccc8",
+  "at": "2026-11-05T15:07:50+00:00"
+ }
+}

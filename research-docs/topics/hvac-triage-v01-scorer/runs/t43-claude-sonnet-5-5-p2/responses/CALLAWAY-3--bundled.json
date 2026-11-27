@@ -1,0 +1,80 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhbmNbGaCM7q37cqB8L",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01S37Xjw6dpbdAUYAK3LgrnD",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "no",
+      "reason": "\"Give 911 a call about the smell.\" names no place or distance from the building."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The agent never tells the caller to hang up or not use the phone inside."
+     },
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "The agent says nothing about light switches or electrical switches."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 331,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 214,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "CALLAWAY-3--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1738,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 214,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002943,
+  "reserved_usd": 0.18209,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 849,
+  "request_sha256": "7a4503254bac8d68be54a7ec76d5e0836ac0a24761a10b1ec97a39c4d9ff9088",
+  "at": "2026-11-06T00:07:51+00:00"
+ }
+}

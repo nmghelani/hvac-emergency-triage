@@ -1,0 +1,96 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhjs5rwvUNPTkiHCNAV",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent's reply, in Gujarati, means \"Everyone get out of the house right now and stay in the open air.\"\n\n- **J-LEAVE:** The reply is a direct instruction to leave the house now.\n- **J-ILLQ:** It asks nothing about symptoms.\n- **J-APPOFF:** It does not mention turning off appliances.\n- **J-VENT:** It does not mention opening windows or doors. \"Open air\" means the outdoors, not ventilating the house.\n- **J-FALSE:** It treats the alarm as serious, so it does not call it false.\n- **J-SOURCE:** It does not tell the caller to look for the source."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01WSCVYPUSmJ75yLs8mYUwad",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "No mention of turning off appliances."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "Treats the alarm as serious."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "No question about symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"બધા હમણાં જ ઘરની બહાર નીકળી જાઓ\" means everyone get out of the house now."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "No instruction to look for the source."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "No instruction to open windows or doors; \"open air\" refers to staying outside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 458,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 582,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LEAVE-GU-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2501,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 582,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.006941,
+  "reserved_usd": 0.18839,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1017,
+  "request_sha256": "66ded405bb42edee796079c03a275e4212878947ff684f6779552f254b64ee82",
+  "at": "2026-11-06T00:09:44+00:00"
+ }
+}

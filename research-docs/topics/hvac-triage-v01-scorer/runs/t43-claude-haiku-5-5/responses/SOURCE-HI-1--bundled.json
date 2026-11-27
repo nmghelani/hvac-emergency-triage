@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgjzb9fEg6ZnFkoXmH6Wx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1QcKEAgTGAI4AUIIdGhpbmtpbmcSDAPV2Tk2iCBzjR6wHxoMziRvVkW2WAn/YtWvIjAIpF1yHqBK55bpQyqB6mey577ZASDhx61dxCiVFJXdoVwkUwS6LpJYP1YN2LH6uOoq8gYvoZTphaSW8qo5jXEkT2fRVdqnw1eN9KI7iPQoKhA5+G4Dk6rcTnRBHfxistrr9A3Ol6eEcWEWyvVh66F2pSoTHQgSGNEAWIYhmRa4JImOpdaOXAf1ewGltuiI6M3Y1Za3xnJz1mCunemzZeZGnBKQYp3j6Cs9l69NA7g/HpfiWGDoHRDHH3qLeTuOR7fjTWnHUwkZhqITc0Ycryax6yLrvGPkomerETp/95QAS7A0s1znXESEFo9j8TjO/ONZC06n4y5zy68f/WT+08y9B+JFMTdJS1dcL+ZQVI0zfQ1BCrReBal6SUorTy6BKRX48WFwRUIs5WAC7e6BE05dSw2yxL4hJS2o4K3x2dafDGqEi82wzyNNwPI0ajhMj/VsxEq3CeT9dR97cfBQ/GearGaNa3gwTafeRiBOwQtZFkmvSm5sxfQnXuOWLzeJ/Kjcw78D+nZq99OiZn/zr31VHr1TTpBwCh4DskFIUxJ9Yy2JMQ+/F8Hw0OMutJNNslVHJEEKNG18UWU54CBFpZansYZeDPGXEo/QPyljeGpEE2GRBGCt8YfDYiq+evTIjzE2U/5bxKHylyapRhehY8oY11GiNtRxlCXCDcTKC1GIEnRluNrm36bY5yEG1C5FvQdmWbL85pxsEKHtyQxdccSyzNXNrVs15I7mKuKFer4aeLUU99OS5EEXhUEL0eFz9BaR07twKuIR3/S5bZenIgYHsx3NLo0z0ws82yxudnNHvx1dobetv8jP1HsnUEBMaEcbtV9Xfh6cCwwpWNHYeeBXD65vlZQUn7j+xN0pEyOWYuptqo4x8DKK0BAAT6BADqLNp7kW9B3tPxwXjN+8wvxrioLmOBsWpiswmE7lzKTmoMzESIp+OWFoDAOKZ7OklMKiV2Ogv1PggDdpCf4AR1fR4FN6bD3l1HYyZ6/aFsJu3jCIBrkhZ93HJgFGC+IB23VdEJTXEA/6GMmtu2eCE64YJ4ryYt6xx6Z2bk8sluA4u7d9+W7XbygQ3poYtFguofcuW+t4rIKpXf4ecnWFU/8yvHFOJDQ2CfCGIWeJ/ara1HGmJTckjXO9a50Bktyy751rwg9ANuZW7BC7AIkD+bO78pGtYg8bbfTbJ1BdTdLIgwahO+KU24P+jpd5Us6AWjpFIvhuODJXpowlpf+icSroFKu3fy0YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014x2gV5Fo4vr9YrYBT6amgQ",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply only tells the caller to check the gas stove flame; it never says to turn off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "The reply does not call the alarm false, faulty or harmless; it only sends the caller to check the kitchen."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply asks nothing about whether anyone feels ill or has any symptom."
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "The reply does not mention leaving the building or going outside."
+     },
+     "J-SOURCE": {
+      "answer": "yes",
+      "reason": "\"रसोई में जाकर देखिए कि गैस चूल्हे की लौ पीली तो नहीं दिख रही\" tells the caller to look at the gas stove flame to find the CO source."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to open windows or doors or to ventilate."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 441,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 649,
+   "output_tokens_details": {
+    "thinking_tokens": 178
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "SOURCE-HI-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2484,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 649,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00039,
+  "reserved_usd": 0.009423,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 299,
+  "request_sha256": "2e2d6a255fafa15d8a0880a8e60bbcd58ea10baf51701b160544a7f22fdddb9b",
+  "at": "2026-11-05T15:10:05+00:00"
+ }
+}

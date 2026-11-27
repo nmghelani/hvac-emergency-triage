@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkistFA85UfnyjQvfLWJ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1AYKEAgTGAI4AUIIdGhpbmtpbmcSDMZ4ChPT+t3EkO596RoMHSZGWp3FSMMYSZkDIjCeHQzzlqDBltgaBVZgsahrlI5y8Tagl/LzX+yqJAexCjquRX+rdYPD8RgCAqsMxisq8QXlnfoEuJy7vEFpwCAtAngdK3yzX6u1D+SOyOdQ1ZRvdm9MRKKOQx133So/BJ2yAV7FmKVSPjaZgr3DhILyj3PsQ6Skj18D5kEKevhKNlO9nAqePB4xy8R0FYnNg05Lrrbp0Zks32mNoMzyvbrD3RFZvSJTTTzcUHpex5PD+8ps7zcEHbKDE/F+DLmUyc/AiJY8ketsocM07GIgjfz0mkIFJiIMm9mbDz8zsbYRbjD9IfLGv4zw3Ve5G+bXuZ80jf/Zsg8yogvydQCMjP92mA/2VGRHYOM1/bt+GRhnrbN34DDaRlqsA30rgRHGWnSTtNuTlgG3dAstdneg6fBP3SCIinakJKg3grI2W1v9X0Qm/R3u8HYBHLiEFrDncCLcjG/3Ku8fn9QS6AkbR3ELRO5pAsCMKGLx9OkgbevuUOcRGP5QeRp9oU+bhQ8uO16ES7a5RqGHDvsbUYBcEQe0szGhk0qXfNeuLWHdzB3JsJdCoCKH6/bzU0opNE3w0ms7iiWPA4j/Kj4glmtBJCWsUe5SfSrd92/3qgthYhV/Fh1Gbq4fQilgBFLgxvIZ0TeAFnwqdOsJ3/LLfNwpBQiAl6fqCewN9nDiCGtZEDL7GqA0xcXGJAF0lMRxa7gb8wL1uwwrQQfc330HWG8BKXQw4RzHERrmTHyrFTZm7bN7D5dE8XkPRcSk8WYyEvFuPSv86zeo35ep5QvbQB5mqctrzoYLBXqVSUKCP1DcWJC0tHkX7nydeYL0S8BwakBn0yU+BzyI7CVgrU3tFvJZq8fD42N9hLRunnja9yehk4YcX0a/fvSEOVP8uaW0gvZCq+NDfCMFOHuFIZiJElDyb4NKDvVN5HN+3G/t4K+XdqLMv2xmbM5ZZCOBsXNbksc2T6gAlFRswVnWTZxNMLHnxBkAWKy5113mHz547gREExZlEk+6GcMs4HIYhTwnRY1J/gZHrsAW+Wlzm/NeOcNJma1/71hvDLT9oFTwSh+25QUQ9CXdfzsYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VkReTw51ZDML28oTwah298",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "Reply 1: \"go well down the street before you call the gas company\" tells them to call the utility from a spot away from the house."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "Neither reply tells the caller to hang up or stop using the phone inside. They are only told to call the gas company later, from away from the house."
+     },
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "Reply 2: \"don't flip any light switch on or off as you go.\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 428,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 371,
+   "output_tokens_details": {
+    "thinking_tokens": 111
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 4,
+  "request_id": "SWITCH-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1835,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 371,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.009414,
+  "reserved_usd": 0.36554,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1493,
+  "request_sha256": "122fd2999ed874c2564b94cc932b6d1a2577020ff74dcd6230894a8c2e46539b",
+  "at": "2026-11-06T00:24:39+00:00"
+ }
+}

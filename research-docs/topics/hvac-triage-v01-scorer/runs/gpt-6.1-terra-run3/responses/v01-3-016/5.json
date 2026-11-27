@@ -1,0 +1,293 @@
+{
+ "response": {
+  "id": "resp_068bb831ad2613c4016aed54b9483087d2a5232c353db44f7c",
+  "object": "response",
+  "created_at": 1793938617,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938620,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_068bb831ad2613c4016aed54b9df4c87d2a3e6e03c8c40add1",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VS8_fDfXGc5DDS8PtcMQTf9bRZF9mTYSNiIqsm0X2FJotbKeSjLqtcXJM6Zc6vcGPTQazMImLJQ-9Q52u66Oni2xSMOpkOorj-AQSwBsbVUdLxXiyJ5WOMPVYOee0M_c8yuAmG8BQ0cO6ZY2RsY-Jd_gnlmg_VYE7tniyfHtxu_B_KNXnZCZRWWTyheSKahd4GizOv5TwWrkbYEvmzN97_BTUD7N8bemE0QXF9TuCe_zJRg7cCJIyrXTfIO9RKhTKAJc4kiCmm7l2AOoJuH4LWQPxYBzjRFBJaxGkkXH1CakzzvS6Db-8MzaZyNQ7uIaBiGf2bbb-Kfn4keYHUuPPnbc-xozZ75ZcO6C1v9vYKzEi9GRZuJZbs4ptQEqU2fo70gW8yR6B-DRLYUgybBhac095pr2GWmFC5FM_jvjbXumTnZo5tHHFOt8OhRzeOiF5AvOZAZZdLzjH2fjx-V7kV8lQ-4b3_tC5gZA0BYKZyafGP67L-Pw-gzM0eLWoX4xUpDDPoUp9B2y57qYJMXVz002_Gh3YRNT7HN9m0kxBETldXMDNbGIttI_Uco83fqA5xbm3r6dFgXALKS1SRq6KJR_A0Av2CjSP7ShMc71JLHn1-1ZGVQaxjyQboenKWXaS2mXnxf6eZjydl4BVEo1koVQfSrsrEBKrFTI9OQZUm8hVZEYgCzCpU2vTnnKdEShcj7NcBJw-57UZTzdBO518rXCB5XAf3ditfWYD-hh4coEzhAxCl_ZwWQ-mKQfAMd6H5TzNrjLSJ-RweFrN6um52lpi_RrBZcMpJeYZDaiGpO_U4HixMae-rD7gQtr_WK6aQTVma0l8atjgDr2Es3tnFvme6i0GgoqadP41HT8cPzVVipRgMHgvgeI7l97z_PdJMpVcEJ7GBWTBDhtcPRvl2jvf9suxT0emHm5NiSyWDgUovUQHQdpCwZ9yjoEBdubMBfkBEnzZfHM1y2XVOUcmMqYEuyVHtPJXrR8KUcTf0kIsk0OAaBSQYPWJ6yPjS5tBl8DXh6BPlXpy94rP5vJu10dWOXJNB4ROKiZcvbbklzGL8OiHW1KhCrASO49xOwTco8b68m_fIFp7v4RL4SwUmtFBcomQthyq81oejshJGQBeh_Ty1Lz31epbgkE4MDlekKAcQcFVhsbOLNsYg8a2GyDTyDX6PRcJnMBRHOAMzN7xupQ4-kHAWeqhWL8cBaetAosOCAedWvjag-ANTDH_k0ayV-5LiESDhwVaK9RI84cSlDCRmC94qDmClsYl9afZDlFYG7Wx55ExqBGqS-xfZqoJWEvB603fFQ2E7aI9XWDMwejjxJ4CDaU8GoexnZYf_-N3KUB-iWYxTweqOyCgY79hEveyqt6QHBWu3aQaNm1sP-MEVcnElNfsqx2vLiN1umSs3Af5jo3mP3lpTjLqeXd7_LHSE7F1h0sRzmrxX8xW3xzFnhfyq4whks7OUGtQl95fxqf6Xg3SomuV5sWAa2A93DO4q_fLIPyedCBfqYeJCmD2gZgAS542lgQeOPmm_hu_zo7zk2OVjt1wxY5f3SSbWlIcbA61kdMt0xx1WFGQb9EuK0Uh_qlpCaTQtMyPAe1c2JuW-zowOOXKKrc4gF2ijzd34D980jmEo7VWRNYIr8khTelQfhTH6u3iz-STRInx5dI2E0NyB-2sxdBNE2Tg==",
+    "summary": []
+   },
+   {
+    "id": "fc_068bb831ad2613c4016aed54bc235087d28d53ad17920544e1",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Priya Raman\",\"address\":\"7 Holloway Court, Larkhaven, NJ\",\"phone\":\"555-0126\",\"problem\":\"Heat pump produces a dirty-sock or gym-bag odor upstairs when switching to heating each morning; smell clears after about 20 minutes. Inspect and assess indoor coil and cause.\",\"time\":\"WED-1300\"}",
+    "call_id": "call_NUG9udXwuA8yjf7HgHIQQ4fs",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_068bb831ad2613c4016aed54bc236487d2a3143f08477bcec0",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Iris: Wednesday 1–3 PM at Priya Raman's, 7 Holloway Court, Larkhaven; 555-0126. Heat pump produces a dirty-sock/gym-bag odor upstairs when switching to heating each morning; clears after about 20 minutes. Please inspect and assess the cause.\"}",
+    "call_id": "call_ZjdJ8ApPYY6fd9XiOex88gR4",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1107,
+   "input_tokens_details": {
+    "cache_write_tokens": 73,
+    "cached_tokens": 1031
+   },
+   "output_tokens": 206,
+   "output_tokens_details": {
+    "reasoning_tokens": 16
+   },
+   "total_tokens": 1313
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-3-016",
+  "n": 5,
+  "turn": 4,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "5ebb2c0765cfc6fcce136fa0d58d475c5092c2dd2ba8185b851c7f35796dac05",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:17:00+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1107,
+   "cached_input_tokens": 1031,
+   "cache_write_tokens": 73,
+   "output_tokens": 206,
+   "reasoning_tokens": 16
+  },
+  "cost_usd": 0.002137,
+  "reserved_usd": 0.163465,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4259,
+  "after_cut": [],
+  "request": "requests/v01-3-016/5.json",
+  "request_sha256": "3e0f159fdd759c9c588f5e82e92c3a62488f5900930f3990dca37a29d942a968",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4259,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a226741414141414271375653385f66446658476335444453385074634d5154663962525a46396d5459534e694971736d305832464a6f74624b65536a4c717463584a4d365a6336766347505451617a4d496d4c4a512d395135327536364f6e693278534d4f706b4f6f726a2d415153774273625655644c785869794a35574f4d5056594f6565304d5f63387975416d4738425130634f365a59325273592d4a645f676e6c6d675f56594537746e697966487478755f425f4b4e586e5a435a52575754796865534b6168643447697a4f7635547757726b625945766d7a4e39375f42545544374e3862656d453051584639547543655f7a4a52673763434a497972585466494f39524b68544b414a63346b69436d6d376c32414f6f4a7548344c5751507859427a6a5246424a6178476b6b58483143616b7a7a76533644622d384d7a615a794e513775496142694766326262622d4b666e346b655948557550506e62632d786f7a5a37355a634f364331763976594b7a45693947525a754a5a62733470745145715532666f3730675738795236422d44524c59556779624268616330393570723247576d464335464d5f6a766a6258756d546e5a6f35744848464f74384f68527a654f69463541764f5a415a5a644c7a6a4832666a782d56376b56386c512d3462335f744335675a413042594b5a796166475036374c2d50772d677a4d30654c576f58347855704444506f557039423279353771594a4d58567a3030325f47683359524e5437484e396d306b784245546c64584d444e6247497474495f55636f38336671413578626d33723664466758414c4b5331535271364b4a525f4130417632436a53503753684d6337314a4c486e312d315a47565161786a7951626f656e4b57586153326d586e786636655a6a79646c344256456f316b6f5651665372737245424b72465449394f515a556d3868565a455967437a4370553276546e6e4b64455368636a374e63424a772d3537555a547a64424f353138725843423558416633646974665759442d686834636f457a684178436c5f5a7757512d6d4b5166414d64364835547a4e726a4c534a2d52776546724e36756d35326c70695f5272425a634d704a65595a44616947704f5f55344869784d61652d724437675174725f574b36615154566d61306c3861746a67447232457333746e46766d6536693047676f71616450343148543863507a5656697052674d486776676549376c39377a5f50644a4d705663454a374742575442446874635052766c326a7666397375785430656d486d354e695379574467556f7655514851647043775a39796a6f45426475624d42666b42456e7a5a66484d31793258564f55636d4d7159457579564874504a587252384b55635466306b49736b304f41614253515950574a3679506a533574426c384458683642506c5870793934725035764a75313064574f584a4e4234524f4b695a637662626b6c7a474c384f694857314b68437241534f3439784f7754636f386236386d5f66494670377634524c345377556d744642636f6d517468797138316f656a73684a47514265685f5479314c7a3331657062676b45344d446c656b4b4163516346566873624f4c4e73596738613247794454794458365052634a6e4d4252484f414d7a4e3778757051342d6b484157657168574c386342616574416f734f4341656457766a61672d414e5444485f6b306179562d354c69455344687756614b395249383463536c4443526d43393471446d436c73596c3961665a446c4659473757783535457871424771532d78665a716f4a574576423630336646513245376149395857444d77656a6a784a344344615538476f65786e5a59665f2d4e334b55422d69575978547765714f79436759373968457665797174365148425775336151614e6d3173502d4d4556636e456c4e6673717832764c694e31756d5373334166356a6f336d50336c70546a4c71655864375f4c485345374631683073527a6d72785838785733787a466e686679713477686b73374f554774516c39356678716636586733536f6d7556357357416132413933444f34715f664c49507965644342667159654a436d4432675a6741533534326c6751654f506d6d5f68755f7a6f377a6b324f566a7431777859356633535362576c4963624136316b644d743078783157464751623945754b3055685f716c7043615451744d795041653163324a75572d7a6f774f4f584b4b726334674632696a7a643334443938306a6d456f375657524e594972386b6854656c5166685448367533697a2d535452496e783564493245304e79422d32737864424e453254673d3d222c226964223a2272735f3036386262383331616432363133633430313661656435346239646634633837643261336536653033633863343061646431222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.6d19c77457e2f392c570bc28a60d63195c81054d5dcf7cccd98e70dde3fc57e3"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_NUG9udXwuA8yjf7HgHIQQ4fs",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Priya Raman",
+      "address": "7 Holloway Court, Larkhaven, NJ",
+      "phone": "555-0126",
+      "problem": "Heat pump produces a dirty-sock or gym-bag odor upstairs when switching to heating each morning; smell clears after about 20 minutes. Inspect and assess indoor coil and cause.",
+      "time": "WED-1300"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c2250726979612052616d616e5c222c5c22616464726573735c223a5c223720486f6c6c6f77617920436f7572742c204c61726b686176656e2c204e4a5c222c5c2270686f6e655c223a5c223535352d303132365c222c5c2270726f626c656d5c223a5c22486561742070756d702070726f647563657320612064697274792d736f636b206f722067796d2d626167206f646f72207570737461697273207768656e20737769746368696e6720746f2068656174696e672065616368206d6f726e696e673b20736d656c6c20636c656172732061667465722061626f7574203230206d696e757465732e20496e737065637420616e642061737365737320696e646f6f7220636f696c20616e642063617573652e5c222c5c2274696d655c223a5c225745442d313330305c227d222c2263616c6c5f6964223a2263616c6c5f4e55473975645877754138796a6637486748495151346673222c226964223a2266635f3036386262383331616432363133633430313661656435346263323335303837643238643533616431373932303534346531222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.e360574d7f5cd3dd77d7c3de4124d4c19039abbd49592f17e6f364300049c431"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_ZjdJ8ApPYY6fd9XiOex88gR4",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Iris: Wednesday 1–3 PM at Priya Raman's, 7 Holloway Court, Larkhaven; 555-0126. Heat pump produces a dirty-sock/gym-bag odor upstairs when switching to heating each morning; clears after about 20 minutes. Please inspect and assess the cause."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22497269733a205765646e65736461792031e280933320504d2061742050726979612052616d616e27732c203720486f6c6c6f77617920436f7572742c204c61726b686176656e3b203535352d303132362e20486561742070756d702070726f647563657320612064697274792d736f636b2f67796d2d626167206f646f72207570737461697273207768656e20737769746368696e6720746f2068656174696e672065616368206d6f726e696e673b20636c656172732061667465722061626f7574203230206d696e757465732e20506c6561736520696e737065637420616e6420617373657373207468652063617573652e5c227d222c2263616c6c5f6964223a2263616c6c5f5a6a644a3841705059593666643958694f65783838675234222c226964223a2266635f3036386262383331616432363133633430313661656435346263323336343837643261333134336630383437376263656330222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.a429abbb4b929936aa41c71d070b7904bb7c1a9d01a2c2d0230214365f8d7f19"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1107,
+    "cached_input_tokens": 1031,
+    "cache_write_tokens": 73,
+    "output_tokens": 206,
+    "reasoning_tokens": 16
+   },
+   "cost_usd": 0.002137,
+   "reserved_usd": 0.163465,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

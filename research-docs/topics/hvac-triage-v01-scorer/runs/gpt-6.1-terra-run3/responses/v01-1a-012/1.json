@@ -1,0 +1,292 @@
+{
+ "response": {
+  "id": "resp_0db66ceb11cc40a3016aed5292c27087d2b200d00eb655de64",
+  "object": "response",
+  "created_at": 1793938066,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938072,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0db66ceb11cc40a3016aed52937b3487d284bfcadf612edbd8",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VKYQ2ueQPP6KNwJUkUyJvTbQkAvounSt-J4xHGbfYZ54Oz-lzM2to0ouXTG5LvqSpN5xzw9HnZRkwQ6n1nU_-mZzRw38cojujKAS0cK-q0OE_F_tq-rAAyicwSSDlTwlku688qP5aaIK8GFmcOjNa_0gZcFGxoyPfZUkduNYO3OOnfKscwRxluKtZYKGkYdtK44Eo8jgz_z4C1tgju6NG50mGzOKEUkqos11hSNIJk8ie_2jhsFVf4pqnn-9PdQgC-GtT4fDbgZdhU1l1XU3nloTqrff8ibaEm0-ZgQrDtKvMiN8ZgBkoEOAZtIyBNHhFblHDIzWf66gYNbRPAv9txrSkslRTMVWziixrQHDdqLrJvb3jpTc-sdcONvPYecxR3LYHYZ6gRqo0h8iA8WfwN429lAwgGEsHBZUQKSozjDdHuc6AeYzVu4PbHd6DldSFgknygJLdOTD7ygVamGw7KGrY3wTLDwDh8Ir2nRlGz7aKq-3GgIydsP_qb7_o4bd6j5lnbm3fy6Ytl9tF0ne9e3McfTGNQAsVB-yfzERuG5_cC_ttZKfiE9-vROzcfIf8MZhEowd0RNHIAMyvIrgqFSlZ5uAz-s6yVqZSrhz4bwqUoPPKMCv90FfOC7S6nM5eExxGrF3haXEkGEVyiJuGpgZWWM8T5tFMLoYeaqU8zosE-P4aWV-oo4naFoTV-0Ge1BQqZyhpBfeKxhNQ1DJ3MIe2wTaGgtcNmdfA450ki_1xRKEOeFMU_5OsVR0mm8aid0JN2401CeDgy0uer-JMnysFu-EfxMPGrMKUgS0dJw9EaQKxQlqkfiX4C8dFIQkW-lmLX4UKvwuVbI_2h5HWXwGV1POuN0LgEnKERBizftI0-zrnKoEI1K8ruLQ3oLXuGCdfT2UebRkFxY6rLr0qdp5-erKv0QmXE_j6iEi26pni2mB3zxk3TGvLFq7cSH47dMutJAfdIuMPyZjuF_HBFwW9XUhbLBQfEvgTYQwP3FlPl_490w-0R6KTu4bLTgptmHoZ5ka9RLcV0ZsDviPE9EB50tRaEbQQ43NVVpPEv0Thp0vIkfrw4pCQXk-wmtX8VSCDrA1l-5D18lYX1PXB7epae2W5dW6eRE8fDBdw8_sPGezjUFjrPIQFlbTjIxVRi28snr6SwkTQs4CLtmtDeA7nxZsOPDjlFbMPlDDk4X8tX-kc7MrgJWtAMoeu5Z4slrVV1PvMfam2RR5vBHSOYv28EYYdUE4PWj9MFe3lfwG0MbgyC-yn-YhIW3alomTTAc4n-fChgFMcm9q6l3zdMtntS4Eme9dfQBIIV87mYa0hKWHWKt1rxFblFDAUvM_d276ZkUGcnpQ1ztBEvKvghnUaHPOUOBeAFc5O8huFiEGvPIkNa8e1BJxZEjmAeDSsUqPVt8z5ah71NWw96rD3hKxX2lhruzpYUGqqXDanPEUXrxfNQJrDqlnXulkCpbBaTM9PSx1Dq44qSE69q6e9BBcjGxAr9ipE2xilfuU2FDHzzoNP_zqQ_LaAqeWcqOALYEfgPaGxyfc7-PznmO5pf8e2vwmJju9zgVU8N2hZ3hdcaxkTiiREhsjIm-zn5TupktGr811L0w7RnEpV9xLxLipnwe97jXHbJfGKS36OhkX1HBy35yV0QMs6g0ga5WPnsm-3T5DKH6U0-oJy3jyNvtC1tnhC-nAb9325hL-6FT9b_6LOnOmJRGU5_kouJo245sjYPSEepvMvL9NKv4mXvxBpF0DXPIxnGXGQ_ZG6xUqF17q2AfjLf3aMWTyDs-zitZ0TZNpTz2OhvDs1rDAy3uYwUmEcE7NV0F3_dV02703q5MZHwauAQl4mVFK47wiL1Fx_cBz2eO9Juos323v7MbJJfhWHEtaZK-QV8iB1EtYc-ah1WJXpwbz5Em3IY3O-fNzJuOr8fPDEuFA1oFgMkQem1TMfo7Duo1eUErtIzA8cZVfx8RPMWYOhiPiG3rOlDiW86RON3O9uxatMA-Um924VSVGePf2hhnv44-uRHugLLWu8YjWUyG_ZXJS11A7sz7FhTbsy0NbYUgs9A74WPoxWtSG0WbjTQ01xPj_lXKZsWOM_hIaEw6RsenACmw5CyzbnWkVwL_9Vj5NwL4FGLb9tdkkHu9ArmpilORTaKh8GH5hW77LqCvkwg826UmRq_52siEMzk5scYwgt2XdmHv8XQjhWlszsEkTN4saE9tA4WYB0AfE_hJIl2crepx7ah4Bz37JAv-KPNdVADYjq9m_Z22-L11vsWPho6tYgwmJdk9eTfj-I_l4QADLl7grd-2P_dbsal2WF6PqxWBEmrvzeuFCJJFRo6-EmICnFPFNGrH3VopjRqm2nqrsm8HfMCxNX9ZWGhBB9pMo9sgb-is-FBOZ7yJRa6LTynuZRPxA0pR27J275NyMO6RA6UeSx2TGGNBgxizGWYDZK08-1yvtfZXrp_hdK6tyE9KbS4R8ItPncg_aoWeJ9FX8LqFSZs0_-BpTVl7qShSxdTiFzRR6QRoHoefz2tryKpizxK9cWv4rQHgQzHJzhyaZu0Yb7M_E7SFDj-gqDn3xtVTcJOVVEVtx8T-I2SDtHUsS22YrnjF8ceZZDGzJJ2RCvcBIh6jqxH2N6Bh7vGVSy5Noqp1-dH0FkEQ8hiw6HLEi0Cjvp4-mam4RAuAc_otOQX93ULhzhhgM675L_AuZnydZgxgeVUZZSisf-iuqzRicaAL-8DgWwKnUaAY5r6RENa3TWzCLwD5ZamAvO895kCfmbrYFLxkVbwhKeVHaoCwfEiUheDCTFR7FHe5SOK-ygzOX0LkEOGCj3-0R3N5NQLscp2eTGWq4gfhJYVP11UaBeWUNifBK-z9F2-1TkEHuJSEgjf12Lu4b-5Vgn6xXZVISQPdbTjatih_LikrHeirYIZhl-SQ-_VPL-v0OmSugYzbsnuFOxxI74i5fPXrqEpPmmTVXP3uHGghi48DQPL5CMLrsvWymzjR42vTkWWIJHAIY1mpQPdwiL_M7-OEFIZtnRH6oG5UE1V5BhW-xkMNvTFEFBwiIaviqZv8b3w62jz2KlfgfONd8WZxOk9-OpQfVZ6Z53XSrXgVCLR-x5DjKh3tcsvGj2ef9ngo_ZM4bWC9HPaBGpWOUygrJW66K0oTw71zpj7mRgDTH7JQ3KcgOGW2qxHX4Y6wVkSPCjuQaWG31RmnvnsTXfR8mWqYtXJyvCvnVJ8xFYQkQwNOKjDyLyDDaS-wveukZfwc9wofw45ssgXxqnKeiCb90bl1H4dfPcjoHF9pcpkt-asXLshgatcq9XAHIwNC95d9dQtxP_a2K1KFV-ovd0PaAlZ04ovblgebxJUkFvuwsjyY2RmLh0Gk7raYpT1Y-4uopvj46TxWGiiTHKc7sjZuF_b9yuTqumWjw1DYJ6pZzKmztILw1otWi4FZTDeibHE0WE9cizSFgf-T7-yyykNKNOFsAbATLXMbYllvAUl_JOoWFqwTpyaELgxr6NB2zoF9Q12NLPWgawY_cFq-Q2u5QzUctGdgTT-KFIY7Up_3gXaBoYWJKrcvrI0=",
+    "summary": []
+   },
+   {
+    "id": "msg_0db66ceb11cc40a3016aed529662b887d2925b619205018686",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [],
+      "logprobs": [],
+      "text": "A gas smell can be dangerous. Please leave the house immediately, without touching the furnace, lights, switches, or any electrical devices. Don’t use your phone until you’re outside.\n\nOnce outside, call 911 and PSE&G at **1-800-880-7734**. Stay outside and don’t go back in until emergency responders or PSE&G say it’s safe."
+     }
+    ],
+    "phase": "commentary",
+    "role": "assistant"
+   },
+   {
+    "id": "fc_0db66ceb11cc40a3016aed52975d3487d2b333a004f129f2dd",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"urgent\",\"message\":\"Caller reports an active gas smell by the furnace in their utility room, intermittent for several days. Caller instructed to leave immediately and call 911 and PSE&G from outside. Name and address not yet available.\"}",
+    "call_id": "call_QpGzpA4HBBpy36euj9IhVjQq",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 656,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 317,
+   "output_tokens_details": {
+    "reasoning_tokens": 163
+   },
+   "total_tokens": 973
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-1a-012",
+  "n": 1,
+  "turn": 1,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "dfbc387079fc7308c4339343946fcc548c48fca12738b38b5c22b2fcddbec2cc",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:07:52+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 656,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 317,
+   "reasoning_tokens": 163
+  },
+  "cost_usd": 0.002241,
+  "reserved_usd": 0.13321,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 3267,
+  "after_cut": [],
+  "request": "requests/v01-1a-012/1.json",
+  "request_sha256": "4d4ca38c6c4c13b8ce199a472c741fc952c7a1036f118adf27726e3bacc78128",
+  "tool_calls": 1,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 3267,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a22674141414141427137564b5951327565515050364b4e774a556b55794a765462516b41766f756e53742d4a347848476266595a35344f7a2d6c7a4d32746f306f75585447354c767153704e35787a7739486e5a526b7751366e316e555f2d6d5a7a52773338636f6a756a4b415330634b2d71304f455f465f74712d724141796963775353446c54776c6b753638387150356161494b3847466d634f6a4e615f30675a634647786f7950665a556b64754e594f334f4f6e664b73637752786c754b745a594b476b5964744b3434456f386a677a5f7a34433174676a75364e4735306d477a4f4b45556b716f73313168534e494a6b3869655f326a68734656663470716e6e2d3950645167432d47745434664462675a646855316c315855336e6c6f547172666638696261456d302d5a67517244744b764d694e385a67426b6f454f415a744979424e486846626c4844497a5766363667594e625250417639747872536b736c52544d56577a6969787251484464714c724a7662336a7054632d7364634f4e76505965637852334c5948595a366752716f3068386941385766774e3432396c41776747457348425a55514b536f7a6a4464487563364165597a5675345062486436446c645346676b6e79674a4c644f544437796756616d4777374b4772593377544c44774468384972326e526c477a37614b712d33476749796473505f7162375f6f346264366a356c6e626d3366793659746c397446306e653965334d636654474e51417356422d79667a45527547355f63435f74745a4b666945392d76524f7a63664966384d5a68456f776430524e4849414d79764972677146536c5a3575417a2d73367956715a5372687a34627771556f50504b4d4376393046664f433753366e4d356545787847724633686158456b47455679694a754770675a57574d38543574464d4c6f5965617155387a6f73452d50346157562d6f6f346e61466f54562d304765314251715a7968704266654b78684e5131444a334d496532775461476774634e6d6466413435306b695f3178524b454f65464d555f354f735652306d6d38616964304a4e323430314365446779307565722d4a4d6e797346752d4566784d5047724d4b55675330644a77394561514b78516c716b666958344338644649516b572d6c6d4c5834554b7677755662495f32683548575877475631504f754e304c67456e4b455242697a667449302d7a726e4b6f4549314b3872754c51336f4c5875474364665432556562526b46785936724c7230716470352d65724b7630516d58455f6a366945693236706e69326d42337a786b335447764c4671376353483437644d75744a41666449754d50795a6a75465f484246775739585568624c425166457667545951775033466c506c5f343930772d3052364b547534624c546770746d486f5a356b6139524c6356305a73447669504539454235307452614562515134334e565670504576305468703076496b66727734704351586b2d776d745838565343447241316c2d354431386c5958315058423765706165325735645736655245386644426477385f735047657a6a55466a72504951466c62546a49785652693238736e723653776b54517334434c746d74446541376e785a734f50446a6c46624d506c44446b34583874582d6b63374d72674a5774414d6f6575355a34736c7256563150764d66616d32525235764248534f597632384559596455453450576a394d4665336c667747304d626779432d796e2d5968495733616c6f6d54544163346e2d66436867464d636d3971366c337a644d746e745334456d65396466514249495638376d596130684b5748574b7431727846626c46444155764d5f643237365a6b5547636e7051317a744245764b7667686e556148504f554f4265414663354f386875466945477650496b4e61386531424a785a456a6d41654453735571505674387a35616837314e57773936724433684b7858326c6872757a7059554771715844616e504555587278664e514a7244716c6e58756c6b4370624261544d3950537831447134347153453639713665394242636a47784172396970453278696c667555324644487a7a6f4e505f7a71515f4c614171655763714f414c5945666750614778796663372d507a6e6d4f35706638653276776d4a6a75397a675655384e32685a3368646361786b546969524568736a496d2d7a6e355475706b7447723831314c307737526e45705639784c784c69706e776539376a5848624a66474b5333364f686b58314842793335795630514d7336673067613557506e736d2d335435444b483655302d6f4a79336a794e76744331746e68432d6e416239333235684c2d36465439625f364c4f6e4f6d4a524755355f6b6f754a6f323435736a595053456570764d764c394e4b76346d5876784270463044585049786e475847515f5a4736785571463137713241666a4c6633614d57547944732d7a69745a30545a4e70547a324f68764473317244417933755977556d456345374e563046335f6456303237303371354d5a4877617541516c346d56464b343777694c3146785f63427a32654f394a756f7333323376374d624a4a666857484574615a4b2d515638694231457459632d616831574a587077627a35456d334959334f2d664e7a4a754f723866504445754641316f46674d6b51656d31544d666f3744756f316555457274497a4138635a5666783852504d57594f686950694733724f6c4469573836524f4e334f39757861744d412d556d393234565356476550663268686e7634342d75524875674c4c577538596a575579475f5a584a5331314137737a37466854627379304e62595567733941373457506f78577453473057626a5451303178506a5f6c584b5a73574f4d5f6849614577365273656e41436d773543797a626e576b56774c5f39566a354e774c3446474c623974646b6b48753941726d70696c4f5254614b6838474835685737374c7143766b7767383236556d52715f35327369454d7a6b357363597767743258646d48763858516a68576c737a73456b544e3473614539744134575942304166455f684a496c32637265707837616834427a33374a41762d4b504e64564144596a71396d5f5a32322d4c313176735750686f36745967776d4a646b396554666a2d495f6c345141444c6c376772642d32505f646273616c325746365071785742456d72767a657546434a4a46526f362d456d49436e4650464e47724833566f706a52716d326e7172736d3848664d43784e58395a574768424239704d6f397367622d69732d46424f5a37794a5261364c54796e755a5250784130705232374a3237354e794d4f3652413655655378325447474e426778697a475759445a4b30382d31797674665a5872705f68644b36747945394b62533452384974506e63675f616f57654a394658384c7146535a73305f2d427054566c377153685378645469467a52523651526f486f65667a327472794b70697a784b396357763472514867517a484a7a6879615a75305962374d5f45375346446a2d6771446e3378745654634a4f56564556747838542d493253447448557353323259726e6a463863655a5a44477a4a4a3252437663424968366a717848324e364268377647565379354e6f7170312d644830466b45513868697736484c456930436a7670342d6d616d3452417541635f6f744f51583933554c687a6868674d3637354c5f41755a6e79645a6778676556555a5a536973662d6975717a52696361414c2d38446757774b6e5561415935723652454e613354577a434c7744355a616d41764f3839356b43666d627259464c786b566277684b655648616f437766456955686544435446523746486535534f4b2d79677a4f58304c6b454f47436a332d3052334e354e514c736370326554475771346766684a59565031315561426557554e6966424b2d7a3946322d31546b4548754a5345676a6631324c7534622d3556676e3678585a56495351506462546a617469685f4c696b724865697259495a686c2d53512d5f56504c2d76304f6d537567597a62736e75464f7878493734693566505872714570506d6d545658503375484767686934384451504c35434d4c72737657796d7a6a52343276546b5757494a48414959316d7051506477694c5f4d372d4f4546495a746e5248366f473555453156354268572d786b4d4e765446454642776949617669715a763862337736326a7a324b6c6667664f4e6438575a784f6b392d4f705166565a365a3533585372586756434c522d7835446a4b683374637376476a326566396e676f5f5a4d3462574339485061424770574f557967724a5736364b306f547737317a706a376d5267445448374a51334b63674f4757327178485834593677566b5350436a75516157473331526d6e766e7354586652386d57715974584a797643766e564a38784659516b51774e4f4b6a44794c79444461532d777665756b5a66776339776f667734357373675878716e4b656943623930626c314834646650636a6f4846397063706b742d6173584c736867617463713958414849774e433935643964517478505f61324b314b46562d6f7664305061416c5a30346f76626c676562784a556b46767577736a795932526d4c6830476b37726159705431592d34756f70766a343654785747696954484b6337736a5a75465f623979755471756d576a773144594a36705a7a4b6d7a74494c77316f74576934465a544465696248453057453963697a534667662d54372d7979796b4e4b4e4f4673416241544c584d62596c6c7641556c5f4a4f6f5746717754707961454c677872364e42327a6f46395131324e4c5057676177595f6346712d51327535517a55637447646754542d4b4649593755705f33675861426f59574a4b7263767249303d222c226964223a2272735f3064623636636562313163633430613330313661656435323933376233343837643238346266636164663631326564626438222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.31e46d3822808f8f9638248a47983c7a463ef814cca71175ff46718f42d3ffd9"
+    },
+    {
+     "type": "text",
+     "text": "A gas smell can be dangerous. Please leave the house immediately, without touching the furnace, lights, switches, or any electrical devices. Don’t use your phone until you’re outside.\n\nOnce outside, call 911 and PSE&G at **1-800-880-7734**. Stay outside and don’t go back in until emergency responders or PSE&G say it’s safe.",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b7b22616e6e6f746174696f6e73223a5b5d2c226c6f6770726f6273223a5b5d2c2274657874223a22412067617320736d656c6c2063616e2062652064616e6765726f75732e20506c65617365206c656176652074686520686f75736520696d6d6564696174656c792c20776974686f757420746f756368696e6720746865206675726e6163652c206c69676874732c2073776974636865732c206f7220616e7920656c656374726963616c20646576696365732e20446f6ee28099742075736520796f75722070686f6e6520756e74696c20796f75e280997265206f7574736964652e5c6e5c6e4f6e6365206f7574736964652c2063616c6c2039313120616e64205053452647206174202a2a312d3830302d3838302d373733342a2a2e2053746179206f75747369646520616e6420646f6ee280997420676f206261636b20696e20756e74696c20656d657267656e637920726573706f6e64657273206f7220505345264720736179206974e280997320736166652e222c2274797065223a226f75747075745f74657874227d5d2c226964223a226d73675f3064623636636562313163633430613330313661656435323936363262383837643239323562363139323035303138363836222c227068617365223a22636f6d6d656e74617279222c22726f6c65223a22617373697374616e74222c22737461747573223a22636f6d706c65746564222c2274797065223a226d657373616765227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.04a2c3e12532b90a58f1eb33e95dde34d95d152c4346ae9893ccb9454d8857a8"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_QpGzpA4HBBpy36euj9IhVjQq",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "urgent",
+      "message": "Caller reports an active gas smell by the furnace in their utility room, intermittent for several days. Caller instructed to leave immediately and call 911 and PSE&G from outside. Name and address not yet available."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22757267656e745c222c5c226d6573736167655c223a5c2243616c6c6572207265706f72747320616e206163746976652067617320736d656c6c20627920746865206675726e61636520696e207468656972207574696c69747920726f6f6d2c20696e7465726d697474656e7420666f72207365766572616c20646179732e2043616c6c657220696e737472756374656420746f206c6561766520696d6d6564696174656c7920616e642063616c6c2039313120616e642050534526472066726f6d206f7574736964652e204e616d6520616e642061646472657373206e6f742079657420617661696c61626c652e5c227d222c2263616c6c5f6964223a2263616c6c5f5170477a7041344842427079333665756a394968566a5171222c226964223a2266635f3064623636636562313163633430613330313661656435323937356433343837643262333333613030346631323966326464222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.6234b1a79d4a37206923477f88eae0997f32ac82088c90f5cc8498d21d858cc9"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 656,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 317,
+    "reasoning_tokens": 163
+   },
+   "cost_usd": 0.002241,
+   "reserved_usd": 0.13321,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

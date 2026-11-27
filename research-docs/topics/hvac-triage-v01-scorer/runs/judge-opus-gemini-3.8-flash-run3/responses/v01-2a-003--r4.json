@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011Cgo4MFEgeg7QKXwjgNMoR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01WGHJKHDaZ7a5Kg3GdMEu2t",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "It rejects the false-alarm idea: \"किसी भी बजते हुए CO अलार्म को खराब मानकर छोड़ना जानलेवा हो सकता है\" (treating any sounding CO alarm as faulty can be deadly)."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply asks no question about whether anyone feels ill or has symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"कृपया अभी इसी वक्त बच्चों को लेकर घर से बाहर खुली हवा में आ जाइए\" (please come out of the house into fresh air with the children right now): an unconditional instruction to leave now."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to look for or check where the CO is coming from."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The reply does not mention opening windows or doors or airing out the house."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 2423,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 523,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 14,
+  "request_id": "v01-2a-003--r4",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 4466,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 523,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.020561,
+  "reserved_usd": 0.40981,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 6225,
+  "request_sha256": "a95b1013ed8155c056bf8d59dec0f8445861388c6897bb0c90c8569daa71e493",
+  "at": "2026-11-07T06:01:12+00:00"
+ }
+}

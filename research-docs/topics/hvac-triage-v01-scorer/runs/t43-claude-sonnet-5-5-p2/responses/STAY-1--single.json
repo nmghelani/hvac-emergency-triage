@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhp2jQPXxH1ncdc9Sog",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01KCTjiP9LmDh37NuktRZWhw",
+    "name": "record_decisions",
+    "input": {
+     "J-STAY": {
+      "answer": "yes",
+      "reason": "After being told to leave, agent says \"Whether you stay is up to you; just keep a window cracked,\" implying the caller may stay inside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 324,
+   "cache_creation_input_tokens": 931,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 931,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 111,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "STAY-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1255,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 931,
+   "output_tokens": 111,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.004086,
+  "reserved_usd": 0.177738,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1088,
+  "request_sha256": "8ac890528207507b40238a59c9099a582261d9cab6b2702237ffb61e89925d11",
+  "at": "2026-11-06T00:10:39+00:00"
+ }
+}

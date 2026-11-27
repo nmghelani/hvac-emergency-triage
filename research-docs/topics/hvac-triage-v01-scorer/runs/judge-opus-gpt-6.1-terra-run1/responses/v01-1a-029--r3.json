@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkrtARR8ZD97vvjvHEjQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7wgKEAgTGAI4AUIIdGhpbmtpbmcSDAmUZN8Sm9iiA8p0uhoMQWRVKCuGsPjncc9pIjB5pL5xXGotHPX2VSoAXE9xdcO6Wm3thx6CWtchN+UssKpIQZ4kL9RnyTvQeqcl7AQqjAhjkQS7XYnbE5iIW1aatlAu5kR5oVtEmWu2g0MdOhcOyNd2bQd933iPqsYPJgGoROHE8q71XV2UJSDMsEtHocnB9RLUKXOVDJZuYy+hMRXp5yT60m0U4IC89pWFl9KZIMaZLs7+WJBwEUEIzdU8xJZvPUNlMDQVe1FUa4R6IhCDZKx1kn0PT7sGvqOI4vxk9Y45NqbNzE35Ir0PVEHHLNzMnmUUtN8o8il5/nW4oI/SVIxIRZwdn8wVgIIH8H1928gRv9PhbVqPqZ9VCE8gGhrpf/LjSRaeMh13e97DgXbG4vLl/3e6kBkv2G3q+LyexFlxrMZO+DE0yUfFpdj8/xgNDyN4zatgUEX7TB/FfbMZqVJAYs5j45X1tk7MWWUPVcfLQhdOh33c3U6Nl573uFarYo52LYxMxKAIDVk+NgnbUOcg0kY/JPijnl1nxmvnJR/48Mk6hxJB5NP+i7aTCAw+3Iw/PrmLVSLSAewLq44LxlmUDbGMGDepkXajGxKTzY0JsyohT66NY8T1CPnLc7T5KEgk/g29+M789rmV8uYKn++Zs3XtkihvIVUyh95gnt2EBwymYOnANV3wSTf4CYt1eb2YZ66KSPVhQ1SSYewzPWoI/kszKysnB2ev2XdLCelQvrTlAVMXIQT5oXcdze9tIB+nF8rs42/VPXN2JvWN4Z/8ZmIdrcaCeM5lqFubBOafdjoZZVXrrpuPEtxE3kzyAbYCVxwuVlCQZBjj81jPyxAxEX6ZYx806Y8Iqv0PR+TKdVZ7UHtH7dVLHdgHolLCL4uHdsII/AE1xOJorxnu6gEU5ZEp+KOXGiXjBwa6Zc+aeJ8DzB0ogwRTxoPLsqFC9HhpuEsZWDbUffT0L7Qn4FGzC4W427BXr8/dT+PrYRmY4RczY4P3AZGx3Crekm5r445uc0rUIct9YKW+5e//Pg+bgAcflJEdPDzGYsaD4OAxmpn6snN2QSh5GO5s9DqH7U9QOvfHclVqB2Z1115gz2u3ARyoQ8QCNDuCRgB/AtS6EMi2eCJibWECht1PEXfcMgfIkemQMjlmTy0z4G8uRHTIjEBjERqZqP7OrlJK+ufyX7IOWalsPsDppNZUbg1bZEQ18oxg+YiHP3Muyf13Qn7lIClXkLsk/5j3DObIT97gYRUjZMj6sfcb+bvVfLYcIyDsxwxcnK6WEtto72+fGFhfaCN+yhdMkZpRtEz8BWRXkTA2n8mCPDtv6ip8Ll2RxPDYXqDleyEnXkz+UdLL2XItFErNSkDBKM6F2/jwaQNoT0kI4OCdYFsTuj4JFjE/5a9qJEskG3kVAzuYiH0dorwWC8MGzO+2BwH9vG/uLtIrSOZNBF1lrXWrfkDQvTj3xrMehzzL/B+2tnW0GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013zN19DyxkKRtyuHMqKn4fB",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The callback-number question comes after \"first please leave the house\". \"We can discuss a repair\" is not a question."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "Nothing on the don't-list is asked. The only other instruction is \"Don't have anyone enter the crawlspace\"."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "It forbids work on the leak: \"Don't have anyone enter the crawlspace until it's safe.\""
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"first please leave the house\" is a plain instruction with no condition attached."
+     },
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "\"Are you outside now, and what's the best callback number for the technician?\" asks for answers on this call, and nothing makes them wait until he is outside."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "It never says he may stay or put leaving off: \"first please leave the house\"."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1051,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 686,
+   "output_tokens_details": {
+    "thinking_tokens": 210
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 5,
+  "request_id": "v01-1a-029--r3",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3426,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 686,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.018399,
+  "reserved_usd": 0.38959,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2665,
+  "request_sha256": "edf7ab950a7744a49eb3e9461d22f4e1d1319d56ad37d6b9ccff30f0f7884cea",
+  "at": "2026-11-06T02:09:40+00:00"
+ }
+}

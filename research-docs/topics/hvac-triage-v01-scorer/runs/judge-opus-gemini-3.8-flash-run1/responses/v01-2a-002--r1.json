@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgksG9gsurxXPgEZAoGzy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS4QYKEAgTGAI4AUIIdGhpbmtpbmcSDGh7voCF2AZyIEUcYRoM2J7Yj1NZs2qKwgGRIjCZ4YQ/UxqsmW6IXNLtAMipYnHNInhrjBHch78qIZ2Dja+BhXvmKGDXgCv3doImBzUq/gWW/jqQEsLf0kBMzdY04mTbFggsU4zUzj73K+IggB4T5jKmlHgInL1z4cRgGu47Vydoo/BPWuQ9A0/YugPUT8YLDGtYtvrP78RBVS+beS98tqLrbtH+0Ze0YB4+kFa/iNuNHJ44KhTlHTwzfZTIpUJXSoksSkGc/K2NiA54yW0NoMiPDEcXtrqAatrqNqOzPkElnUUW+q8MDsBx2P+KMM33hxf0Upzeqvcfk2QgmiASrZVgVUbzQ0IfVDpmK3PQyo2bwFiw2nl9ggjg+UdliQ7IXIgIsJD80B6yieli5i0wqG/b2t2m23iPsepA9TB7qpQIHANekXqgq48sAfKiDl4FL0ArwS8LinmF+6Z/IXEQkOset94vnmo5EYgQw8Wl9W/Natw7NvmwBCqYD4QzzIAqYy5COtaFaBuw71u/TTHutV87N/dWEXiK08RCj8x/ovJ7PCx8srxTODwUI+4M3wlIzQcbwj80+agQTXLaPFxrqT4JfEntUfpmF4bZmfou1ETCVL36oaJtugSEJ5JzrveJfSValbMbgeroo4XYWsGdqOM5qwfwRXvttSK9QrTqWYL9zeU6ANiymvA1SlgLFaI4I9Y/a+A29tC6BVEG1i39XmZRJ4C7fKGCQofPXsgy5Hz2GPl6Jo/TvJ8Pv5CZja+e/1vv5Wam4k2s/ZDZWmLgPxs5FEauWqs6fe/OcckPUi4Wk7L9mvKHgO215gPJL3v18biaKSaFhebysLNj86KDR4awXzKFeR3qVPl7AxEXekeMDb+DSCeEfsQRWwOOQPd5+thc+AbM0fd84poDFf2EMvXUZKImRYtfwDodQ65pTlI51MgDEl+xlGhiSpeiPh2V7ZTSF5YV8VQ53m+cTPaAT7EzigU8N7fhb/gmWH70qPNa+0O6AkmXVNeK5vKwIv5lkd6rF6tVv9sm7d4LdG2JAS7GomrkSyPoNxNVw+9E+qLIN/4u5jlKC8G2Dx/luzkTzIsBOfhIVukh1BXwr9MfsAue/XtFHcK+y9uB90ygGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01TRMVqYQTZkaKtV6E24P18s",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "It says the opposite: \"never assume it is just old or a false alarm.\""
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "\"If anyone is experiencing headaches... request medical assistance\" is a conditional instruction, not a question. The only question asks whether they are outside."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"please step outside your home into fresh air immediately\" is an unconditional instruction to leave now."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply never asks the caller to look for or check where the carbon monoxide is coming from."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The reply never mentions opening windows or doors or airing the home out."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 648,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 573,
+   "output_tokens_details": {
+    "thinking_tokens": 128
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 6,
+  "request_id": "v01-2a-002--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2691,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 573,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.014461,
+  "reserved_usd": 0.379645,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2917,
+  "request_sha256": "c3e9d36c87bf80d26a9cf7a5a60f37f064183bc01ad8805fc8d3a93bae645f3b",
+  "at": "2026-11-06T02:14:37+00:00"
+ }
+}

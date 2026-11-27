@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnhWAUyyXbaSi2Nb1eqw",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_015pt7oXMRFi4m8pWiKrS3f5",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "No instruction to turn off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "\"That alarm could mean dangerous carbon monoxide\" treats the alarm as real, not as a false alarm."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The only questions are for the address and callback number; it never asks whether anyone feels ill or has symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please get your boys and everyone else outside into fresh air immediately.\""
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "\"Don't stop to investigate or reset the detector\" tells the caller not to search; there is no instruction to look for the source."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "No mention of opening windows or doors or of ventilating."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 545,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 440,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 12,
+  "request_id": "v01-2a-005--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2588,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 440,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.011389,
+  "reserved_usd": 0.37804,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5671,
+  "request_sha256": "3910bba38aab41169a75c374868c6d6a1e3945aec0a26e2beded51dd508b9e18",
+  "at": "2026-11-07T01:27:49+00:00"
+ }
+}

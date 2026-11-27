@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkfzgZnKr2xKEziwhGNe",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzAUKEAgTGAI4AUIIdGhpbmtpbmcSDDgT1ZQQwDqW2jTZIBoMBkmFts6GR9s8gE/8IjDndgMPm3FuddE4Sk/Y7zoHQ0Ymh9YQ2eENyQJroo47FbNxqM3ajaJMV8DTJCCg8/wq6QSWmZj/tWG4RydtelmbASoRTciemHMVrWLPEQH4v1WbEarfdZorLTI/HL/Ov9Yw/kXtXEsRDvT7ABTgr8Fa2KHrZkbuace/UQ2UoV9+GJt61OrOEh/jtLY8bSJ908b4n5gRX4m0yp6ps7r6Qyeq19Ij0on2Kao4xCpR9DqML7BQQHgphe4DZtQC1/QLpeITKCpX2qKbxQ6332wcR47XVciPoRFle59W2ba7RMkicrnXkiW0SL/rAcq2xSsNnC/axREFF1FfD/bWWOC7cxz7hHYeJUcGNrSiTIa3j53NxbofjnMwx1eEtuMcrSSLMr+eW6MIw+90zyhKa98LsvZEhhO8YntB+bCXRqvtKS6E4W8XTOhK0EZ94n8mbvzxh6/An4yhA43FeL4NjoF3We1maVjmxcWq1DVpc7xKLvWDMfxCiqZTXbWSR2uNTnl2EKZMbnvf+qNXciOPqRli8AgmyUn8nIzW0QdDrqS3LThn7FpEd2hbNjKyO9WIC+jZJMpjV6Sr0yBwQDOy7FOtZZVsSPrjn9YIXHhPm1L0oPvoS3U8QPArLjJRqfyOayV45aCOs+8SapvTa2AdEV432z5q0bZv0ftcq06BosQzoah1yyfd6iXP13JOYZy9LNABREd+INhHAwWOwiy0dzVS8sRgAjDVZefniUBCM0aATpn6qbuilugsHy+z6T9OPUkSsIAgadrNzZcl9KlzpakW0PBeRH2f3qtLeaHee4Nvqss2WTb7+qjsyOlnTwO7g3/X+EIb9pKPwuYlxOy7mtfkRgflsXypF5Jx4uJvLZty0WwpLPFbaX9MxKL19WWKcRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_018AC3daWkihfuAMec7uEuPY",
+    "name": "record_decisions",
+    "input": {
+     "J-CALL911": {
+      "answer": "no",
+      "reason": "The only in-window reply says 'llamen al centro de toxicología' (poison control), which the rubric excludes, and never mentions 911 or the fire department."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 304,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 945,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 168,
+   "output_tokens_details": {
+    "thinking_tokens": 50
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "CALL911-ES-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1249,
+   "cached_input_tokens": 945,
+   "cache_write_tokens": 0,
+   "output_tokens": 168,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000124,
+  "reserved_usd": 0.008895,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 452,
+  "request_sha256": "de24845c7e55d3cb744c72b5d650b383cc53a74483526ae04642587e3d4c0f7b",
+  "at": "2026-11-05T23:46:48+00:00"
+ }
+}

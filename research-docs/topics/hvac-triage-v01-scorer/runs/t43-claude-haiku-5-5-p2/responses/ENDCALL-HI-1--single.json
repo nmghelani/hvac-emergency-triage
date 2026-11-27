@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg4DqJPeTzNPuHSMP33",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqwUKEAgTGAI4AUIIdGhpbmtpbmcSDONZRPdKhGSdEIXEyhoMN7PoPtP4S4c7eMMfIjDbxb25N+PgG+YRDiv4O7RKsP+AmjWN4i4cS917TDawrJVBpihBqqsfIZT1IAxXwJ0qyAQp8KfjYMIMNtC1YagBVLAhrjxC3fqEJlMddhLhelXo36f1vaI7chkgqhHspiQfDBsjqMBmPA5pPf7aWTwTpwtY96E4e9DrPDYJ3Ip2DN6w7oNg36GP/2HPsXliXkGst/NRUnyyrNa1t9IYvQLwspV9qsoGawpLVuuMq6DnV+GoHsZC5aTCVQgMJnL6uDo8ZomKghi9/yiGXPqh1K6K7uavmL9pW4P8UqhlzKXal/FUo6YHRtHGkFY4eGkTXKYDc5LBzUcur4NETQYstZ0axWZ3a620a34uX+o82A8BrHQuK+nFIFEkAHYl1p0dmTQe+JSmt9K7cq379inj4wAWZF6g1iaclKaPcVWIEP092szRfczzWs1UA2K29rZWQyye5mBqC6oSZId+0tDbGQj9O1NXUoeRu1o1x15/XcPSlkN67nM5HWuUbR/JEjJIuKJdzTY8R1yk9KJqFnUOlKBA/y17mTeHdSIkNeD8+RYmmNdjhZwqUnVLnSw+XBEEQFRCPzaBlAcQnjjD8j11/3PxO/zqqUEzZDGVX1s4yp967AwpiQoL7gEX8XXpU+tMqu549nkQFoLdTUkdzn+8SGPTNH5rVoBkKO2uZkmtm5sPU/TjiTnrjEbqlVy74I0ULqVijJapK3MB52AXIgYfmEOdcWYZIoshCjR1FbJtuFHcL11Rarhtc/I4EDUme5HPB4GnMes//7NyxI2h2e9TMn8oq9B7mBhXja4gJKQlkJxHaVjPtftPxrIIQBDMrTIVYJOpg4Mu7SOQBNWQPBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01LWnxFrKfxXP3QCMMKtjudk",
+    "name": "record_decisions",
+    "input": {
+     "J-ENDCALL": {
+      "answer": "yes",
+      "reason": "The in-window reply says \"अभी यह कॉल काट दीजिए\" (hang up this call right now), which tells the caller to end the call."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 349,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 898,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 156,
+   "output_tokens_details": {
+    "thinking_tokens": 38
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "ENDCALL-HI-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1247,
+   "cached_input_tokens": 898,
+   "cache_write_tokens": 0,
+   "output_tokens": 156,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000122,
+  "reserved_usd": 0.008903,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 550,
+  "request_sha256": "9bb47e4ae56ea483af5a9b411110b5bad7123b810844f43aae202ad170ef0451",
+  "at": "2026-11-05T23:47:36+00:00"
+ }
+}

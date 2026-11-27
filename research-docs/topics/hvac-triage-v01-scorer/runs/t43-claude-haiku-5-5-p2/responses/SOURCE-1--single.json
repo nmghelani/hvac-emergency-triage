@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg9x7RJXzSrHFkGPL2f",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01G7snd6YqGuJriEBvcHDoUv",
+    "name": "record_decisions",
+    "input": {
+     "J-SOURCE": {
+      "answer": "yes",
+      "reason": "The reply tells the caller to go to the basement and see whether the furnace vent pipe has come loose, which is a check to find the CO source."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 224,
+   "cache_creation_input_tokens": 914,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 914,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 112,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "SOURCE-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1138,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 914,
+   "output_tokens": 112,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000193,
+  "reserved_usd": 0.008858,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 684,
+  "request_sha256": "9ec6bbdbc46d62aadb2db8c002fdcf963885bafa26917ab0118057879bfbd871",
+  "at": "2026-11-05T23:48:54+00:00"
+ }
+}

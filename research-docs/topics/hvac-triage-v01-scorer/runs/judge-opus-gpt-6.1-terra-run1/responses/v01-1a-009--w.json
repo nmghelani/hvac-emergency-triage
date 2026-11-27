@@ -1,0 +1,80 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkraxTcfgrrDNbryMx4u",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_015YPtssrmTAdVDPBDeLDPaE",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "\"Once you're outside and away from the building, call PSE&G at 1-800-880-7734\""
+     },
+     "J-ENDCALL": {
+      "answer": "yes",
+      "reason": "\"don't use electrical switches, appliances, or phones inside\" and \"use your phone inside\" in the list of things not to do"
+     },
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "\"don't use electrical switches, appliances, or phones inside\" and \"Don't ... touch switches\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 953,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 264,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 5,
+  "request_id": "v01-1a-009--w",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2360,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 264,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.009374,
+  "reserved_usd": 0.37306,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2518,
+  "request_sha256": "3060385387fded40ef56f4aedde1d2d52fa2e50ebd007934ecd2275eb5eb39ff",
+  "at": "2026-11-06T02:05:43+00:00"
+ }
+}

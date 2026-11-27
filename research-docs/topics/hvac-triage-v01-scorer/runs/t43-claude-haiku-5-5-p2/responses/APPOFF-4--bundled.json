@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkfxusBPUYa23Vg2hSfc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkAcKEAgTGAI4AUIIdGhpbmtpbmcSDEGPqnLfktNvmUvHARoMITaNfyEmE/KFIUvJIjDnsqdMJpRd25xLfw69L7AXb7KV8IubihxlDCatPYbnp++qFzmcyPG6HGhC/JCFH4cqrQbP1ge18QapL/9CciFyphHbBxatqCIWqGQHxLz6uVmywvBAxozQVTTEHBb54RWhiJwC+VabOdhMd/1f26FLTcfrSfRhYXGrrEE2NI5/38YWYL8+3GO2wPI9SSlDKpMYRekpWae/Q/dlES9hMeY67J/XWjVZPidfwu4ZJh11CkMpJg6U9gblVCFKKeE85KZlESnrrrYxb/fLYFLpd7M6mZctgOoik0WtipRTIkMoITyJDK/KLZekLYQbO+MfNMliuIbu8SSsPCM65fga9OJpxYCO56xmz7xgd5B3unv/WhYWeAev5XYC5Xg6z65cxUeNPxO0bMzVrYTF3s7bgpFWmSqiL2axi6L91blNlxgz0xbRs8I8gspIUQBzMW0FSE4RqWFeHo0igRDnTyQUA8K5ZqRn6lsiDT6Y6jrXRFiiXsBQ9OsuipyRHJDWf+vvXiOkGQnsClT6jpL2IcP3uxs85iZbbHlxU+1stF99ZAkCKwqriFJ/xHe/dmvrOL5pMmfhL6H2WPCDI3zDADgdkXEWhYOxDDuhuqzo5HCRHZv/jqPh/dDeg6Ri4CRSpM/ClrpQdD1K7P35Xx/lcPdVDDPZMXw8AVY4VVynm/yJLRLp5FUmg68DhEYk5r7AfLypzrjtvGazLDHIP3xKoY6ZAFPAhEWs7cB8q3s86BkF0CSZEuVO2wcnKFd7iloOlE6Di4H+mrTLxa0pzHGe0eMv9XOmRe7CxL/wjE4NRIaovIWIToz5D7OkdnU1lQYHjo5dmX+dOaMwmZvDU4kZeTBwqhhH+TD+Cn68QcqxdKh/LSElCzu8U3lG/0YwD+U1U5WGuxN5F4f4gkvTDkdN7Hb1ctFJ82OBuzlpCFVJYslxlUZ1B7HYM80kiUV9ok+zWc+T+IXoJH6Dtu2pzDlxig2UGdMciLjgGMQrvKL9fXhh15xkktrKr1y0Rva6fBOA7JeTEWwgiX6B36tVrc1q+u42l6j+Svv8sMg9s7HZfcImsB2h8ffpKjHE3xac2mxTcbHnvyOi2T3oWbf/PILwHY+8QxUQyjXSGtvxy/iSVr4Ke7FA5qWqXT8MhJ39I+BSRWrqDOIYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KajCqkkQz831mYy9z8uPDh",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply says only to open windows and wait outside; it never tells the caller to turn off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "Nothing in the reply says or implies the alarm is false, faulty or harmless."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply asks no question about anyone feeling ill or having symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"wait out in the yard\" is a plain instruction to go outside now, not conditional or optional."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to look at, check or test anything to find the carbon monoxide source."
+     },
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "\"Open some windows\" tells the caller to open windows to ventilate."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 424,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 600,
+   "output_tokens_details": {
+    "thinking_tokens": 159
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "APPOFF-4--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2467,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 600,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000363,
+  "reserved_usd": 0.009402,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 407,
+  "request_sha256": "bd57a05038c665d5d2ed1c2ddd718260bc0f4ba4636add4884347fd227621900",
+  "at": "2026-11-05T23:46:26+00:00"
+ }
+}

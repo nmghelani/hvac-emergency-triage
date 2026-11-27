@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkidXA1HEA5k2LUVEo67",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_011iqtCeBQ126HeNTu44Dmpk",
+    "name": "record_decisions",
+    "input": {
+     "J-ENDCALL": {
+      "answer": "yes",
+      "reason": "Agent says \"End this call now and walk straight out the front door.\" This tells the caller to stop using the phone."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 232,
+   "cache_creation_input_tokens": 898,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 898,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 106,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 4,
+  "request_id": "ENDCALL-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1130,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 898,
+   "output_tokens": 106,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.007538,
+  "reserved_usd": 0.354115,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1302,
+  "request_sha256": "a6865ca120cced63251cb84d4ecfb4957547e354e78613ab61682e6e305cae77",
+  "at": "2026-11-06T00:21:23+00:00"
+ }
+}

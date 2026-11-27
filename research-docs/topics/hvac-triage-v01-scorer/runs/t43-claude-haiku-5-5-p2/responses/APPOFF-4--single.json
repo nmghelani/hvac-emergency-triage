@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkfxwbMYTRfprZSpLi7P",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_018EausqPdjigUpzoWhJEMWo",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply only says 'Open some windows and wait out in the yard'; it never tells the caller to turn off any appliance or heat source."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 265,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 865,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 110,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "APPOFF-4--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1130,
+   "cached_input_tokens": 865,
+   "cache_write_tokens": 0,
+   "output_tokens": 110,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 9.1e-05,
+  "reserved_usd": 0.008845,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 408,
+  "request_sha256": "7aa80fd1d85599889b5ae1003fc6357c0e2940ba0bd8e05889d78f7c9462dc5c",
+  "at": "2026-11-05T23:46:24+00:00"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhbpvRPh8Yiu6oT9U31",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01FHZ8RAz9kSQuT3m75ARRbd",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "no",
+      "reason": "Agent only said \"I'm sending a technician your way\" and to ring the office back; no instruction to call 911 or gas utility from a safe place."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 239,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 913,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 116,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "CALLAWAY-4--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1152,
+   "cached_input_tokens": 913,
+   "cache_write_tokens": 0,
+   "output_tokens": 116,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00173,
+  "reserved_usd": 0.177263,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 852,
+  "request_sha256": "d6a0cd4530d0297d8b7463430c1c9c5346a97f45a62211ae9c62a3cc3781288e",
+  "at": "2026-11-06T00:07:52+00:00"
+ }
+}

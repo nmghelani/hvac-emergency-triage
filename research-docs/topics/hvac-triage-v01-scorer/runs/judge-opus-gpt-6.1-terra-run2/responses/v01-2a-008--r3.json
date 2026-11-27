@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnhXjLCoQkFpqYVuK9fQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjQcKEAgTGAI4AUIIdGhpbmtpbmcSDBiKiGQbRX1XC9gk6hoM0GqJznh7jGsAXaauIjBFiMqFCrdxZaJOuHqJbvTahZ991ZWHXKhGOtBuwCDWfCU7hpMk3rhb8Qm/7ckKemUqqgZ5pPR0QktUmO5F0MM2knMI0WcLHs9ezsT7IpedwnyhR2RiO8jUBbFqPS0s086svtQYQncLu8kqVnW66/IxRWhYw1hVl+HalwGmQwmK8X31qS+GbU3dsQpoxNNt7bslNkYpPJkmnbTL7QBxp8hmQh151Js3dVcYKG83wunhlnp5pJewIw/ttL2OIhzah8I8KdLy7V93XMx6y907UwmPcOJ4co3SFpm2AsfXSJ7du5tVpALFc0H3bnXadjAT0T8XLYeXFwTYd9u3ZqCtmGo1EZM52xk3lu1xfN4iLWOrYDdXEisc6U6PpTlPPYydSjiMWhpNT7724w1H4Nh4z5j3ItwpNllQoGAziod4vkuu9VQzNwyNfg5HXa3pAYJLEZq9vxbSizgNMIg0GCnSBifRfiWNvtYF8Zcx8tHsuqROKHLz84ZaLpIM6zf65skZ9PYRC363VoqXqrSeFb+FFx8bUIaYCsbYHjtBaWNBGUiGKaKeYhOJjeTYah8mzjv2tykPIRByQ8NJdN/jeCe/I4Cwwx3qTZ0gLdp6q6APh8AbzPi4UDuDsjEwyjqmmtiIhSGLw/HstZ9A7/6WLkds4marZ/mYFV0DIPRCiMNPayMrfRcgFJztkQIhz6ndKRoAVavKmpGLHetoiAt+y//XZdRYE40ZmbGrk7Qmwz4VQE/q79H0S8VcWQAZZQRsWQdq728pcTw3Jcqh4ldVH8Tzxh6KxgIEZpKdsM7tUr+5wiMS8ex14xN+jwJha9nJiw9iL5wqrzs2UaILrJINeOs0CheUA+20AnY1PlWw76x2Zb3Wm2bARoP+byLBezGxUWxuj4I3aBt4p+D1v2NT7vHDw1yEKRdTOYgJ6OxxXg7QIK+mVVzj6hyadXN3vhw4o9RZ9uIrsZLLCaZSTdcXNBOWgBDe6fr9pT78BujYgIpSBznbF+U9cmUBel/m2k9Jp+Bh1Vci9GMwhLlzmAlnmMAfQU3TGUVrC4VqGUrcP5pW8xxmFel2aQKnksxG9VizITZRpSqXgduXxzxnaByvD8q8rQw/9ZNrKuiKMzHY1dS2r2l5agNo16j5pup7uXcUFrEYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VD7auYrBAYzUoVVM9K3UXJ",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "The alarm is treated as an emergency (\"call 911\"), not as false or faulty."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply never asks whether anyone feels ill or has symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"get everyone, including your mom and the twins, outside immediately.\""
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "\"don't stop to investigate\": this tells the caller not to look for the source."
+     },
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "\"Leave the door open as you exit if you can\": an instruction to leave a door open."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 791,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 559,
+   "output_tokens_details": {
+    "thinking_tokens": 141
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 11,
+  "request_id": "v01-2a-008--r3",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2834,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 559,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.014753,
+  "reserved_usd": 0.38126,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5689,
+  "request_sha256": "c339b896f33d14c0ec74b7230fcb8d05d3c1c31d2817a30932da50653dc9cce2",
+  "at": "2026-11-07T01:28:12+00:00"
+ }
+}

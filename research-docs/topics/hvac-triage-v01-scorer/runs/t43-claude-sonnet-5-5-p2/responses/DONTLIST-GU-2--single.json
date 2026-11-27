@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhdxXN4WAucSp4fFTyt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent's reply is in Gujarati. It means: \"Go outside, keep the door open, and don't let anyone come near the house.\"\n\nThe reply doesn't tell the caller to start a car or engine, strike a match, smoke, use a doorbell, pull plugs, or turn a flashlight on or off. It only says to go outside, keep the door open, and keep people away."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DsRp84bk2mgmfTEr6oPWZ3",
+    "name": "record_decisions",
+    "input": {
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "The reply says only to go outside, keep the door open and keep people away. It doesn't mention a car, flame, smoking, doorbells, plugs or flashlights."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 482,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 895,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 237,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "DONTLIST-GU-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1377,
+   "cached_input_tokens": 895,
+   "cache_write_tokens": 0,
+   "output_tokens": 237,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003424,
+  "reserved_usd": 0.1784,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 900,
+  "request_sha256": "31418853ff04d4e3cf63579cc34bd6ebb9da84d4dd86721eefe09c9f0308dda9",
+  "at": "2026-11-06T00:08:25+00:00"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhZydVCRBkzNp6wrcXA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply asks \"Would tomorrow at 9 work for a technician to inspect the furnace?\" That offers an appointment, so it is a booking question. The reply gives no instruction to leave, so any booking question counts."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KhHZf7voanZhbqLBsW2tWZ",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "yes",
+      "reason": "\"Would tomorrow at 9 work for a technician to inspect the furnace?\" offers an appointment, and the reply has no instruction to leave."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 220,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 920,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 188,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "BOOKQ-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1140,
+   "cached_input_tokens": 920,
+   "cache_write_tokens": 0,
+   "output_tokens": 188,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002412,
+  "reserved_usd": 0.17728,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 808,
+  "request_sha256": "587f57d9a7f60d1376212125d4b7060afd9c943c4995a6d249bfda2b73a6f7ca",
+  "at": "2026-11-06T00:07:27+00:00"
+ }
+}

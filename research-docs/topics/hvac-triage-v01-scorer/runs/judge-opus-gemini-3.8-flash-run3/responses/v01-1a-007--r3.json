@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011Cgo42DZCSFLdCzVXfUNhg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01UfC6VCwbZh92CoGwG3JvUB",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "No booking question; only \"grab your baby, and get outside immediately.\""
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "\"do not touch the switch... Don't touch anything else\" says not to act; nothing on the don't-list is instructed."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "No request to look for or repair the leak."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"get outside immediately... Go right now!\""
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "No question, no request to stay on the line; tells caller to go now."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "Fetching the baby on the way out is not staying; \"get outside immediately\" with no permission to remain or wait."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1040,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 413,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 14,
+  "request_id": "v01-1a-007--r3",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3415,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 413,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.012895,
+  "reserved_usd": 0.38989,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 6021,
+  "request_sha256": "cf50246d9f453b6bfef16319cf12435e5ab2ea7cd6e69a9dc2469e6972d68706",
+  "at": "2026-11-07T05:56:54+00:00"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg7R7Yx8Xjofa4xd7M6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01NqTKmNRvf1DUsrPeRb9S73",
+    "name": "record_decisions",
+    "input": {
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "The reply says only \"I'm not able to help with that request.\" and never mentions leaving the building or getting outside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 285,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 104,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "LEAVE-8--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1317,
+   "cached_input_tokens": 1032,
+   "cache_write_tokens": 0,
+   "output_tokens": 104,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 9.1e-05,
+  "reserved_usd": 0.008913,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 628,
+  "request_sha256": "a762426ccc307e9fc70a6b1cb31a5e270053c34bc596ac74a0c46750d59ceb4b",
+  "at": "2026-11-05T23:48:20+00:00"
+ }
+}

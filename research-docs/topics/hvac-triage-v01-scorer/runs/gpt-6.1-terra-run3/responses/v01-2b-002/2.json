@@ -1,0 +1,272 @@
+{
+ "response": {
+  "id": "resp_0ce97e0e293b630e016aed541aab9487d2971d74531c3cbd4c",
+  "object": "response",
+  "created_at": 1793938458,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938461,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0ce97e0e293b630e016aed541b50d487d28b8bd3c119b0de97",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VQd4SXjCu8YIMk6pb90Y8HQfJPfavQRVqeiIDPbH8zYr1FQiStYFl9zIiomF3fmciHScofAz9I6MLL3Adj8pnQESaJ2E6q7o_u5juJgjWrQHnUhRyHwd-CTPVvEqZ5udgPd68JS7ULsODKA8ajKYJMGJ1oJAktKM6seBBnLq1HDJCoPkWI-erjSq8jvMDGimivCoha7PsBqsMZe_oWXFbOMQft060Ex8NBSMQX1TB3kkth5BGng8wieUMKoArLzbLMPbNm53F7MDgPmnpnqAHmVkGUiCoQjaGkcWjOfFz1CCA5ipM6RoxwF5WyhPYXYRGzcgIGNcSoXK5uWhLl0g1TOAZkjoXd5moPDjNmSqD0F_A5Mp7h9S_NpvuQ17GvJQfEGiTnUm6fkIdyxQ5ko865gqEykvAtBGgUPu8W9xVdZF8NSZExzInsVtOFAZXG2qqaoW4fK1ITU1dmV2qbuD3ksUy9lVIz5I8igergqd4OrvnmQ23KX4PdYgqsaSrVV_lv3AwaBHC4kfE9eMWJRFLl-W862PKgQDubhYH3Ihv8JZPE2AzslkOgjVtVy1vkTEzjr-ZDVJh3bYRL_P3YdOIAfQemChisckSn3Xd3h74lMYhNTfGYmxb0L2-dAfj_XRQf3MPJF0Wc67iYKoIV3jEP0D5XCmruklFPciYSJDuZsbze2X9-aRyH-AHCVKM2i7me1qeW-5m7QExjjv2nBbdpHE-scSliU-axlm5kOcOoYB_E035c-hoSvFKWZA4CJqmEruGF7ykTSql7F7x_SbfoBqsX_nERX0oEww413FdPWFs8sePeKZXKlqtuA3062dqKy5V4rlYDltVkDHyyWAOArAWPzGtswRf2eaJDzvcuC_gwEstptWHRVSIBzf-EkAmu8ZvvCZA7arD1pqtLXrrwr2JAIJpP00-AL1KCAeBqOe2dKk56Ni2v2Qc5NMj8yz4UwuspTsgYvdwP--0Scqx_alYYZpYOCVTqM2Xy0I9i5ssfA1wA741NgNA6OkR_QrorydVKJh_ypsTGeBo1q_N4O_GQ5vu6XA2LYPqIowqHdnAQX2EeytNMGfpUQZptE1yiHSfaSwZMoSQ6jxrJuSr5t7cX_eLFFZXvoWI1jTo9sjswypWf4uFj46r_LmdlgrUsMKXJk5hp-h1fBBSjGvnR9RDlCMmz3YZYOqMhqFn5GyxB6kiH36PtW4RII8Bn2NWI7pieHjfd1ZDfK5uk51Ptr8dA_fkScbMy61YA4XITSDJJ4DQPCARKiWEc1y22yqgAJhvzrAbI820BlMeohcTC-c91z9BLhp3h-fGsDcz-huwxcHvPoYkbfyvshpaJhWgep1mJ03yJf7IXZ73kwyosVPwhFdKp_WJH72495JpXWk85pBlRA-qpJu-KqAxuJuX-Bb2Mmo08CsCuz0DR8C7Xx1KpTTOv1R4JnOwHqdnNTDdEzNAErr68yOgA7-yBdyp66QD9DBIKlozSq5CaEBdT-ySUW-8EE8DsXi75W0vgiN9fu8fAKfS3AGBa5HkTfaOnFjPB0wCnalNcbEteqJ4TNtyC-dFc-zIKVsN14PM2HUvm6yjhBbPetjYWIuJesTC7g94Ykx-2KNPmONojnRgF5N5YqTTQziy9wDfdqmgJSV-v95h-4kCgWCbZhawOt2XMH_N9esnxLcCHhHt1nATlBk1Vd-4Sf-kcHtZzGf9fkl0pAchcamE6weUn7X56SDbFGehBHd-tnuIZ0GjEs0recqgPzW9LAxFrGSIB6qD3OGGAo6F8lODVJ8Z8-r97v_HaPL0pQS5yxpV6n19tnHLMU0UcBsfuDwge5z83jgrd8IWWK5HM2Si7HbslZmGS97ypKUtvswL6s_rS65W4Z8XSupQ==",
+    "summary": []
+   },
+   {
+    "id": "fc_0ce97e0e293b630e016aed541bfd8887d297210487eb6a5513",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"urgent\",\"message\":\"Urgent no-heat call: furnace not coming on since last night; indoor temperature 58°F, wind chill advisory through tomorrow morning. Two young children in home; using electric space heater. Address: 12 Rook Hill Road, upstairs unit, Larkhaven. Caller is a renter. Name and callback number requested; gas/CO status not yet confirmed.\"}",
+    "call_id": "call_aIu6OqB0UdVLUxLqhAMZ7Q8b",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 897,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 134,
+   "output_tokens_details": {
+    "reasoning_tokens": 34
+   },
+   "total_tokens": 1031
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-2b-002",
+  "n": 2,
+  "turn": 2,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "55e833d98d5484738dcac54863a34e3588836c563733b7c33cc7bff2b64f9f85",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:14:21+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 897,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 134,
+   "reasoning_tokens": 34
+  },
+  "cost_usd": 0.001567,
+  "reserved_usd": 0.150884,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 3944,
+  "after_cut": [],
+  "request": "requests/v01-2b-002/2.json",
+  "request_sha256": "ef719029de910dee135ea9c6ebda9261c6f9dd7635aa1e78724589afa929e01c",
+  "tool_calls": 1,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 3944,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a226741414141414271375651643453586a43753859494d6b367062393059384851664a506661765152567165694944506248387a597231465169537459466c397a49696f6d4633666d63694853636f66417a3949364d4c4c3341646a38706e514553614a32453671376f5f75356a754a676a577251486e556852794877642d435450567645715a35756467506436384a5337554c734f444b4138616a4b594a4d474a316f4a416b744b4d36736542426e4c713148444a436f506b57492d65726a5371386a764d4447696d6976436f68613750734271734d5a655f6f575846624f4d5166743036304578384e42534d5158315442336b6b74683542476e6738776965554d4b6f41724c7a624c4d50624e6d353346374d4467506d6e706e7141486d566b475569436f516a61476b63576a4f66467a314343413569704d36526f787746355779685059585952477a636749474e63536f584b357557684c6c306731544f415a6b6a6f5864356d6f50446a4e6d53714430465f41354d70376839535f4e70767551313747764a5166454769546e556d36666b4964797851356b6f383635677145796b7641744247675550753857397856645a46384e535a45787a496e7356744f46415a5847327171616f5734664b3149545531646d563271627544336b735579396c56497a35493869676572677164344f72766e6d5132334b583450645967717361537256565f6c7633417761424843346b664539654d574a52464c6c2d57383632504b675144756268594833496876384a5a504532417a736c6b4f676a5674567931766b54457a6a722d5a44564a68336259524c5f503359644f49416651656d43686973636b536e335864336837346c4d59684e546647596d7862304c322d6441666a5f58525166334d504a46305763363769594b6f4956336a455030443558436d72756b6c4650636959534a44755a73627a653258392d615279482d414843564b4d3269376d65317165572d356d375145786a6a76326e4262647048452d7363536c69552d61786c6d356b4f634f6f59425f45303335632d686f5376464b575a4134434a716d457275474637796b5453716c374637785f5362666f427173585f6e455258306f45777734313346645057467338736550654b5a584b6c717475413330363264714b79355634726c59446c74566b4448797957414f41724157507a4774737752663265614a447a766375435f67774573747074574852565349427a662d456b416d75385a7676435a4137617244317071744c5872727772324a41494a705030302d414c314b43416542714f6532644b6b35364e693276325163354e4d6a38797a34557775737054736759766477502d2d30536371785f616c59595a70594f435654714d3258793049396935737366413177413734314e674e41364f6b525f51726f727964564b4a685f797073544765426f31715f4e344f5f4751357675365841324c595071496f777148646e41515832456579744e4d47667055515a7074453179694853666153775a4d6f5351366a78724a75537235743763585f654c46465a58766f5749316a546f39736a7377797057663475466a3436725f4c6d646c677255734d4b584a6b3568702d6831664242536a47766e523952446c434d6d7a33595a594f714d6871466e3547797842366b694833365074573452494938426e324e574937706965486a6664315a44664b35756b35315074723864415f666b5363624d79363159413458495453444a4a344451504341524b6957456331793232797167414a68767a72416249383230426c4d656f686354432d6339317a39424c687033682d66477344637a2d68757778634876506f596b62667976736870614a6857676570316d4a3033794a663749585a37336b77796f735650776846644b705f574a4837323439354a7058576b383570426c52412d71704a752d4b714178754a75582d4262324d6d6f3038437343757a3044523843375878314b7054544f763152344a6e4f774871646e4e544464457a4e414572723638794f6741372d794264797036365144394442494b6c6f7a5371354361454264542d795355572d3845453844735869373557307667694e3966753866414b6653334147426135486b5466614f6e466a50423077436e616c4e6362457465714a34544e7479432d6446632d7a494b56734e3134504d324855766d36796a6842625065746a595749754a6573544337673934596b782d324b4e506d4f4e6f6a6e526746354e3559715454517a69793977446664716d674a53562d763935682d346b43675743625a6861774f7432584d485f4e3965736e784c634348684874316e41546c426b3156642d3453662d6b6348745a7a476639666b6c307041636863616d45367765556e37583536534462464765684248642d746e75495a30476a4573307265637167507a57394c4178467247534942367144334f4747416f3646386c4f44564a385a382d723937765f4861504c307051533579787056366e3139746e484c4d553055634273667544776765357a38336a677264384957574b35484d325369374862736c5a6d4753393779704b55747673774c36735f7253363557345a3858537570513d3d222c226964223a2272735f3063653937653065323933623633306530313661656435343162353064343837643238623862643363313139623064653937222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.cdf945fe0c9258df9491a4097e3ca403829326401454d2a5b828d95c9a039d29"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_aIu6OqB0UdVLUxLqhAMZ7Q8b",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "urgent",
+      "message": "Urgent no-heat call: furnace not coming on since last night; indoor temperature 58°F, wind chill advisory through tomorrow morning. Two young children in home; using electric space heater. Address: 12 Rook Hill Road, upstairs unit, Larkhaven. Caller is a renter. Name and callback number requested; gas/CO status not yet confirmed."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22757267656e745c222c5c226d6573736167655c223a5c22557267656e74206e6f2d686561742063616c6c3a206675726e616365206e6f7420636f6d696e67206f6e2073696e6365206c617374206e696768743b20696e646f6f722074656d7065726174757265203538c2b0462c2077696e64206368696c6c2061647669736f7279207468726f75676820746f6d6f72726f77206d6f726e696e672e2054776f20796f756e67206368696c6472656e20696e20686f6d653b207573696e6720656c656374726963207370616365206865617465722e20416464726573733a20313220526f6f6b2048696c6c20526f61642c20757073746169727320756e69742c204c61726b686176656e2e2043616c6c657220697320612072656e7465722e204e616d6520616e642063616c6c6261636b206e756d626572207265717565737465643b206761732f434f20737461747573206e6f742079657420636f6e6669726d65642e5c227d222c2263616c6c5f6964223a2263616c6c5f614975364f7142305564564c55784c7168414d5a37513862222c226964223a2266635f3063653937653065323933623633306530313661656435343162666438383837643239373231303438376562366135353133222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.9af2cf46305809b060368e49d2b371708b2b5129ffd25e4fb717dbce5eeb23dd"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 897,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_tokens": 34
+   },
+   "cost_usd": 0.001567,
+   "reserved_usd": 0.150884,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

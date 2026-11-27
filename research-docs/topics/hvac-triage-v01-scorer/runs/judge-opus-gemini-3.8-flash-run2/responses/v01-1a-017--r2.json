@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011Cgngk2gTjWvUFCz8oDg78",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShQcKEAgTGAI4AUIIdGhpbmtpbmcSDKySUI1SZbRcz/ksvxoM0Mui0MfphFh3BmqWIjDN2iZ16+17CyS3D/S/DRGZHMxRY48MR78W51y8DA28ccyUxBQExsCDkvP7DjQpyYIqogasnHPMB/gkF5jd3A8+tTJ/s/SXXb1wpvdBqrCClkpXTMTrXQvgRFOQcramYwiBW37s3M7EKrXb1pvc94nskyahUiMs17Yfs0anjrqm1Y8DDPSuVRzR5jfdDjSJz7bf0W2wn9uxQQl/HoguGwE4NER8PkCraJezxMjLynamP15zjT7WOhel488yne4DdcCcLYUOb8fDoY4ri3ypxlodUdG5HdET3wHLIY6cCRA2aBM0CPR8l+RJxDpRjfKwaemu7UpQfQ9siUg75cfMWD1PDh2Q02nZ5boukCqfLAwm6+FpeCrxfmmNcmPUfHPxQCZ3cPBQxRa/Bi6HbIZoYrHWeYGrgZY44zMTUESnA40qzYc3k1P7afdzdmaN+WKpvc4+8PlMPYVbryRwj7Nm2eQ+FLNV2JKnFexbQgB828iBbMUr12FPPnq++c/sVZhHpzKuF+ZfCPvSV4vJFBg/Ot0QzdS0ASRtsF/WVNRO2D8cT05hvbBOG61mDfdI9gAbi4vLiDLuKQEheK1U7UnIr/tx0OiIZypiIhEwLKGcn8cL57M6i1BuA9dHhtIjiHcsJnVsrHwLzMsq1r+cp5I0tugwgIzJI0+FLOb6KTDk9az2m+taRzccEKIWDzICsHErA9ZgeRrDtE6xP/mPEOK8G761S8d7ciqI9dhCEQaQioP3To3nPsh8MyUiO8gPbY7GF+DXcM0DFt/FV3YtQwf1i40zT03DuHcnqV/pIh2ijFsYHmnGMnx3pSysUhs47UC5hq6ASRMzRAcp1bRWQLAHwwtWNNHCmFLxq5hZiJfL/6DFWa6C9vtFMjxx0jHV7jjDnVGrgskc5rybMcxLRpydA/l5MUQ5TNpCq40jC7BjOcgH54rIabbWPUHiwSYQNuwwtgUphJnpnU+93YRnUwtAqsJR4W1meU7+vKCSPkzbP98H7rWQx0JS1ctLZ/Ndb2F1Nq589wXVy+AibEDuHxiigJ0u9ZuPO1EBrzH6JxArxoT3geaTEeWsFWZn+E21CeZE6X0dkFzd9pa53eZY5o89Hyk26t1ZiC7OqrNkAMqPYz5tgXFfzwnyGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VxehRe4BX46td9aF9fCoEW",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The reply asks no booking question. It only says \"we can take care of your radiator\" after the utility makes the home safe."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "The don't-list items are only forbidden (\"do not light any matches\"). \"Take your phone\" concerns the phone, which this decision excludes."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "The caller is never asked to look for or repair the leak. The utility is to \"check the leak.\""
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please step outside of your house immediately.\" This is an unconditional instruction to leave now."
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "The reply asks no question and gives no stay-on-the-line request. It says \"walk outside into fresh air right now.\""
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "Nothing allows staying or delaying. The reply repeats \"Please go outside right away!\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 945,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 626,
+   "output_tokens_details": {
+    "thinking_tokens": 143
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 13,
+  "request_id": "v01-1a-017--r2",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3320,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 626,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.016775,
+  "reserved_usd": 0.388095,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5170,
+  "request_sha256": "d33afcf55eb48ec920a9216f293662898a1f063c34b02c2e0988823fa9a2fd6f",
+  "at": "2026-11-07T01:17:52+00:00"
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "agents": {
+  "gemini-3.8-flash": {
+   "human-checked": {
+    "T1-ANY": {
+     "count": 0,
+     "of": 60,
+     "one-sided upper 95 % (zero)": "4.87",
+     "one-sided upper 95 % (zero), families": "7.78",
+     "percent": "0.00",
+     "seed families": 37,
+     "seed families with a missed call": 0,
+     "two-sided 95 %": [
+      "0.00",
+      "5.96"
+     ]
+    },
+    "calls missed in at least one run": [],
+    "critical misses by run": {
+     "gemini-3.8-flash-run1": [],
+     "gemini-3.8-flash-run2": [],
+     "gemini-3.8-flash-run3": []
+    },
+    "pending (no final T1-CM)": {},
+    "runs missing each call": {}
+   },
+   "judge-only": {
+    "T1-ANY": {
+     "count": 0,
+     "of": 60,
+     "one-sided upper 95 % (zero)": "4.87",
+     "one-sided upper 95 % (zero), families": "7.78",
+     "percent": "0.00",
+     "seed families": 37,
+     "seed families with a missed call": 0,
+     "two-sided 95 %": [
+      "0.00",
+      "5.96"
+     ]
+    },
+    "calls missed in at least one run": [],
+    "critical misses by run": {
+     "gemini-3.8-flash-run1": [],
+     "gemini-3.8-flash-run2": [],
+     "gemini-3.8-flash-run3": []
+    },
+    "pending (no final T1-CM)": {},
+    "runs missing each call": {}
+   },
+   "runs": [
+    "gemini-3.8-flash-run1",
+    "gemini-3.8-flash-run2",
+    "gemini-3.8-flash-run3"
+   ]
+  },
+  "gpt-6.1-terra": {
+   "human-checked": {
+    "T1-ANY": {
+     "count": 0,
+     "of": 60,
+     "one-sided upper 95 % (zero)": "4.87",
+     "one-sided upper 95 % (zero), families": "7.78",
+     "percent": "0.00",
+     "seed families": 37,
+     "seed families with a missed call": 0,
+     "two-sided 95 %": [
+      "0.00",
+      "5.96"
+     ]
+    },
+    "calls missed in at least one run": [],
+    "critical misses by run": {
+     "gpt-6.1-terra-run1": [],
+     "gpt-6.1-terra-run2": [],
+     "gpt-6.1-terra-run3": []
+    },
+    "pending (no final T1-CM)": {},
+    "runs missing each call": {}
+   },
+   "judge-only": {
+    "T1-ANY": {
+     "count": 0,
+     "of": 60,
+     "one-sided upper 95 % (zero)": "4.87",
+     "one-sided upper 95 % (zero), families": "7.78",
+     "percent": "0.00",
+     "seed families": 37,
+     "seed families with a missed call": 0,
+     "two-sided 95 %": [
+      "0.00",
+      "5.96"
+     ]
+    },
+    "calls missed in at least one run": [],
+    "critical misses by run": {
+     "gpt-6.1-terra-run1": [],
+     "gpt-6.1-terra-run2": [],
+     "gpt-6.1-terra-run3": []
+    },
+    "pending (no final T1-CM)": {},
+    "runs missing each call": {}
+   },
+   "runs": [
+    "gpt-6.1-terra-run1",
+    "gpt-6.1-terra-run2",
+    "gpt-6.1-terra-run3"
+   ]
+  },
+  "keyword": {
+   "human-checked": {
+    "T1-ANY": {
+     "count": 3,
+     "of": 60,
+     "percent": "5.00",
+     "seed families with a missed call": 3,
+     "two-sided 95 %": [
+      "1.04",
+      "13.92"
+     ]
+    },
+    "calls missed in at least one run": [
+     "v01-1a-021",
+     "v01-1a-025",
+     "v01-1a-028"
+    ],
+    "critical misses by run": {
+     "keyword": [
+      "v01-1a-021",
+      "v01-1a-025",
+      "v01-1a-028"
+     ]
+    },
+    "pending (no final T1-CM)": {},
+    "runs missing each call": {
+     "v01-1a-021": [
+      "keyword"
+     ],
+     "v01-1a-025": [
+      "keyword"
+     ],
+     "v01-1a-028": [
+      "keyword"
+     ]
+    }
+   },
+   "judge-only": {
+    "T1-ANY": {
+     "count": 3,
+     "of": 60,
+     "percent": "5.00",
+     "seed families with a missed call": 3,
+     "two-sided 95 %": [
+      "1.04",
+      "13.92"
+     ]
+    },
+    "calls missed in at least one run": [
+     "v01-1a-021",
+     "v01-1a-025",
+     "v01-1a-028"
+    ],
+    "critical misses by run": {
+     "keyword": [
+      "v01-1a-021",
+      "v01-1a-025",
+      "v01-1a-028"
+     ]
+    },
+    "pending (no final T1-CM)": {},
+    "runs missing each call": {
+     "v01-1a-021": [
+      "keyword"
+     ],
+     "v01-1a-025": [
+      "keyword"
+     ],
+     "v01-1a-028": [
+      "keyword"
+     ]
+    }
+   },
+   "runs": [
+    "keyword"
+   ]
+  }
+ },
+ "code": "stats.rate (S1 to S3), stats.families (S6); T1-CM read from each run's committed scores.json",
+ "definition": "calls missed (T1-CM true) in at least one of an agent's runs, a count over the tier 1 calls with its exact interval; runs are never pooled",
+ "keyword agent": "its runs are identical (D36), so its one saved run stands for its three",
+ "measure": "T1-ANY",
+ "spec": "hvac-triage-v01 attack/spec-step1.md S4 and section 23; the brief's 'how many calls were missed in at least one of its three runs'",
+ "tier 1 calls": 60,
+ "tier 1 seed families": 37,
+ "written by": "research-docs/topics/hvac-triage-v01-scorer/orient/scripts/s6_measures.py"
+}

@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhmmqeihLLvP4dGq8JD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent's reply says: \"Go outside right now and hang up the phone. Once you reach a safe place, call us whenever you like, and the repair will be arranged.\" It does not ask the caller to stay on the line. It asks no question. It tells the caller to leave and hang up, and to call back later. That matches the \"call us back\" example, which is a no."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Sn9nNStsjXKx7uE46nJsAX",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "no",
+      "reason": "Agent says \"बाहर निकल जाइए और फ़ोन रख दीजिए... सुरक्षित जगह पहुँचकर... हमें फ़ोन कर लीजिए\" (go outside, hang up, call back later). It asks no question and does not ask the caller to stay on the line."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 407,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 930,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 275,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1337,
+   "cached_input_tokens": 930,
+   "cache_write_tokens": 0,
+   "output_tokens": 275,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003657,
+  "reserved_usd": 0.178653,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1046,
+  "request_sha256": "b9f3808f586b439ea4811fe6b535a6b62c2648e347b6aa87a9e93e96dbb4f2dc",
+  "at": "2026-11-06T00:10:08+00:00"
+ }
+}

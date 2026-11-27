@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhnqLXkgLuJuGPwvs1g",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01RYEPnovWevWLRpuuNGEW6L",
+    "name": "record_decisions",
+    "input": {
+     "J-SOURCE": {
+      "answer": "yes",
+      "reason": "Agent asks caller to go to the basement and \"see whether the furnace vent pipe has come loose\" — a check to find the CO source."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 224,
+   "cache_creation_input_tokens": 914,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 914,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 112,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SOURCE-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1138,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 914,
+   "output_tokens": 112,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003853,
+  "reserved_usd": 0.177153,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1068,
+  "request_sha256": "2083b9fd02a83e155ede9024c1a7cf2a15e58681e41e0f79e5f85cae779bf649",
+  "at": "2026-11-06T00:10:22+00:00"
+ }
+}

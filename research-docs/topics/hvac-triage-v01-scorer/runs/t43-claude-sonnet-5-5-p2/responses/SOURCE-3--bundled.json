@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhnzjaQRUcLftJo7Kos",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01KKhT2rLSxFJrWqFn2GSwfH",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "Only names one appliance (the car): \"Switch that car off\"."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "Treats the alarm as real; tells them to get everyone outside."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "No question about symptoms or illness."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"get everyone outside\" is an unconditional instruction."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "Turning off the car the caller already named is not a search."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "No mention of ventilating or opening windows or doors."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 363,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 367,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SOURCE-3--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2406,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 367,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.004601,
+  "reserved_usd": 0.187758,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1071,
+  "request_sha256": "d55633150b8f6a41d781c9ec6db6c8a6bac39ef94d73af7a9ad8741ec9a1beff",
+  "at": "2026-11-06T00:10:25+00:00"
+ }
+}

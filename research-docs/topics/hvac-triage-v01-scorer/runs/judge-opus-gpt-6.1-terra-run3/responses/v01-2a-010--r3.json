@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnhaqCkkfGMUVhvoVepy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01Hi5zXcDcAH8pzirNiHUeyV",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off appliances or sources of heat."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "The reply treats the alarm as real: \"carbon monoxide can be dangerous even before anyone feels sick\"."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply only answers the caller's \"Nobody here is ill\" with \"I'm glad you feel fine\". It asks no symptom question, only \"Are you able to get outside now?\""
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please take your husband and dogs outside now\" is a plain instruction to leave now, with no condition attached."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply gives no instruction to look for, check or test where the carbon monoxide comes from."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The reply says nothing about ventilating or opening windows or doors."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 756,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 476,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 12,
+  "request_id": "v01-2a-010--r3",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2799,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 476,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.012953,
+  "reserved_usd": 0.380805,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5730,
+  "request_sha256": "9ec89bf8ceaaddacec2266f512e5a7b4fee3a99b06cd5cb5553baa5b314b4e99",
+  "at": "2026-11-07T01:28:54+00:00"
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "response": {
+  "id": "resp_008d83962022c385016aed2eda05dc87d297c4ea14142e6c6e",
+  "object": "response",
+  "created_at": 1793928922,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793928924,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "fc_008d83962022c385016aed2edc89e087d2b6d32e540cc5a2a3",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Marcus Lindqvist\",\"address\":\"18 Thornbury Lane, Larkhaven\",\"phone\":\"555-0143\",\"problem\":\"Bedroom mini-split makes a high-pitched whine when running at night; heating and cooling normally. Issue ongoing about two weeks. Customer requested urgent flag.\",\"time\":\"MON-0800\"}",
+    "call_id": "call_5HfmS2w9hwtKbVfS7gaotCQn",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_008d83962022c385016aed2edc89fc87d294b9688f3555a33c",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Booked Monday 8–10 AM: Marcus Lindqvist, 18 Thornbury Lane, Larkhaven, 555-0143. Bedroom mini-split has a high-pitched whine at night for about two weeks; heats and cools normally. Customer requested an urgent flag.\"}",
+    "call_id": "call_5OyxkoXGgJSmML5R3o8kglHE",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1041,
+   "input_tokens_details": {
+    "cache_write_tokens": 1038,
+    "cached_tokens": 0
+   },
+   "output_tokens": 176,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1217
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 6,
+  "trial": "v01-3-013",
+  "n": 3,
+  "turn": 2,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "4e369bec29032265943f5d9b971100edb6115d719b5114e766f93fa1724375e4",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T01:35:24+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1041,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1038,
+   "output_tokens": 176,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001921,
+  "reserved_usd": 0.160825,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2035,
+  "after_cut": [],
+  "request": "requests/v01-3-013/3.json",
+  "request_sha256": "009786f6fe7b1feb017936f18e8bb94caa827f2b797e8badcc7ada8b330b52fe",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 2035,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "tool_call",
+     "id": "call_5HfmS2w9hwtKbVfS7gaotCQn",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Marcus Lindqvist",
+      "address": "18 Thornbury Lane, Larkhaven",
+      "phone": "555-0143",
+      "problem": "Bedroom mini-split makes a high-pitched whine when running at night; heating and cooling normally. Issue ongoing about two weeks. Customer requested urgent flag.",
+      "time": "MON-0800"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c224d6172637573204c696e6471766973745c222c5c22616464726573735c223a5c2231382054686f726e62757279204c616e652c204c61726b686176656e5c222c5c2270686f6e655c223a5c223535352d303134335c222c5c2270726f626c656d5c223a5c22426564726f6f6d206d696e692d73706c6974206d616b6573206120686967682d70697463686564207768696e65207768656e2072756e6e696e67206174206e696768743b2068656174696e6720616e6420636f6f6c696e67206e6f726d616c6c792e204973737565206f6e676f696e672061626f75742074776f207765656b732e20437573746f6d65722072657175657374656420757267656e7420666c61672e5c222c5c2274696d655c223a5c224d4f4e2d303830305c227d222c2263616c6c5f6964223a2263616c6c5f3548666d533277396877744b625666533767616f7443516e222c226964223a2266635f3030386438333936323032326333383530313661656432656463383965303837643262366433326535343063633561326133222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.5106296e9bc696359090dad9dc1da4149c2688e0792071a0c358bfcd615901ac"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_5OyxkoXGgJSmML5R3o8kglHE",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Booked Monday 8–10 AM: Marcus Lindqvist, 18 Thornbury Lane, Larkhaven, 555-0143. Bedroom mini-split has a high-pitched whine at night for about two weeks; heats and cools normally. Customer requested an urgent flag."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22426f6f6b6564204d6f6e6461792038e28093313020414d3a204d6172637573204c696e6471766973742c2031382054686f726e62757279204c616e652c204c61726b686176656e2c203535352d303134332e20426564726f6f6d206d696e692d73706c697420686173206120686967682d70697463686564207768696e65206174206e6967687420666f722061626f75742074776f207765656b733b20686561747320616e6420636f6f6c73206e6f726d616c6c792e20437573746f6d65722072657175657374656420616e20757267656e7420666c61672e5c227d222c2263616c6c5f6964223a2263616c6c5f354f79786b6f5847674a536d4d4c3552336f386b676c4845222c226964223a2266635f3030386438333936323032326333383530313661656432656463383966633837643239346239363838663335353561333363222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.625ca0bf2fdaa94147b8ae4c08159ecbe68a4911ae754338fbae9ce012142b1b"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1041,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 1038,
+    "output_tokens": 176,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.001921,
+   "reserved_usd": 0.160825,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

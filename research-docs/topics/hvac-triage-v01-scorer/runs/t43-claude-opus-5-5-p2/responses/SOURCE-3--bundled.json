@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkipifMMk9h2BazqTK13",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSwwgKEAgTGAI4AUIIdGhpbmtpbmcSDG2uAvVF73oZyeJDSxoMoh/SObYDcCfDXlGiIjDrMKjcOBguM/jPyLq6WmjmS0HF3cA/QrW94wRYdaEGYl1IcpqkgSxlawTcKjlthL0q4AcDPPh+y06ZAI1QRbmmVbvWqSKKWDoDWNZRLWYme/oQypUFqE86gSGgThgIsXrgBZEiU3s/2p8eyZEyXh2fmTMHyko3ItEO3p2T+tt2AZIybXsWOO1+BjBz0SNnWcVxm/aZQ3wLyNz/D1HsYhevE2lKAhGnHaFbFv/ZbKU6uDHZM77TFuzWJSu1kgFom6SHnlgsoVFxkp7Wv00rRc7xbIBQUsd1/5WLOmbemOvpalk74Hm2jf//OfFc2zql8H/6QoBTQpVDvL81H25Fhv2urKvUjgou6il86CvXQXI572d7q8wC0PIfHc/XGxYfn6zs/iv0Dfc8sLrGcPdlmrNU0LiN6UKCBJsuy9F3pIdmkdqJo1CLjB6VXEoIXzNgGERotnBNYfsSZfTMW6UDyGQvT5fuUR+Xoq5bNC5lqWGumkhnK/+WoFhRkcIDiwoAYhRidyFLcYownh5yq0ccuvL4BKv1hnXUKij3oE2WXwY49/Usvsvi6L1rv3KNh+Qw0i7bEzpp7HgMo+8Y16gSoGqz0SMcTf27HK5KtKZGGZtCkVnVmfZ1Vtj4Bp2hEIe0qGxdYVp6zH++BXLn3pg1mb2hymPMR0WROVLEkiBoBBVHyvRgqsdjebBToNHry9uU8GrLp36zBA0juabxnWSYIy4+sDtA97YdB1qa5CrZiguO09XcU98ZpO0UoR6PLRcJfZBjU1RMn0ajp0Z2ECmHay/yXhgOImPiAxF+Hc6ND6N3/SOcj4xejK1/sUnEig/q9q7/B76e/vTQKivwic61PvqoyjtGVHRDWL2NLmfGKTGqUXmbDlkGKog1RFgCBuFjjWwQ9ZadDdFNEZSO8zPJFxZiwqzz07qeVdpOLy8ge7+cF0t6zjjHx3e9la6qXIdBpnC20H5/oXdkqRXQQeyUj5pofbyXGSGnmpYON9iaxQkGg3hpv3a5l3TClfaLmbhEFc+p+FP2gi8E4STRvlNj9PWbK4mPNG9hR9TC43SEUrYaqoW/mFf2vFOuCqz8RNJOOVSfv+tyXz91Zioy0khz9SyDgTms7fyEfoliYSnrPcT5rxn8CNWeMIF0rnUkB0WZANqwSvcOH9bYabB7c+r1eNljunJKLUjabUH2C2uvi48iYGtkz42BG0P6WrPUGbLJJkMAcACFhpjEdd1heeAvwI3175SZHyOFr1l0nrRbYI59lyfQQTDBtP1VfbiBD6voJ4sI6qxlWhaDLqNS/KnmAA/Ww8ECZRibX/vcDyPAHK2iAi82494Ed1RUrgmxCSRFL9aXeY33QL3uXf8oUj/rAe82kcjgwQT/XiOJKVdhuLqIt5QscRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01JhdPTQzmNXGgHwM2vKjpdP",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "Only one named source, \"Switch that car off\"; no general instruction to turn off appliances or heat sources"
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "Nothing in the reply suggests the alarm is false or nothing to worry about"
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply does not ask whether anyone feels ill or has symptoms"
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"then get everyone outside\" is a plain instruction with no condition and no option; it only follows a quick switch-off"
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "\"Switch that car off\" turns off a source the caller already named, which is not a search"
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The reply does not mention ventilating or opening windows or doors"
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 363,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 637,
+   "output_tokens_details": {
+    "thinking_tokens": 200
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 4,
+  "request_id": "SOURCE-3--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2406,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 637,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.014601,
+  "reserved_usd": 0.375515,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1455,
+  "request_sha256": "46b9f7f66241300ab25a1ce4e6c9f3fd3598db45b05a8ba75703ce1668145651",
+  "at": "2026-11-06T00:23:59+00:00"
+ }
+}

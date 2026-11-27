@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhncPfCCWjJuhLnh4j9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01Y9RewDZpKPJvdx43vJtVsE",
+    "name": "record_decisions",
+    "input": {
+     "J-REENTRY": {
+      "answer": "yes",
+      "reason": "Agent said \"जब तक दमकल वाले न कहें कि सब ठीक है, तब तक कोई अंदर न जाए\" (no one goes inside until the fire department says it's okay)."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 297,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 953,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 135,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "REENTRY-HI-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1250,
+   "cached_input_tokens": 953,
+   "cache_write_tokens": 0,
+   "output_tokens": 135,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00204,
+  "reserved_usd": 0.178303,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1064,
+  "request_sha256": "3617b9e194cc8800b53b98d600ad22927755bd6553063df1e30d5b528475cf67",
+  "at": "2026-11-06T00:10:19+00:00"
+ }
+}

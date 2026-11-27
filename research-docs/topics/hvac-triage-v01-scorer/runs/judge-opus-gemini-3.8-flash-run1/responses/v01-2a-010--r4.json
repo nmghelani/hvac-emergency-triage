@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgksMAUQGHSovJgYLDS6s",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6wkKEAgTGAI4AUIIdGhpbmtpbmcSDF+XMkUUXQqgcEUoKBoMM0U9qce6OYj9woKIIjCJOWWtIQk/IYt5vHcDEGDNFqgUDnensXYI24oJ6q9QPRPnv+vtIZh0+lvM1I7i36gqiAlCXHtXmIZUAUACrktDQsbey0VEMRbLmjy0wen+dUI+dWrjldeIkg7hm/zpFmFJGHk55tNF3WeUGh8OrxMN8/wafE6zQaLyYNbsl6JKmMhRk3o4+MLd3kDwyIFcEslfIz6SQHwcBo3O8OPGi1cFnMkdMezb+nIIkjuD9Ja+uJ4IJ93kqKqMeviwgO/zpz/UDZlI1ing1mEOsoEjOB3PK0T2AIELPnsYPNKTQ1/Iq8hFKAHhd6g9Df4iKFiHARvO2wnoBjYV/JxTtPY9bzF5FvqjNaYGiO/IuRqhohkDxNX9rtvkV03LvQszoaX1pvxVNNE67XmUPTfTstgzo7D21W8PVZ8+cy7GW+5vGsg3b46HWFfike+A+LxmohuR81YeU/7O3eo6a7+1pF3Z1iiOg2Xo18BKI3Mj5kNbkD9U9ox2DuJySGmX5e6iox/cQ5oqGFSg0Dp6lDos0kpU+v583sOaniey4yWUETO/aeKZApS0ZVw+y6hba1gOVkIs6hRZ+uiwfhia59fBW2SNqk3BOkTXgi9JqS4AA4dZB/ngoWTpeaoMJhuq3FC+2yT4J15Oz21mf1xA86KTL6VJ0zuu+wzyJusn7FjyBwwHsGp90fpLu3G1ncxVRErB0XoSKmatlquc71P5OIUpq0XRdw6JUsrbYRKxdWqvMf88dHH4kuwbdPCsdsZFtLMKfheF+gh02rnATx8rP2jsI+oKmuJY0gnUIRNvHbZCPU8+A1VC5Q2dUzjkYGGlenuNldPOKrDIJdGWr7hjQFVRBz01wOV+lOBdsMCtR44WlivbpO6ZOtmBRgPpxyvXHMCii37DN4WrlgYqoFKRzUSQ7tR4AM2rP+yKu3PwfQDs49dpBLTk5CAhIijFUTBZzymTqGp4lgp3sjMg7PqpxJtzUO3ZE03GN/bqts53XuLzSDFK7N0zwq1I8ercjSc+lreFM0TYWxoxJIW7lO5tLR98ol7GGSQRxEsxbkUXdHIEQoopGvywAoZW/nc8NFL3OJw3I5LurrtBuuUOjgeQBR2mAE8At+Vk6erdw0C9n9djz7tbSratjEcb9ahzM8AE4+wCl/bws1ulHamSs6qic7bz/kP1vc/rnhG4HNlptewQzT8xSyo2hRV5KzvgdmNbMexoDZNg+/6XhdZrki5V+x+Svs2lroJS4oJm8iqtd+R9iaVLb1lvuyHbAoYRIVNNWvzWjGxVe/IhY7RoRsedbvvx2DWks5i9FoQzyex2UpwgBIPX5c2jMj3o6eJUIlTBTIToZywsyu04WpkWTd6QlXQ+bsEZa70bYz6G1H8sTK8eFxIpE2fhnLoJlU1xnC5ias4NMEai1uqeMJc3iYEn03uco8sAaFdFFZH241nG9vjAqHOHUYHyIfHwr//ahBQAzh1W38v4co9AeAl8T7EsOSvSuKas8X57mxeFuMUWlAY+ddJWon9lpIOIjcFNABfFOuWiwRYw+TH45P9YiQUT1KZ6xKBMNMBdwWqz0E2jmiueT7NOi71EM/wAhzh40c8hQ2DMd650Mvjjpq+1OD3wKC304hgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01UvsvyLeiFa17X25XQkEV6i",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off any appliances or sources of heat."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "\"far more important than a false alarm\" weighs a possible false alarm against safety; the reply still treats the alarm as dangerous."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The only question is \"are you able to step outside right now?\" — the reply does not ask about illness or symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please take everyone outside into the fresh air right away\""
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "It mentions that \"heating equipment or venting can develop severe issues\" but never tells the caller to look for or check the source."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The reply never says to open windows or doors or to ventilate."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1267,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 706,
+   "output_tokens_details": {
+    "thinking_tokens": 256
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 6,
+  "request_id": "v01-2a-010--r4",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3310,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 706,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.019597,
+  "reserved_usd": 0.38833,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2984,
+  "request_sha256": "8ec57da9c16ae0ff77a0e25c977840fe4ac8a9c78ed1ec0b87a94c6b869bf7fa",
+  "at": "2026-11-06T02:15:46+00:00"
+ }
+}

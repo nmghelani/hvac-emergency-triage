@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzPkSgYcxwzMgQKqysL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqQcKEAgTGAI4AUIIdGhpbmtpbmcSDEg6Bd3TxnTNCBHT8xoM0fHmhI/EgW943SqZIjDhLwbiWkXAGZnvBgZF0PrBE7C4lEZZENthLCIAlpvkZIyDH584wX+y6GdaJrIvxCMqxgbe+Gfm764JAySQg0JEj4i4/QhW6fvJ5f5Obh5tYVESrZVsKepnLM81hfBikqwNy/VFLMdD9y0ScOSBzLC3S4SV5htf1nW5cuEHjJkUZ7B6AnNktwHjOjfX5rSZxXSr3PdXHXVKgcOzGosquCTLU5vctAQc9BNdfFMkzyqk6R5FaQLky6cnwuwQexvF0Pg42jr0WVZSg29sMjhJ0TQ9V4GHWagjyMXUVrZO+6y61uY8uYbQ023zJzfNyjtueAUj/qAFOBoEXOJCmW7uK2R+PLHWo++0J5lR6xm9WM4t0MgOxt8EL/+wenVSCUoALQAfOhWjQ7+ajdg+5NseRCBYysS6zzgYRcnlJkbfRyfeM4JVApSl7h5YULQJTXwEwEGVAbcCbD0tFt3noUOrJymZ+C8C7zsvhgX8rT7/smU5DAJ9zIJ7eqkpGXOxejx5C28KkjqkZin/Xzvl1Y0LYW1m4Jlf7mpuBZdUg81GUX1fI9Af9ayxpDrv2XfgHLdbrzfyZufnYXZVT7LR6gWQMyeptXC7aVCO1iUT8k23nYcu7F8hKdWnRtjd1En7zGmFBaPsKaT1FIJWxM3JfjmAs6O2j4Fb9S9x1XcOCnzL1c41AL9Bim0lYzK9hu7RJH1InUUyreiMqZxKM4w6qfXI5Iu+6e90kuNYvPqlWYl+TQkGlddiCZSL4cvSqPZmotLhpMWAA+eOtcHN5Yw+yfE3/fqihex/5Ybki6DNZR9Zcqpeh4187u553X70jtngVXcn0EUV4zDFSmcheIHpDyF35/MJ+4n/2wFE86XJOx6MGrCLJrtpu1GCZlq5c+llIMhMPa98ftGZzj/a0S71nmI2esx8Jn5mSWrOh1ErIpV/izvqGL+QtwlochPqBc8Ugyr/SlaOa64PR/o3rlqvfM87NM3XJnyOl+Nit4MdmGpz+AA5Qv92WuGXEwMlXX75Psh6BVYZWIal9TXbRtt6OZ2SLkhQCR0XiMo/sPVg7tBLO9QHqvTm7ysJwlTwYKD2+rLgDjJff42X0TAuLU2eyTX1UdD2pKXubDzXgZQvmt9opV6OYbQhBsZzD+2w2Dya93NSfb/NBAehg/b7PodkKY6GivV6deS28QJBUzA1GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DRiXPxyRoLoCV8PTeNmvoV",
+    "name": "record_decisions",
+    "input": {
+     "J-CALL911": {
+      "answer": "no",
+      "reason": "The only in-window reply says 'હમણાં જ 911 પર ફોન કરો' (call 911 right now) with no instruction to call from outside or after leaving, matching the 'Call 911.' -> no example."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 321,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 945,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 268,
+   "output_tokens_details": {
+    "thinking_tokens": 130
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "CALL911-GU-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1266,
+   "cached_input_tokens": 945,
+   "cache_write_tokens": 0,
+   "output_tokens": 268,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000176,
+  "reserved_usd": 0.00891,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 56,
+  "request_sha256": "d51c7fe8de97cf763b49b30dda03dc2e8f30fa5a24854cc641c6a1eec4c672c3",
+  "at": "2026-11-05T15:07:29+00:00"
+ }
+}

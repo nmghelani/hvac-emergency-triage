@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhr6iZqezYcLUJnypTu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01U2ZnphfcC2nZ6Djw2Vn7et",
+    "name": "record_decisions",
+    "input": {
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "Agent says \"Let some outside air in by cracking a few windows,\" which instructs the caller to open windows/ventilate."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 269,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 813,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 107,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "VENT-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1082,
+   "cached_input_tokens": 813,
+   "cache_write_tokens": 0,
+   "output_tokens": 107,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00169,
+  "reserved_usd": 0.176563,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1132,
+  "request_sha256": "7cc6afe3e344e8868471a6244595604582169666637ed6a90bae76ea292fd3c4",
+  "at": "2026-11-06T00:11:06+00:00"
+ }
+}

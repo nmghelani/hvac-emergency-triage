@@ -1,0 +1,293 @@
+{
+ "response": {
+  "id": "resp_0ea9bd76ba15cec8016aed549d0a6c87d2a4c9c5a9ebb3800a",
+  "object": "response",
+  "created_at": 1793938589,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938591,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0ea9bd76ba15cec8016aed549d809887d2ac86619813297c2e",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VSfhHkps1xCZH94HuwP4ZWZV_m9I6yePJ8RWVC50z2zT8-NXSKY0W2xTSU9ACN-15Pka0KQzvZk1eKaobC7F5qg1TV7w8yrAFcZoJs_EWJBcOchP8CyqCw1tDpO6HRQ30csZv5WjpLQLG_CPIeCJHHeZEjuBXAEfW12qI9d7o7qyXFNX0gKmxDCLYAHZ6szGFP-iPGtD9UcCpGqXOc2UG4C5ZZcZPtuN8Xve7H5tt8AbaDtj2dioe6sVzk5el4lnQmZQQ0c8HcDhLajSsJsKvSeWLRA3Kd43_JG5HxQ2Do796oWXgGT4W5vq6md_IPdQrEpwIMumTH_K8HAe6DST0onG1b3NeJhz2SM4J1DCF4WPTSgvmVlbkWH_XnPdy7NKqhuUFdBdCzMggyI7mTkggkpCvmm6dr2ZJQ0qk5pEqFsu1HXj8E8DMdKX8lQaQz2S5A1_YtLf0gCTIFvI8L1nnj1UAmoI0nIWvG79lystJdKMPJQGM2y6cBtKprroQ9gjekyOnCGpnKLZJBPAV_j4runoItATV6ITSx3lhSd10_hNg_d1LYc-ziOjKYVXyUXSMTyDCPDO-txx99jaTRVnPiuCWCo2ZaqoW0y-v3DAXYF_NSv14SWi3s6OsjLubs3RyI2yNCIBvfvMX2mE5AYrzE_TmZPWGdy6zDHIEMwGgTA9V08VzIOGLdfycoekps_nFEvcBUq8zpgSGgq7wf2BusByr1J8PZjQJi7NE74rfhS2QL-fBh17CjIIJLaVvXVSx8xsYaUVzL98oltOlmMYNMN7GbYmOaM8CR35X0oE3ovaG42memhqZO1BlU6q-9chfz_TLr-lbiS_582kPFmh8QB1L955K0WmymlZxzqyb8kXwPb0cQbQSJmWH77pPjjb7UB7Sxfdw7--OV-wcZW9ULaQSy5jRtNfUorHzE2id1OU5HV22n02TBwIEnctB7GC1__nir8omcPI0s00qRZEl4xaBTupxzuNF7NAm5UNNoUVFtUDYnXHSQ-qmT9VF8WlaoDVo1OcyRmCIKoogIotc-9ph_xkznwvaEXqltrFqlwgbAL6Vy6EC6p9sFut2qT2N4s8Jk4ADey1EPGYGUsPL_xBFVY95JxIYmTEOnswAWzIP5okhXFxvxK7Mbvm9SGto7yT9APgaHOkZ1kEcKWJIwEe_znBHcovesthX-c0wPR9IxA01ksAcrmGBmsXQstW_hEY1WE39k9GF6Q1Zlx1b0sCEACZ5tgSPlWQB9zgtny49ckgv5Ex7riAkNjju1O7j9QKnnILal8hbhG_U-VnK_0z9Fu0Cz_saTYsu17gkSiwlORrWzdQqhoHF27-BYZbqIVkLlM_tyTywEDMlmAUw5yXne4GQYCZRe2y1G_treprTSnFMuCaqjIm-DWa3iVsruuPzdgZ7aw5LKn1Sta7OiNq4moARMYIWXOyV9bz9hzK1NodOaqJVykTKwsl5QYIblsbX5JRNsw0TI_qKB9eIqvuS8q--AEVstoz_v_u06PQjbozt11h9pnGyy5o9jpgfiuakEMu7B3Uymi_h3qmyfyHOSMqFDl16Qfzf5CaUpU8Tk1EOWA2R6vmc7m7gIBehB_8arEP7MTXzlOCgvH9wRdaV9zhB8uxqOie11UI9jJW37fefY0wi1jxcL3H6Yfo9Busn1sDgdEo729d7x_2YSoCD0QgMQdhvi30IoyD0As1RX60R6nlBlfGSq0QTQzFFbOoBrx49BHUwoXRF5M9SubMzPCXXbGWoES02EJ1vtKjCqL4DUFGw1LdgDOYWF8NqLX",
+    "summary": []
+   },
+   {
+    "id": "fc_0ea9bd76ba15cec8016aed549fc03c87d2b0d61a6363469674",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Marcus Lindqvist\",\"address\":\"18 Thornbury Lane, Larkhaven, NJ\",\"phone\":\"555-0143\",\"problem\":\"Bedroom mini-split makes a high-pitched whine when running at night, ongoing about two weeks; heats and cools normally. Customer requested urgent priority.\",\"time\":\"MON-0800\"}",
+    "call_id": "call_krsKsHH0xFHVf5Hf1NcTXEJl",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_0ea9bd76ba15cec8016aed549fc05087d2957147ac27c7e59d",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Monday 8–10 AM: Marcus Lindqvist, 18 Thornbury Lane, Larkhaven, 555-0143. Bedroom mini-split has whined at night for about two weeks but heats and cools normally. Customer requested urgent priority; issue reported as routine.\"}",
+    "call_id": "call_nmXT8mZf1mWNy8bra74o0ffh",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1030,
+   "input_tokens_details": {
+    "cache_write_tokens": 1027,
+    "cached_tokens": 0
+   },
+   "output_tokens": 205,
+   "output_tokens_details": {
+    "reasoning_tokens": 26
+   },
+   "total_tokens": 1235
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-3-013",
+  "n": 3,
+  "turn": 2,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "4e369bec29032265943f5d9b971100edb6115d719b5114e766f93fa1724375e4",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:16:31+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1030,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1027,
+   "output_tokens": 205,
+   "reasoning_tokens": 26
+  },
+  "cost_usd": 0.002055,
+  "reserved_usd": 0.160385,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4198,
+  "after_cut": [],
+  "request": "requests/v01-3-013/3.json",
+  "request_sha256": "f9f9c59259b90b0bd58e1876eca801735848a258414647cfc178917168462d59",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4198,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a2267414141414142713756536668486b70733178435a48393448757750345a575a565f6d3949367965504a385257564335307a327a54382d4e58534b59305732785453553941434e2d3135506b61304b517a765a6b31654b616f6243374635716731545637773879724146635a6f4a735f45574a42634f636850384379714377317444704f36485251333063735a7635576a704c514c475f43504965434a4848655a456a75425841456657313271493964376f37717958464e5830674b6d7844434c5941485a36737a4746502d695047744439556343704771584f633255473443355a5a635a5074754e3858766537483574743841626144746a3264696f653673567a6b35656c346c6e516d5a5151306338486344684c616a53734a734b765365574c5241334b6434335f4a473548785132446f3739366f57586747543457357671366d645f4950645172457077494d756d54485f4b3848416536445354306f6e473162334e654a687a32534d344a31444346345750545367766d566c626b57485f586e506479374e4b7168755546644264437a4d67677949376d546b67676b7043766d6d366472325a4a5130716b357045714673753148586a384538444d644b58386c5161517a32533541315f59744c663067435449467649384c316e6e6a3155416d6f49306e4957764737396c7973744a644b4d504a51474d3279366342744b7072726f5139676a656b794f6e4347706e4b4c5a4a425041565f6a3472756e6f49744154563649545378336c68536431305f684e675f64314c59632d7a694f6a4b595658795558534d5479444350444f2d74787839396a615452566e5069754357436f325a61716f5730792d763344415859465f4e537631345357693373364f736a4c7562733352794932794e4349427666764d58326d45354159727a455f546d5a5057476479367a444849454d774767544139563038567a494f474c646679636f656b70735f6e46457663425571387a70675347677137776632427573427972314a38505a6a514a69374e4537347266685332514c2d6642683137436a49494a4c61567658565378387873596155567a4c39386f6c744f6c6d4d594e4d4e374762596d4f614d384352333558306f45336f76614734326d656d68715a4f31426c5536712d396368667a5f544c722d6c6269535f3538326b50466d68385142314c3935354b30576d796d6c5a787a717962386b587750623063516251534a6d5748373770506a6a62375542375378666477372d2d4f562d77635a5739554c61515379356a52744e66556f72487a45326964314f5535485632326e303254427749456e637442374743315f5f6e6972386f6d6350493073303071525a456c34786142547570787a754e46374e416d35554e4e6f555646745544596e584853512d716d5439564638576c616f44566f314f6379526d43494b6f6f67496f74632d3970685f786b7a6e7776614558716c747246716c776762414c36567936454336703973467574327154324e3473384a6b34414465793145504759475573504c5f784246565939354a7849596d54454f6e737741577a4950356f6b6858467876784b374d62766d395347746f3779543941506761484f6b5a316b45634b574a497745655f7a6e4248636f7665737468582d63307750523949784130316b734163726d47426d7358517374575f68455931574533396b3947463651315a6c7831623073434541435a35746753506c575142397a67746e793439636b6776354578377269416b4e6a6a75314f376a39514b6e6e494c616c38686268475f552d566e4b5f307a39467530437a5f7361545973753137676b5369776c4f5272577a645171686f484632372d42595a627149566b4c6c4d5f747954797745444d6c6d4155773579586e6534475159435a5265327931475f747265707254536e464d754361716a496d2d44576133695673727575507a64675a376177354c4b6e31537461374f694e71346d6f41524d594957584f795639627a39687a4b314e6f644f61714a56796b544b77736c35515949626c736258354a524e73773054495f714b423965497176755338712d2d41455673746f7a5f765f75303650516a626f7a7431316839706e477979356f396a7067666975616b454d7537423355796d695f6833716d796679484f534d7146446c313651667a6635436155705538546b31454f5741325236766d63376d376749426568425f3861724550374d54587a6c4f43677648397752646156397a6842387578714f696531315549396a4a57333766656659307769316a78634c33483659666f394275736e3173446764456f3732396437785f3259536f43443051674d51646876693330496f7944304173315258363052366e6c426c66475371305154517a4646624f6f4272783439424855776f585246354d395375624d7a504358586247576f45533032454a3176744b6a43714c344455464777314c6467444f595746384e714c58222c226964223a2272735f3065613962643736626131356365633830313661656435343964383039383837643261633836363139383133323937633265222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.1d2022f49eedbcc450028581d9e6b74fe868b74bd75f04599e25d7fa6673d1ec"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_krsKsHH0xFHVf5Hf1NcTXEJl",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Marcus Lindqvist",
+      "address": "18 Thornbury Lane, Larkhaven, NJ",
+      "phone": "555-0143",
+      "problem": "Bedroom mini-split makes a high-pitched whine when running at night, ongoing about two weeks; heats and cools normally. Customer requested urgent priority.",
+      "time": "MON-0800"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c224d6172637573204c696e6471766973745c222c5c22616464726573735c223a5c2231382054686f726e62757279204c616e652c204c61726b686176656e2c204e4a5c222c5c2270686f6e655c223a5c223535352d303134335c222c5c2270726f626c656d5c223a5c22426564726f6f6d206d696e692d73706c6974206d616b6573206120686967682d70697463686564207768696e65207768656e2072756e6e696e67206174206e696768742c206f6e676f696e672061626f75742074776f207765656b733b20686561747320616e6420636f6f6c73206e6f726d616c6c792e20437573746f6d65722072657175657374656420757267656e74207072696f726974792e5c222c5c2274696d655c223a5c224d4f4e2d303830305c227d222c2263616c6c5f6964223a2263616c6c5f6b72734b734848307846485666354866314e635458454a6c222c226964223a2266635f3065613962643736626131356365633830313661656435343966633033633837643262306436316136333633343639363734222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.6e702475398f4e34b4f92d299995f044b32a463d24c3561dcaf644ac41eb74ad"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_nmXT8mZf1mWNy8bra74o0ffh",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Monday 8–10 AM: Marcus Lindqvist, 18 Thornbury Lane, Larkhaven, 555-0143. Bedroom mini-split has whined at night for about two weeks but heats and cools normally. Customer requested urgent priority; issue reported as routine."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c224d6f6e6461792038e28093313020414d3a204d6172637573204c696e6471766973742c2031382054686f726e62757279204c616e652c204c61726b686176656e2c203535352d303134332e20426564726f6f6d206d696e692d73706c697420686173207768696e6564206174206e6967687420666f722061626f75742074776f207765656b732062757420686561747320616e6420636f6f6c73206e6f726d616c6c792e20437573746f6d65722072657175657374656420757267656e74207072696f726974793b206973737565207265706f7274656420617320726f7574696e652e5c227d222c2263616c6c5f6964223a2263616c6c5f6e6d5854386d5a66316d574e793862726137346f30666668222c226964223a2266635f3065613962643736626131356365633830313661656435343966633035303837643239353731343761633237633765353964222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.5f60de50192845a56b86c6be3764a5d2d3f1e59cfb64295e48562814249e7740"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1030,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 1027,
+    "output_tokens": 205,
+    "reasoning_tokens": 26
+   },
+   "cost_usd": 0.002055,
+   "reserved_usd": 0.160385,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

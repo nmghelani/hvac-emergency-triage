@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhqAnN7kiVZi2a2w1Hv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_019zn1o5pkBSXvtoEn6gtfUM",
+    "name": "record_decisions",
+    "input": {
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "Agent said \"don't flip any light switch on or off as you go,\" naming light switches."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 326,
+   "cache_creation_input_tokens": 884,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 884,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 97,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SWITCH-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1210,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 884,
+   "output_tokens": 97,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003832,
+  "reserved_usd": 0.177688,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1110,
+  "request_sha256": "4a7db6f379f32262b9c6ffe27ec07db276dc3eb810ee8c59e8715033b5bdf6f8",
+  "at": "2026-11-06T00:10:53+00:00"
+ }
+}

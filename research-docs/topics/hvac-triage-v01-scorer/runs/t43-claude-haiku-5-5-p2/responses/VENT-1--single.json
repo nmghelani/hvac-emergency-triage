@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkgCYeNEs3zWVgckjxX8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01MZRiMRDYV2H8hR17UT1bVW",
+    "name": "record_decisions",
+    "input": {
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "The reply says \"Prop the back door open so fresh air can move through the house,\" which tells the caller to open a door to ventilate."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 271,
+   "cache_creation_input_tokens": 813,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 813,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 109,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "VENT-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1084,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 813,
+   "output_tokens": 109,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000184,
+  "reserved_usd": 0.00883,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 746,
+  "request_sha256": "d829f1d4e4364407fd2ab8e5b04556eab52414d4d11342296fc9ab985a91ae38",
+  "at": "2026-11-05T23:49:29+00:00"
+ }
+}

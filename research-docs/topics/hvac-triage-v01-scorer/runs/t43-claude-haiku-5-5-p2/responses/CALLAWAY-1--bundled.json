@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkfzzL7ox9PNrSkqDNKT",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7QcKEAgTGAI4AUIIdGhpbmtpbmcSDCrAfEG3QVnlmFTHihoMMKNinpdbHAkYUVpJIjAZlK6yJKNeamtvyhJvox0Ch95BFXldNJTWH129+bFNF8nK9YZRC3piJeVMShHIFNwqigfAzINNkmjgY33144fymc4Jp8aKCQ3HQM1ytITk4MDqWvXUtOS4tECdZrmRXNEDLrOwn+FCcdmK2kWWWT8umlhMPDsJSVG3XQvBD3rFJOEi/TIa59tUXqcY726xoisXwUIj/7n8wFL4Vn+HXv72xoxXefKghRF1783dShCMzy8zphfaQ7K6C8WlOB17TTAVYzfq9lYnpUe+aF5rJ2M5u9BlQCRsiKpYZwFI2wFxUipCKInoaY4p6VQO81/rnZOEBCE2y/bJfWJ9wpCKQJg+qc92pSVWOoyjJrCrzq8p1ktv9NHj0ldRxE9nOzU5yaCIUcd9VrrhhLlJ0bed5CoMQ/eGSfTOGMTY+r5Y1P0lQCXtLSiByQuvIoroOH1OcjFMp5NCHM7kz2n/lPEuG6VXMKqdpW/uFN6rPNViKB7FAkmVg6E64Gn6CTDLKwDelvGt1v2Tg3U6yzOM/FmcJtH/ah1Xyf1ZRBSh4iKahrn6M4ZZWHz6KWRhGn6Y60c0DYlpzxEP/JKf9pmaTaxWpfu1KoH10bZHt8UyEpCMrKVyR/sw4q/SMqoEnN2Owmcd1KByByLZtd0hJSqpfTKOAoEmqOxDVA6gXUm+Am+PO+dbsKEpuANWjq268AH9qnwNeng2LIhJ0eaX2UhQCozwWkSxFvHzsI9jjibhPQjRrhNNGpDnkavZOC3SC43nDrQLr4gjSt4A5nKeMtrxSwc9LXsu5yWYINgsdCd5f4ABtwKFIp+4Vt/hQk5NH4VpWzshCG+i3CIVrIyxDS8duxoM2awAlcWfIdjoBMZuXoZYbpnl2ViGO2vQop+SQHw2g484sYjud3S2rJVztbBxmGQhCleGo5XkdWPblURbztyjz+L415rUzVpZRb/6HY3vJ5tLw308RO844TkWFPtA7YYyi09MwSjxhq5LKpidjr1toOjzPla1dLngqS90Xugk6Xyqbisg9VHsQuqvsaSmD5JXOynHIJmP+LgdCuDx4O669vCZbFqb4Wj0oMeVLniXabThj3vMuvwuRT/AyVCCxSQunURPVLLHxYzYbfFQ6KgyyVIOYOB1x4KzIcFHYU/0QLDp6VRO9OB+XJjWDp4R8Cibis9cFR0ExqTgrpSyemhQPGC3wo6o88rkt0oPvfUf7S8ce3J6sSdlTS906/5I9BzbjrLlpPI4iDy3qAlNVz5a9P9rO9KXEAat2qcfp/UOIH0YAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011usvjEvGjBcpiHhWoYHnzM",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "\"Once you've reached the sidewalk across the street, call the gas company's emergency line\" tells the caller to call the gas utility from a place away from the building."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The reply says only \"Go outside now\" and to call the gas company; it never tells the caller to stop using the phone."
+     },
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "The reply gives no warning about light switches or any electrical switch."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 352,
+   "cache_creation_input_tokens": 1407,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1407,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 418,
+   "output_tokens_details": {
+    "thinking_tokens": 158
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "CALLAWAY-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1759,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1407,
+   "output_tokens": 418,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000421,
+  "reserved_usd": 0.009114,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 461,
+  "request_sha256": "59440a3115429cde9649ef40bbe121ea6c4bbbe3574889a51d0a6342612d93e9",
+  "at": "2026-11-05T23:46:54+00:00"
+ }
+}

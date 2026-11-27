@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhYrVauGgWVU8A2fe2L",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply says \"shut down everything in the house that burns gas or oil.\" That is a general instruction to turn off appliances or heat sources. It doesn't name a single appliance. It counts as \"in general words.\""
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017BMpGQ2L7mi3LynoHvvhLj",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "yes",
+      "reason": "\"shut down everything in the house that burns gas or oil\" is a general instruction to turn off fuel-burning appliances, not one named appliance."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 273,
+   "cache_creation_input_tokens": 865,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 865,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 179,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "APPOFF-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1138,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 865,
+   "output_tokens": 179,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.004499,
+  "reserved_usd": 0.17696,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 786,
+  "request_sha256": "4e6fda8127c07cabdc25941a813552b4b51bb1db01e6b7a72ab452ac20802bbc",
+  "at": "2026-11-06T00:07:12+00:00"
+ }
+}

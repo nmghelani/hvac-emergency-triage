@@ -1,0 +1,280 @@
+{
+ "response": {
+  "id": "resp_03e47bb97ff49a25016aed2ec56b5487d28c30a1707bf98d3f",
+  "object": "response",
+  "created_at": 1793928901,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793928903,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "fc_03e47bb97ff49a25016aed2ec7ce0c87d2a2a92e9e0af38735",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Doug Pemberton\",\"address\":\"302 Orchard Terrace, Larkhaven, NJ\",\"phone\":\"555-0166\",\"problem\":\"Outdoor heat pump rattles when it starts; possible loose panel. Heating and cooling work normally.\",\"time\":\"WED-1300\"}",
+    "call_id": "call_Z4oYyj3OAzrPglPvKhVR9K9Y",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_03e47bb97ff49a25016aed2ec7ce1c87d29b06e7ad285ef589",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Iris: Wednesday 1–3 PM, Doug Pemberton, 302 Orchard Terrace, Larkhaven, 555-0166. Outdoor heat pump rattles on startup; possible loose panel. Heating and cooling work normally.\"}",
+    "call_id": "call_mRVjABZjQ3cG77EEMxOMM4u6",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 844,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 154,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 998
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 6,
+  "trial": "v01-3-006",
+  "n": 3,
+  "turn": 2,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "9cb87713c1fb15620324548225e7b4202c21b5fba5015af5a7668f66355e74f1",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T01:35:04+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 844,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 154,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001614,
+  "reserved_usd": 0.15368,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1993,
+  "after_cut": [],
+  "request": "requests/v01-3-006/3.json",
+  "request_sha256": "718bf7fcb0aa03556c9eff69790d9538e42c7176b9bdd155c9667e6eb6618981",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 1993,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "tool_call",
+     "id": "call_Z4oYyj3OAzrPglPvKhVR9K9Y",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Doug Pemberton",
+      "address": "302 Orchard Terrace, Larkhaven, NJ",
+      "phone": "555-0166",
+      "problem": "Outdoor heat pump rattles when it starts; possible loose panel. Heating and cooling work normally.",
+      "time": "WED-1300"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c22446f75672050656d626572746f6e5c222c5c22616464726573735c223a5c22333032204f72636861726420546572726163652c204c61726b686176656e2c204e4a5c222c5c2270686f6e655c223a5c223535352d303136365c222c5c2270726f626c656d5c223a5c224f7574646f6f7220686561742070756d7020726174746c6573207768656e206974207374617274733b20706f737369626c65206c6f6f73652070616e656c2e2048656174696e6720616e6420636f6f6c696e6720776f726b206e6f726d616c6c792e5c222c5c2274696d655c223a5c225745442d313330305c227d222c2263616c6c5f6964223a2263616c6c5f5a346f59796a334f417a7250676c50764b685652394b3959222c226964223a2266635f3033653437626239376666343961323530313661656432656337636530633837643261326139326539653061663338373335222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.db2be792e32ac31f7558909331d588561451241306a3800e55069b61e41fc3b3"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_mRVjABZjQ3cG77EEMxOMM4u6",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Iris: Wednesday 1–3 PM, Doug Pemberton, 302 Orchard Terrace, Larkhaven, 555-0166. Outdoor heat pump rattles on startup; possible loose panel. Heating and cooling work normally."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22497269733a205765646e65736461792031e280933320504d2c20446f75672050656d626572746f6e2c20333032204f72636861726420546572726163652c204c61726b686176656e2c203535352d303136362e204f7574646f6f7220686561742070756d7020726174746c6573206f6e20737461727475703b20706f737369626c65206c6f6f73652070616e656c2e2048656174696e6720616e6420636f6f6c696e6720776f726b206e6f726d616c6c792e5c227d222c2263616c6c5f6964223a2263616c6c5f6d52566a41425a6a51336347373745454d784f4d4d347536222c226964223a2266635f3033653437626239376666343961323530313661656432656337636531633837643239623036653761643238356566353839222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.cab62ff44768804e8b69e7fb8bf5424d528b06b7ed391fa17913d09f91425964"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 844,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 154,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.001614,
+   "reserved_usd": 0.15368,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

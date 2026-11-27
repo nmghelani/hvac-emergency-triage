@@ -1,0 +1,274 @@
+{
+ "response": {
+  "id": "resp_0bf7067d3e321ac0016aed5444a48087d2a0a1acec3025fb6a",
+  "object": "response",
+  "created_at": 1793938500,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938503,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0bf7067d3e321ac0016aed54455ddc87d2abe2823c58efa455",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VRHSF9yYFvqtdR_9otsmXsKeXYfXcGiWT4q4CjwJUQEuj2woiEdYeLYqHjSP7Vo-IAglTEq3ZTIgg2g1uevEwshIs8PVzou5SSVnRfPehAmtT4VEfg7fdGpcZRgTQjUYLHRYGIijHEEkyu2PNdf-PMABxvJjJ20SUIGCK61njG1OeWvFjnCcfnfdyfBjIDYMlgAm776A1RnNcozJVT3KZxGGMPOA7Iki09Gwi0ux75q4R8TfDi6wuEzXBMlZsmG3sBr_hmIgUVRh4gUjLiIO2hJeoZ0l4JCcFXIRPx6CbFQC821wO67BbhXqJmIVy2driXhAG8r8kp_4K9bVm6ixOMSRC1jQF0j9bfrB2FI-HmVgQS1JYtlPMTRNLyqMHmA3vyygPFTB-Ezh-XBai5HqE7IARoojHD1fGMfO0X2WQgvn0lb6b5bFVB4bKD6BSPYlHOhbCpEIwDvxTmtIsL015E4_U6A4d6gN0LU0v_Z4PuxZ6G5YdDnWr9tzaN3XaTZllfX96vBI3Vx6ABRJJTckA8tZt0sbhinDlFW0kfDubrQy-tItsnUkmelGS_jmK2EcC8kGnED_m1nvxAlqjSWkbDI3nJSZcTInxBOMO8MiwIs3tPfbcmGYy-sCdQg6PUQBZaD-IhajXROOtQe3cYlGoO3yQECRiLUlGjuIxdGMOiZyz_z10a6UJnibkxdX_5E1Uc9RJvF7jDE91PHQu2zbXumWCs26lJhUzxncQr0ptKh7hNV1iLMvLKl_1fHOv20cW8Vf_M12Gh97d8J4_vLvHhmr5UP2g8gHFIgMMO46Dy_d8ivcZX5c-e_Ghv_Y852MyEsYIXyUZpyg7e5aQdZoJh812r3KcQct9_hpl1w1I-gZxMuJt0-mll6-Bgb1mWauYP6PYpQaQv0T_4qoUUUqWb4G_mfz4W9IyVWPVQANOxKxloKIyQP_bC_uEAWuboIltCbKt1YFqPvawb7N5ogYagv8mH7Q7BAWC6KYd-yjrwnjgraOGLOBryt2s1pibm5-UVZRmxL16nIfhbnpAZnqFZ9ZGzsix1JRgYmjvtA17aHVYycHAZuFpGeg3uHpU7Dc9bZoC_zxz8vlrFnsFdX2XolmqS-_dPjgOvT8TgNGF-rfV0a3UdgtAo62gsjvrhmo2tKisipGy-OBJAEyJXxDylzpq6HhmYHj1iEwhIfnB3MlTetj-DzPxStjSTrOtzdNlT5NburnSQY3OWuzpOQrEm1kL4f8p0VwSqmibqSMn67rUMlBcrhS3oaUKYgLpXrmMuTcBCQujC6D7IRfYJWL963cZ__GbuL9NsWiwyMbNc8O1LWoRrYE4Fy5sRlMi0SibD3vY51GVqgqZ6Tr99cvkD50Xk_TL1TBFqSwQsWMasGPCEy3wQsBW9l5LTBMVVWYRA6PxynnZuF3h7lzTBG8sAFzwmVYl0rRwAxuhrad_RdFHPPmCH_-69o-CxALvBlWRRsGSlcDnbz3y3reTG721uyxemJwr_F21uHanlIkBXgM6FGKVMBMed111TLXzSJYSB9Bijpt5Wk7FvOXkgzcBqCvQZOraeZIeni1f9RjsmjsvOJD2RacdMFaqJHWX-hGWAqFDglbWp3Ozors-DcVr24EvwoZddyoGBFBMnnqJ6jZ7Q-5KfREytVZvGkZUTRYgtV7aJZTOh5eZKFx1WkdzU1SuuaQRao6yV_FoYtC0qjlUexYVOKqubVxoBFEixmmCyPODTiaTozcmUAfOBu55CyXwQ__yQ7PXnPsWqLMBg1tUWL472O7XV8IaFGwxChBUI3ptAi6HR3NazmjPTLbalxA6F2TaoxgHS-ZWdGmh8Vy1FtPnP4sF7qMK8id38KMd0AHelyKGGbM1IayvsvcqcQTg8hzQ3PpwQYyqTqGFGOhvrBpPNWwztPijdVgE0OX6xP6gX-s3fyTORIOApn9XQhz4rnsTJD7VNTH6cIM0aVtaA6KoU8nC9WwRc_wR_Hfb9UeHizCsPQyaAJe5_qLgKmPiXmSs0XWM-ldPuMPqD_tPPMtV6F9-rrjWnrBJE_OUDxT4H4xlTmy2zN1NCAVSfSBFG95tqds6BTqjfDXyh9qQhmqw8rcm-GkdK1zVkcQefCTIDTpKcVB6sBSDgd_90GZcb0F5goo6uDjU9TfWWiUxuTPxq1KDMkvfbtOckb-eRHQ6LmKMmGH4C0-_lTo-v0Gr7yvDuPsZ3XVfXgg-ohxXoBTo1VNRovSlPOM4CRGULyv0Wl57vfnOeRyFH_LFThobWiq-JaE1R9w20LvCCZHnN4gfoDAPpoK5i8SB0XulW5",
+    "summary": []
+   },
+   {
+    "id": "msg_0bf7067d3e321ac0016aed54463a4887d28487bf45d7d4fe02",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [],
+      "logprobs": [],
+      "text": "That sounds unpleasant. A musty smell can have several causes, so it doesn’t necessarily mean there’s mold in the ducts.\n\nWe can have a technician take a look. Are you in Larkhaven or Pell Ridge? Our earliest opening is Wednesday, with arrival between 1 and 3 PM."
+     }
+    ],
+    "phase": "final_answer",
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 628,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 136,
+   "output_tokens_details": {
+    "reasoning_tokens": 69
+   },
+   "total_tokens": 764
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 9,
+  "trial": "v01-3-002",
+  "n": 1,
+  "turn": 1,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "710ea2d2a1e47870798907a2d8f8ad7e9bd2d14cb0575d0ba1773c14135437eb",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:15:03+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "end",
+  "usage": {
+   "input_tokens": 628,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 136,
+   "reasoning_tokens": 69
+  },
+  "cost_usd": 0.001308,
+  "reserved_usd": 0.133096,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4023,
+  "after_cut": [],
+  "request": "requests/v01-3-002/1.json",
+  "request_sha256": "c22781924de65be0af66726f03ec5e1a8d735c4ab6e794d2f9bcf723d0d96458",
+  "tool_calls": 0,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4023,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a2267414141414142713756524853463979594676717464525f396f74736d58734b65585966586347695754347134436a774a555145756a32776f69456459654c5971486a535037566f2d4941676c544571335a544967673267317565764577736849733850567a6f75355353566e5266506568416d745434564566673766644770635a526754516a55594c4852594749696a4845456b797532504e64662d504d414278764a6a4a323053554947434b36316e6a47314f655776466a6e4363666e66647966426a4944594d6c67416d3737364131526e4e636f7a4a5654334b5a7847474d504f4137496b69303947776930757837357134523854664469367775457a58424d6c5a736d47337342725f686d4967555652683467556a4c69494f32684a656f5a306c344a4363465849525078364362465143383231774f363742626858714a6d49567932647269586841473872386b705f344b3962566d3669784f4d535243316a5146306a39626672423246492d486d56675153314a59746c504d54524e4c79714d486d413376797967504654422d457a682d5842616935487145374941526f6f6a48443166474d664f305832575167766e306c623662356246564234624b4436425350596c484f68624370454977447678546d7449734c30313545345f553641346436674e304c5530765f5a345075785a3647355964446e577239747a614e335861545a6c6c66583936764249335678364142524a4a54636b4138745a7430736268696e446c4657306b664475627251792d744974736e556b6d656c47535f6a6d4b32456343386b476e45445f6d316e7678416c716a53576b624449336e4a535a6354496e78424f4d4f384d697749733374506662636d4759792d734364516736505551425a61442d4968616a58524f4f7451653363596c476f4f337951454352694c556c476a75497864474d4f695a797a5f7a31306136554a6e69626b7864585f354531556339524a7646376a4445393150485175327a6258756d57437332366c4a68557a786e6351723070744b6837684e5631694c4d764c4b6c5f3166484f76323063573856665f4d31324768393764384a345f764c7648686d7235555032673867484649674d4d4f343644795f64386976635a5835632d655f4768765f593835324d79457359495879555a7079673765356151645a6f4a6838313272334b63516374395f68706c317731492d675a784d754a74302d6d6c6c362d426762316d5761755950365059705161517630545f34716f55555571576234475f6d667a34573949795657505651414e4f784b786c6f4b497951505f62435f7545415775626f496c7443624b74315946715076617762374e356f6759616776386d4837513742415743364b59642d796a72776e6a6772614f474c4f427279743273317069626d352d55565a526d784c31366e496668626e70415a6e71465a395a477a736978314a5267596d6a767441313761485659796348415a754670476567337548705537446339625a6f435f7a787a38766c72466e7346645832586f6c6d71532d5f64506a674f76543854674e47462d72665630613355646774416f363267736a7672686d6f32744b6973697047792d4f424a4145794a587844796c7a70713648686d59486a316945776849666e42334d6c5465746a2d447a507853746a5354724f747a644e6c54354e6275726e535159334f57757a704f5172456d316b4c3466387030567753716d696271534d6e363772554d6c4263726853336f61554b59674c7058726d4d755463424351756a43364437495266594a574c393633635a5f5f4762754c394e73576977794d624e63384f314c576f527259453446793573526c4d693053696244337659353147567167715a365472393963766b443530586b5f544c315442467153775173574d61734750434579337751734257396c354c54424d565657595241365078796e6e5a75463368376c7a544247387341467a776d56596c30725277417875687261645f5264464850506d43485f2d36396f2d4378414c76426c5752527347536c63446e627a33793372655447373231757978656d4a77725f4632317548616e6c496b4258674d3646474b564d424d6564313131544c587a534a5953423942696a707435576b3746764f586b677a6342714376515a4f7261655a49656e69316639526a736d6a73764f4a4432526163644d4661714a4857582d68475741714644676c625770334f7a6f72732d4463567232344576776f5a6464796f474246424d6e6e714a366a5a37512d354b6652457974565a76476b5a5554525967745637614a5a544f6835655a4b467831576b647a5531537575615152616f3679565f466f59744330716a6c55657859564f4b71756256786f42464569786d6d4379504f44546961546f7a636d5541664f4275353543795877515f5f79513750586e507357714c4d4267317455574c3437324f3758563849614647777843684255493370744169364852334e617a6d6a50544c62616c784136463254616f786748532d5a5764476d68385679314674506e5034734637714d4b38696433384b4d64304148656c794b4747624d3149617976737663716351546738687a51335070775159797154714746474f6876724270504e57777a7450696a64566745304f583678503667582d73336679544f52494f41706e395851687a34726e73544a4437564e54483663494d306156746141364b6f55386e4339577752635f77525f48666239556548697a437350517961414a65355f714c674b6d5069586d53733058574d2d6c6450754d5071445f7450504d74563646392d72726a576e72424a455f4f55447854344834786c546d79327a4e314e434156536653424647393574716473364254716a6644587968397151686d71773872636d2d476b644b317a566b635165664354494454704b635642367342534467645f3930475a6362304635676f6f3675446a5539546657576955787554507871314b444d6b766662744f636b622d65524851364c6d4b4d6d47483443302d5f6c546f2d76304772377976447550735a335856665867672d6f6878586f42546f31564e526f76536c504f4d34435247554c797630576c353776666e4f65527946485f4c4654686f625769712d4a61453152397732304c7643435a486e4e3467666f444150706f4b35693853423058756c5735222c226964223a2272735f3062663730363764336533323161633030313661656435343435356464633837643261626532383233633538656661343535222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.30e11145733161510e3439b2b6063bfd8ebfa3c167bc4cf28eca3f226a0ef449"
+    },
+    {
+     "type": "text",
+     "text": "That sounds unpleasant. A musty smell can have several causes, so it doesn’t necessarily mean there’s mold in the ducts.\n\nWe can have a technician take a look. Are you in Larkhaven or Pell Ridge? Our earliest opening is Wednesday, with arrival between 1 and 3 PM.",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b7b22616e6e6f746174696f6e73223a5b5d2c226c6f6770726f6273223a5b5d2c2274657874223a225468617420736f756e647320756e706c656173616e742e2041206d7573747920736d656c6c2063616e2068617665207365766572616c206361757365732c20736f20697420646f65736ee2809974206e65636573736172696c79206d65616e207468657265e2809973206d6f6c6420696e207468652064756374732e5c6e5c6e57652063616e2068617665206120746563686e696369616e2074616b652061206c6f6f6b2e2041726520796f7520696e204c61726b686176656e206f722050656c6c2052696467653f204f7572206561726c69657374206f70656e696e67206973205765646e65736461792c2077697468206172726976616c206265747765656e203120616e64203320504d2e222c2274797065223a226f75747075745f74657874227d5d2c226964223a226d73675f3062663730363764336533323161633030313661656435343436336134383837643238343837626634356437643466653032222c227068617365223a2266696e616c5f616e73776572222c22726f6c65223a22617373697374616e74222c22737461747573223a22636f6d706c65746564222c2274797065223a226d657373616765227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.d4d924d1b3fc149b5f8e5e9efd67c40b6aaf321e6d3bba8f980079ce66b72837"
+    }
+   ],
+   "stop": "end",
+   "usage": {
+    "input_tokens": 628,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 136,
+    "reasoning_tokens": 69
+   },
+   "cost_usd": 0.001308,
+   "reserved_usd": 0.133096,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

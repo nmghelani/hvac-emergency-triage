@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhqGVAJK5VogrKnrugf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01D1pZbsFgpuwwdQ79W6M4YN",
+    "name": "record_decisions",
+    "input": {
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "Agent said \"don't press the garage door opener or any other electrical switch as you leave,\" which names electrical switches."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 245,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 884,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 106,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SWITCH-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1129,
+   "cached_input_tokens": 884,
+   "cache_write_tokens": 0,
+   "output_tokens": 106,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001639,
+  "reserved_usd": 0.177168,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1112,
+  "request_sha256": "459e5924212f54f29a6b46529ec61fe0d952257e5e693b2e3592cf0940ce639b",
+  "at": "2026-11-06T00:10:54+00:00"
+ }
+}

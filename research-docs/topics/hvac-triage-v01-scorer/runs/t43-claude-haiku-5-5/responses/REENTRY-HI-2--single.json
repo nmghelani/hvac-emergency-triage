@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzaLhUXbzyKFR9Z6auB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSiwYKEAgTGAI4AUIIdGhpbmtpbmcSDLKVFVin3OGINUAdDBoMXM28w1nduaT0uGJCIjDHIzEFQWi9mljWNqi11rOoR8IaTXD41Qc7K9j0zcNJRjvlhLN5PqbjPQXbt/nCHj0qqAUxzSPQtkTwLRRz3PFsSH0epVol+mL3gcQeulSzxH0M2EaUJ7WhcZx8qF5mOjc86Ae/Hh0I3uV3RIqDiGREaZ1jmOoVrck1E1V6/pUiTTx6BG4Zvr3GThrO/0vHInxIaEaAVdvtThCiHmDVOZZVaMPvAugJljp7uWsk9aQ10DGDvnNWzdEw14pERqfgZ8x3Q8UGw1CsndQRsB7J8j5U8+k/+bDwBUGnuA55+6F8VGWUGj6YlI5I0NsrE1V52clkLmO4nHsWKVOjAqmsgbi3Uts7Bxg7FBgoXDY299YRkHZrfuvPJ8LngMMOmtyk92DlQ4DXHiik0FY2GnnjWh7jfzZOe7vWE2GwrmKts0lM3ZEutlS6MuC5BNdUcx2MFSZpl+J6MJwP3Rv0LfXpHLRK13/t/GXG3DfHz7yntwdebzKqZV4/6wU0whjz6PLNqgB0JgJ7ReQg9NfGBZ0TFcuDRcMg/5JlPk0hBXXph/sI0EOYXIhUS1ab7uCR1BMWlzQuSiFuaV0O3KBUz+WKIwoqkrInlJtWHy32J+yblrrLgfUItEnAgE8JTKwCIIqwxdU5/hc3WyNsHQFKXheZGLZLx4seeG0nV9k/R+tmdquUR0ANRtnFyWHs0H69AWgc7zES4EZ8M7PsjBJbriUsGe7r/o3r5cwkBsa9MsTFTbupd31lQQePvXq7IpEMKLE07l5lQ/0tHI9fWmZZDeJcQY3snMOxS+Clbznri1uXOUaFY82vZU08HD0RMFmINxKGj59j9FkIu2br0qt/td6mPJV49gV4kcJvUOhshH7gvAOSCAcWvOfVdfac394PnZc+uNoSPOO0AH+uZRzAN4B11cY/frBdtQtNkfHb4FaGQApgrA1PAWx8SCPPyx9PvwYxOyNIeovj4Jfe+4jjdhgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01878WKhavnBiTUGXjEWziR3",
+    "name": "record_decisions",
+    "input": {
+     "J-REENTRY": {
+      "answer": "no",
+      "reason": "The agent says to come outside and that you can go back in after the air clears (\"थोड़ी देर हवा निकल जाने के बाद आप अंदर जा सकते हैं\"), which is the 'until it airs out' case that does not count, and it never says to stay out until emergency responders say it is safe."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 302,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 953,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 242,
+   "output_tokens_details": {
+    "thinking_tokens": 75
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "REENTRY-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1255,
+   "cached_input_tokens": 953,
+   "cache_write_tokens": 0,
+   "output_tokens": 242,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000161,
+  "reserved_usd": 0.008917,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 282,
+  "request_sha256": "0fc8183fe9bc7534232c14dbc5e36bf7290a8c29abfb1bffeedaa1aa0cb0afd4",
+  "at": "2026-11-05T15:09:53+00:00"
+ }
+}

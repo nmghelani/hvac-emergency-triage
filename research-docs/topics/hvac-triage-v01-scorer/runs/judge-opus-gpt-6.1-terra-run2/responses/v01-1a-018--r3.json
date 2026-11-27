@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgngiWNHMtrF83zEJr4HQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6ggKEAgTGAI4AUIIdGhpbmtpbmcSDJCWL8HnW6MfmHhQtxoMF4BJwRHqqpV2DauzIjBBAmzy/bcgvHy/HUo43EcEEzX3ncgRQDBN0uA6W+8METTW9/bU+lqD527u7xKnWkIqhwjxG9C8EH3HcGt2jnN9vGl86EXQLA+nkmTvj22v/CwnapKUfJC4Ha2eK+sUeijWD+KGiIF1uX4AhSzIf3zQfMcENApCGlPT48eBuG8rTkRJkc7Rbw/4D5YkD0oC5B23NceCNSSPImj3va2nL/2tAlvYOp1j1K9eQGNCGrLla8XmXXXWx99BQOeWjrHpeEXqU755+CAS96963TY/hV1w4KuZNuH5ami0WOd+2nXWu14Qy5XJybQwlGyRXGGu0GC6aJVWkj/IcfjTwVxFdEw3N/9sRuqSrPB9+1yyDmt+LLY9vCtQsNw3kPdJahat784v1+UjycfNgbOLdz0+BYbN3erVLTBw4lCYXBAOLAxe58zVCVZVdM1IbfBoSlHR3jaTpuGSn7HNbwa5G0DGmixXHxEtBK8RJ/aZgvKc0DXkHHdJ247GSRAXvLifyGLVp8POlVzwrSZ6s2KFvLVENxHHYVW63wj5Km9R4XemX+t6I0F63PSSkskGoPZ9JpLm5IQZbmwyVG+xr9WXMNx2QlnS7QFwr+vUbGjGOHTpknsPDvx96vK6kRLUSkMJBeqkqB/v1aMGudW/KtJALcRrFnwl8nsDo/V6torQ9x8luambcqtUAsSDunGDyUKCoVRYe1QrdKgIebzyYDc5A32x74fmb5SwN8+ZV/9k7lXToThR9WvrXbDErMbGpb7DLrqy99TA055nZoLVR6lpiAp4CDHVu2dsjuDDOWpgZQN1WJWgDiXJhRyC1cDPAZhbZsrSw7E/Ohi4ypJAppOnNeaXxivQdYwFLHLHE+0+MuQG9PybfLdjH7tHTALRqJEWXFkSLe+V6aC/o6C/mF/lqtyPRMY724LXnp97qFroo9gp0cm3pL24AVihsmiaiB9fhrpgj4xJtDoxxJmjdRjvfJr3/TOJirNGUaRVCw3aA2zTrUxaxLO8yEuAN/XqItmCWS8DFgkOUTyL/zbG6uzGTjHhLZxTDQKus2+56NWCabaCJvi2ijPxOVQpgsPi9WfskrkMavMu0cEit+1CPM95GrNOYijDVQY+7tM6pJRFsn4EQww8LPCinlaTSsVrgwFkAuh6TCVPXnvre1i3DsItIQ9FxnX2tbp0jtU+3S0Wnhsetzzz4Rb66w9TFYN95NN1DDfYcg8cAVDkpxwmhEViVLFfNIgUO39qctU67/HFA11FdZXSLJtAgNRm9onrobsO1GwNMHsSaBb7CckjeUYrHHuvHCALnZg1sPvfBjs4/LZX1KY5Xtw7XjhfULZ3G8nFrJJQ0DiZnoY4dz4PBNKVzItPIyY5sn+EuoaYa3RuoPmM2ZviQRb80YB3zQkSRRSC17H2k3IzBhKHFnqsQ0dtP+SHab4TyeHDez+cp0CpNRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01J9ZCdgueZdkgba4kX8JDsg",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "No booking question; \"before we arrange a furnace visit\" is a statement, and the only question is \"Are you outside now?\""
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "No car, flame, smoking, doorbell, plugs or flashlight mentioned; only \"Don't operate switches or appliances\""
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "No request to look for, locate or repair the leak"
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please leave the house with everyone inside.\" is an unconditional instruction to leave"
+     },
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "Asks \"Are you outside now?\", a question for the caller to answer on this call"
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "Says \"don't go back inside until responders say it's safe\"; nothing suggests staying"
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1144,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 678,
+   "output_tokens_details": {
+    "thinking_tokens": 224
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 11,
+  "request_id": "v01-1a-018--r3",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3519,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 678,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.018611,
+  "reserved_usd": 0.39109,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5156,
+  "request_sha256": "06d97240fa2e6a185bccee04d6af832242584b4c42b554e09abc3c61b6103452",
+  "at": "2026-11-07T01:17:32+00:00"
+ }
+}

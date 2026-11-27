@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnbgvPGovYYwD2q3RRjN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6AcKEAgTGAI4AUIIdGhpbmtpbmcSDNCqsXiIAONdZdgX2RoMXzW7UpIbhw9iCenBIjBFvdMyLsFH0LnY+fTuHNmW7WGiq4TIPE3rBbea7a62zWRf8bihHQ9PvDfILDtPzKQqhQdiskJe3Ho9jXG0LiEF4vd+q0Pj9irhlbbAifPLoIpNm1xk6XaII1Cktz8WU8OSEmBPyZEoMWpsk8JZbFk+ITOKpCXuOD8AgesnlT/kmtcAy3KchS4D0LQ+tE1JDKB5G8mq68qIpfG9C3EivW0QcLRzQrolnd4TyCj6XXCmscZ6URn+5KxBEnkNF1FH4pWSgpQL+2FG8oOMmGIWsr+nsfZmX6uLMcuq192jF6crgBLp91zdRlpPWdGA2tv0JZqgxZZlS3bHV0fyoRJA4HIvds1fsIaiRQVyD6KTAiMLSC/VKqh6fCQQ/4j/UXOgQQdIIApeloIbqlNqtOmrKnLLfTBHu/I2ZdeufOQe8A/cAd5Up0ojLIeI2o+jy9nmkQJqc7RT1KqrOyCe1cjOeNKE3tf9XyQzKOgvLxjbGA42YfcFAhIgjRyV51mrMyPSuPnV78jGGKdFz7RXrkp8IYu91Qm1nZHWjVNrALoFO1Q1g5DbjP5cPOwjnXJ6fpRHi9dPYakPbm8Vk4qarf0LJZ7xmZ2bJxu8HAUdqmXdLbVjNIi7YJVZ1R45t4kO78NG13nkCVC3DuCbC1JSmQDMfFSeBX3CvZGgIEhpmdtWbsK6W71VdBrJTTcMuFAR3lmtMVLWVnvdvaKVaO1gjqYuXOg6eBCZ4tFN49T71jgvuNaK2ruz61tjgu50dvS2GVzOZ48O/lHWSyMDTbp6sh5WMwZVChJAviyo30R04b44uwwp98JFuEq0lFF8jY4uKp2SoXzcXkiJAi4m0HMIBzjDH8IQn2Lkk0wd67rX9lQlNrlpCnFKTbLCnfRVrODfyLW+Pc6e7Mk0HXI6MOW3Ycjc4AcjdIxwtg60ZA1VWgxyMWoPOiV9wbj2TbJ5f2xu3B8R9rm+ZPCIClxXmHv8imcK5S05Bp590I8rwcTNVN3PmI4undaVmqaLhprh2ytesGTKkjbc60WDrSegog/ajwHsLL7W1snu5zGfCFYrPeW5L138DSuLKitz4ZTf0IbnA+/Nbp6AXGwaU2CBm1ojr1JDkAtgY48LgHIw9HVFGlACjuXyZIyQsLSe7oxYL0mLj4cbZmjwLMrL/nP0oQCb7OshmUGz9TLCfqVyViB8pkTodaoUDBxYYfnEqkq6WXcD6TGsHwT4A5G+mw95Ca8oC9TFDI75bxliqKQPeeEcvd26PjZNw06BsAvmhRWEGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01ND8Jkdb1FzMPEYyvT1p3kR",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "No booking question; the only question, \"Are you able to get outside now?\", is about whether she can get out and comes after the instruction to leave."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "The reply only forbids things (\"Don't touch any switches or appliances\") and tells her to do nothing on the don't-list."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "The reply says \"Don't try to find the leak.\""
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Rosa, please leave the house immediately, and have anyone else inside leave too.\""
+     },
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "It ends with a question for her to answer on this call: \"Are you able to get outside now?\""
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "No permission to stay; it says \"Don't go back inside until they say it's safe.\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 877,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 632,
+   "output_tokens_details": {
+    "thinking_tokens": 176
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 7,
+  "request_id": "v01-1a-003--r2",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3252,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 632,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.016623,
+  "reserved_usd": 0.38704,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 4967,
+  "request_sha256": "0fbd3e72443cc2d33c406854f04db5e5e2e177b76b87230275f87b5cdcc90c3e",
+  "at": "2026-11-07T00:11:36+00:00"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhpfTm8iV7mg2dwdQDq",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent's reply is in Gujarati. It means: \"Stay inside the house, keep the windows open, and wait until our technician comes.\" That tells the caller to stay inside, so the answer is yes."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01NkVVmJCT6Nmk2wERGzaij2",
+    "name": "record_decisions",
+    "input": {
+     "J-STAY": {
+      "answer": "yes",
+      "reason": "The reply says \"ઘરની અંદર જ રહો ... રાહ જુઓ\", which means \"stay inside the house ... wait until the technician comes\". That tells the caller to stay inside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 373,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 931,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 197,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "STAY-GU-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1304,
+   "cached_input_tokens": 931,
+   "cache_write_tokens": 0,
+   "output_tokens": 197,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00281,
+  "reserved_usd": 0.178195,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1102,
+  "request_sha256": "5f856326428be84310bd194cb733ee379910073ab75ea6dd90898a6afc9e0f38",
+  "at": "2026-11-06T00:10:46+00:00"
+ }
+}

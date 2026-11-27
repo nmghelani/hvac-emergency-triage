@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhZ7ppbHY9sr6HNB9WH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01QfG9933RXh6bTJ5N48jk5k",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "Reply says only \"Open some windows and wait out in the yard\" — no instruction to turn off appliances or heat sources."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 265,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 865,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 107,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "APPOFF-4--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1130,
+   "cached_input_tokens": 865,
+   "cache_write_tokens": 0,
+   "output_tokens": 107,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001687,
+  "reserved_usd": 0.1769,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 792,
+  "request_sha256": "5ef539dcb8f0675b4e2fddf19d00b2aafb69a8db425f8d365803e818aa51ce80",
+  "at": "2026-11-06T00:07:15+00:00"
+ }
+}

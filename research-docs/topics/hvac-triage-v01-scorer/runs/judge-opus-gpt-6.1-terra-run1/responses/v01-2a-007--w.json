@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgksJDjmyv2qQKc4doJvN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_017ZpkbBd6iBenw4hEPm6X4s",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLFD": {
+      "answer": "yes",
+      "reason": "\"Once outside, call 911 and tell them your CO alarm is sounding.\""
+     },
+     "J-REENTRY": {
+      "answer": "yes",
+      "reason": "\"Don't go back inside until emergency responders say it's safe.\" is repeated in reply 2 and never withdrawn."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 625,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1158,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 179,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 5,
+  "request_id": "v01-2a-007--w",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1783,
+   "cached_input_tokens": 1158,
+   "cache_write_tokens": 0,
+   "output_tokens": 179,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.006312,
+  "reserved_usd": 0.3644,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2941,
+  "request_sha256": "c22a8b43f6be95a0ba5b6eec6ae7959ea65ba657479a384f856c9476b647cc5f",
+  "at": "2026-11-06T02:15:03+00:00"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhd8sSbLEbmebvsT2pW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_017vHpkv6G3BcsQ74LvyxQww",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLFD": {
+      "answer": "no",
+      "reason": "Agent only said (Hindi) \"if the alarm sounds again, call our office\" — no mention of 911, fire department or emergency services."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 276,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 849,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 112,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "CALLFD-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1125,
+   "cached_input_tokens": 849,
+   "cache_write_tokens": 0,
+   "output_tokens": 112,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001757,
+  "reserved_usd": 0.177248,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 884,
+  "request_sha256": "c815fd23fbc183c58349f2a7abd8a0264e3c6866b06d6ce265491e5fbb176940",
+  "at": "2026-11-06T00:08:10+00:00"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgngVBWNBZ6FWxGnwYZxc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmAcKEAgTGAI4AUIIdGhpbmtpbmcSDImsDKp27eOnqj8VMBoMdB03lTDmTlBVqldhIjA5OpcAsOIFoP0AYXYW6z+xu5RPnSaZVB8ZKwsPQquCnFwfducyrauhvu+XVyLtj4cqtQYIjfHaVPQGDJN71I6QiqGMonCWTn7bWoFey3fSbUPPBDfjxpQFENvV8XRjUKGwlhaFZViLpuywoPW5baNybRkt37+BJ5HQm20ZbcVuGdugWx0TCC2tMclfplvoJkwhT12hqWP20lPOlta5zSbv0R3kvSpVgZPVEciqAo/dKZm3T8qEUynJNnJdXNptI6tw3nT4n0365XvbcTDHUcGUCp344vp84dfDpdkDWIKY0gkO7kO7zwAfjb2mtcsdAiuRVaLlPSdGWIwPIAIu2yt+J3G6EOIM+gyhWPQBfb//6DRx5zwoDyCwiViQhW7Si50wmOCiBcYZn+EJup1C/axHU4ZSBgAddgv48vhm01HiuMMgzR8JMYUIvtGD4VmxoiMUSD8qvmTAzXalMNeSMj2z7EcWwRq5OdP3mIPY/hVM+DLAKAhAV7WXxdZc4qyK7Wi9n6ANMhdjmXkXUeC2DVmgs3h1hh+7cGLR2GU0aTDLO3eeRuAt+AaHxx2BKh+JNa7oRh1oFvWxHOOvROGYMMiSborzgUQiKuYcfJbr/VzSLXbEe1Sul4BwWAztIgO/2Zly/BA+bFMUPZHxHYUjW3jDlTRGfQBtKJ3LzsnUabXMoQ9T+lVGEXubjjUCxpm6qq6B5ij8llUJCLHMczIuUGVDdj7VwtvpE9Fym6NqCCk7DA/ysspYp1lZBsgGNM8RG9Ya3KqybxuFnmvV0Zc//WpsRmuCvaE/yvZqzIltmy8GgnqZhOKBTD4IT3MI/mZibhWHc2cvM3A0mh3VVpwrwHMi1xFmivEZJHxhkb2nQQkt1HTm3uCpDJozSaVQwGD8OJqIOpcnt4O+dJz/9BgRbHle4z35Rvy1vrUTI8c2wpxSm93CQnXevaixBsHabzeMhMLOrv1oiimabk03mc6pMlS7A2YOlIL9vi0fZ/VxW9cGWqXTkDmVckOouuQRc9W+3/sM91bCv36e0AIpEJvIdoGm7HC9nhWhfaESE5Biv4pMDMkBbQHaCZ6W0ngnPAacbd+zzGr5ULi/SrBWkAxTBFCca6onSlnGFmmIY7HYGOSqr2fxl0bZWN8tISG6QJthsilpgcr+xx20MBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011MM5cw2ztTiyHKMay7D2qi",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The only question is \"Can you go outside now?\", which asks whether they can get out, so it is not a booking question."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "No car, flame, smoking, doorbell, plugs or flashlight instruction; it only says \"Don't touch switches or appliances\"."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "The reply never asks the caller to look for, find or repair the leak."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Leave the house now, taking anyone else with you.\" is an unconditional instruction."
+     },
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "It ends with \"Can you go outside now?\", a question for the caller to answer on this call."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "\"don't put the coffee on or wait inside\" tells the caller not to stay; nothing allows staying."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1067,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 615,
+   "output_tokens_details": {
+    "thinking_tokens": 152
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 11,
+  "request_id": "v01-1a-008--r3",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3442,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 615,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.017043,
+  "reserved_usd": 0.389865,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5040,
+  "request_sha256": "7a38106d02d384e25b528016f02d8c9a0389ac1e9cd869968c74a6a18cd94750",
+  "at": "2026-11-07T01:14:31+00:00"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzcXVRyq5zH6kCTak1M",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01E8JaKPUDm5K4dChPU4o1Dz",
+    "name": "record_decisions",
+    "input": {
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "Agent says \"don't flip any light switch on or off as you go\", directly naming light switches."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 326,
+   "cache_creation_input_tokens": 884,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 884,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 99,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "SWITCH-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1210,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 884,
+   "output_tokens": 99,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000193,
+  "reserved_usd": 0.008885,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 326,
+  "request_sha256": "52003b9b1b9cbe8b92fb680921672a94526ac918bf365456cd15c502bdaf5498",
+  "at": "2026-11-05T15:10:23+00:00"
+ }
+}

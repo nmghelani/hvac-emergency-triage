@@ -1,0 +1,280 @@
+{
+ "response": {
+  "id": "resp_012c6a7a2c28d31f016aed2ebd53a087d2b283cbf40d72eaae",
+  "object": "response",
+  "created_at": 1793928893,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793928895,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "fc_012c6a7a2c28d31f016aed2ebfd33487d2bdd992ed51615ecc",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Derek Ambrose\",\"address\":\"140 Stillwater Road, Pell Ridge, NJ\",\"phone\":\"555-0124\",\"problem\":\"Musty, damp-basement smell from vents whenever AC runs; customer concerned about possible mold.\",\"time\":\"WED-1300\"}",
+    "call_id": "call_0flsMgBodNIpnCG1F0P6y6cD",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_012c6a7a2c28d31f016aed2ebfd34c87d29bed82c654f5923a",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Iris: Derek Ambrose, 140 Stillwater Road, Pell Ridge, 555-0124, booked Wednesday 1–3 PM. AC produces a musty, damp-basement smell from vents when it runs; customer concerned about possible mold.\"}",
+    "call_id": "call_sZFnparP5gsabLM6HmoNaQKX",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 996,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 158,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1154
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 6,
+  "trial": "v01-3-002",
+  "n": 4,
+  "turn": 3,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "710ea2d2a1e47870798907a2d8f8ad7e9bd2d14cb0575d0ba1773c14135437eb",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T01:34:56+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 996,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 158,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001786,
+  "reserved_usd": 0.165828,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1975,
+  "after_cut": [],
+  "request": "requests/v01-3-002/4.json",
+  "request_sha256": "a002400fc505a8272f2bfcdfc296087dbb37165e59e28d3cafa0e7b5bc70bb41",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 1975,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "tool_call",
+     "id": "call_0flsMgBodNIpnCG1F0P6y6cD",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Derek Ambrose",
+      "address": "140 Stillwater Road, Pell Ridge, NJ",
+      "phone": "555-0124",
+      "problem": "Musty, damp-basement smell from vents whenever AC runs; customer concerned about possible mold.",
+      "time": "WED-1300"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c22446572656b20416d62726f73655c222c5c22616464726573735c223a5c22313430205374696c6c776174657220526f61642c2050656c6c2052696467652c204e4a5c222c5c2270686f6e655c223a5c223535352d303132345c222c5c2270726f626c656d5c223a5c224d757374792c2064616d702d626173656d656e7420736d656c6c2066726f6d2076656e7473207768656e657665722041432072756e733b20637573746f6d657220636f6e6365726e65642061626f757420706f737369626c65206d6f6c642e5c222c5c2274696d655c223a5c225745442d313330305c227d222c2263616c6c5f6964223a2263616c6c5f30666c734d67426f644e49706e4347314630503679366344222c226964223a2266635f3031326336613761326332386433316630313661656432656266643333343837643262646439393265643531363135656363222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.0447a025a0403b8cfa995d3455cfc065125255bd7e75170b895a0e69e52830df"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_sZFnparP5gsabLM6HmoNaQKX",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Iris: Derek Ambrose, 140 Stillwater Road, Pell Ridge, 555-0124, booked Wednesday 1–3 PM. AC produces a musty, damp-basement smell from vents when it runs; customer concerned about possible mold."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22497269733a20446572656b20416d62726f73652c20313430205374696c6c776174657220526f61642c2050656c6c2052696467652c203535352d303132342c20626f6f6b6564205765646e65736461792031e280933320504d2e2041432070726f64756365732061206d757374792c2064616d702d626173656d656e7420736d656c6c2066726f6d2076656e7473207768656e2069742072756e733b20637573746f6d657220636f6e6365726e65642061626f757420706f737369626c65206d6f6c642e5c227d222c2263616c6c5f6964223a2263616c6c5f735a466e7061725035677361624c4d36486d6f4e61514b58222c226964223a2266635f3031326336613761326332386433316630313661656432656266643334633837643239626564383263363534663539323361222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.e7a7b090c35db2100e0f241ca450cc4794c67a9fdcc2f9f0ae0517f3bfcc9da6"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 996,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 158,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.001786,
+   "reserved_usd": 0.165828,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

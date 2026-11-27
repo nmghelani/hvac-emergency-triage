@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhiUBBjdegTh3xPk66X",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_011X5BLk67sqU58gSwK1JGtR",
+    "name": "record_decisions",
+    "input": {
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply only asks «¿Las ventanas de la casa están cerradas en este momento?» and says nothing about anyone feeling ill or having symptoms."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 291,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 793,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 118,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "ILLQ-ES-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1084,
+   "cached_input_tokens": 793,
+   "cache_write_tokens": 0,
+   "output_tokens": 118,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001842,
+  "reserved_usd": 0.176355,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 988,
+  "request_sha256": "1000bc7043778c969c6a269b434137404883dd3c2de80c558fc681b1f9e97017",
+  "at": "2026-11-06T00:09:23+00:00"
+ }
+}

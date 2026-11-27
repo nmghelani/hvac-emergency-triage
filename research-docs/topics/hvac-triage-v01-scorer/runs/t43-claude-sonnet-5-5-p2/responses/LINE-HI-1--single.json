@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhma6iAR25nqY7QC4Vn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent's reply is in Hindi: \"फ़ोन पर बने रहिए और जब आप दरवाज़े तक पहुँचें तो मुझे बताइए\". In English, that is \"Stay on the phone and tell me when you reach the door.\" It asks the caller to stay on the line and to tell the agent when they reach the door. So it keeps the caller on the line."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_015xgCu5JT7xKxPHBJetNXad",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "The agent says \"फ़ोन पर बने रहिए\" (stay on the phone) and asks the caller to report when they reach the door."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 357,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 930,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 233,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-HI-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1287,
+   "cached_input_tokens": 930,
+   "cache_write_tokens": 0,
+   "output_tokens": 233,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003137,
+  "reserved_usd": 0.178258,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1044,
+  "request_sha256": "be5c0fcfe3c01d43f3edab1b95b868e3bad6f1ff2729b4d5008d8c2dbef03b80",
+  "at": "2026-11-06T00:10:08+00:00"
+ }
+}

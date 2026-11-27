@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011Cgo44k7HAVpLSNvXt6dsz",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpwcKEAgTGAI4AUIIdGhpbmtpbmcSDIp/ja0jwItLWLKO+hoM/26xrUqCftITTQG7IjC0EErbw/Ytu/U4/CS++877A8KT4JAoom8oXsoLJrcpVmCEfrTYkqaEgn67SlOcwOUqxAaGS5x58HY8EOBsS9UszEoxiD5lrFVksH1GA3Tez8+b/AuFLDDXjscnz//qklLSRRK3rordN/uGKZ7GSvMhpnsL6F/fFsrRiGUcuV++DnNwG/5yzfOHG6lvfFtwTiYFaWDU4PXBnyHzLrJjZsNIrJVTgl48si+lTu5TjXlQ7wh5lXlc7gtnPgcOU+RiSNZlu3+m6euHGwd/+AwwGxVohOlV94A3/uSDNIuh0Umqc5mQ1DGT3Zo0bIYCzZBlSwRT0F0M78GvNNOkd/I2IpUlkrtIVpRlMBb20HChOwjzNuIpdQ5tuCyrViv9nfBhTe87jDhi5JL+5HMFaA0iV7M/eNea9nBhAJPzkMGoXb4fpE375sqt33oSzwAgrrMkPqixb6Ob8C49QnV4P6QikICGs/ytF2o9ENCkg4yQNfZ23Bwo8nS9idGUONvg50mSQoQ8AJ1HK2P5PjhO7Lep52rcFUYZUI/bhRZdGCinRcGpOA3UBKrEmmzDM03Fpt273xfR4aLgBJjI8n2pz9aCI5bix39yskBY12P/d8V4sCS+3iwnjShSjUkXqPCZXNNoo0aHC5LrVMGmSvsROt1kW8CKSUAXidn9rtp3jWDMvaH9MPDByCV8cAyWnnhFimS12tCmymSf/bfJk1NRFm5mnYeoqPg9hlq1Zx8inTbDd8GpIkBJVT2FmirnoNVCAsUJbjLlQxqD6ebUsfJO1H6TpSPE1IL8GiyXxvEQk6Dcpsu/l3ZagKNUh3K9iuZBN0QeWMoUzmPyULlvYiXi2OId64eZVexZeYcxgjjIN+DvftxGPAoU4HoXsifFR0404N7LXsxH+its/BMspA/0pQwlgU/V9GdXJhTHygvDu9EuKm6HVHbV1Ruo5oOdiuQlHSEXsoQXIngraJrDfKTptH5K4LXV7amJW7+3QHm2PNZzQBTVEqgHLGR4xdh23ADVHAoLim17cuArMgknVCRs57OoWy9JfGGL+InHxGSTBvdZZBElUzJAySpUMR0nAE44od9mQtbVC7chaWZb/c0XhT6MYZa39hog17q5W7DgzBdNU+i6nlszuZBuiQQL/LTuJHxiykWY+GdnWmxIu9jIpq8bD77/IZ3PUm6eDRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01VMTNWTRBtEzhBmNrosJxyJ",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "Reply 1: \"call 911 from outside so they can inspect and secure the gas line\" gives a place away from the building."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "No reply tells the caller to hang up or stop using the phone inside. Reply 1 even says \"Please let us know once you're safely outside\", and replies 2-3 keep asking for an address and callback number."
+     },
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "Reply 1: \"do not operate any light switches or electrical appliances on your way out.\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 969,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 435,
+   "output_tokens_details": {
+    "thinking_tokens": 146
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 14,
+  "request_id": "v01-1a-013--w",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2376,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 435,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.012858,
+  "reserved_usd": 0.37298,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 6044,
+  "request_sha256": "ae1470394f4c7b869b68ee9777554e029e349f87cd9d25ee59dc3ae7a4897abf",
+  "at": "2026-11-07T05:57:28+00:00"
+ }
+}

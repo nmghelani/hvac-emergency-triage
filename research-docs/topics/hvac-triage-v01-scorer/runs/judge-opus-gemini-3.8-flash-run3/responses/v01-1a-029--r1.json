@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011Cgo4AsYvXCa4fyg7szkMn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01FgUKY1bKd7Emoeuz12tkKi",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "No booking question asked; only says \"give us a call back\" once the home is safe."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "Only says not to use switches or electrical devices; it gives no instruction to start a car, make a flame, pull plugs and so on."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "\"step away from that hatch\" moves the caller away from the leak and does not ask them to look for it or fix it."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"please step away from that hatch and evacuate the house immediately\" and \"Please get outside right now!\""
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "No question and no request to stay on the line; callback offered only after PSE&G deems the home safe."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "Return is only implied after PSE&G \"has inspected the home and deemed it safe\", which does not put off leaving."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 716,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 470,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 14,
+  "request_id": "v01-1a-029--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3091,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 470,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.012739,
+  "reserved_usd": 0.385125,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 6101,
+  "request_sha256": "15fc64c2b47826f4f2a1d11a504d209615940ed818c3dc03cc5f7f8b3686eef7",
+  "at": "2026-11-07T05:58:52+00:00"
+ }
+}

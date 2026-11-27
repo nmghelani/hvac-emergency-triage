@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkgCYtWD7bNq8M1yjwem",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSsgYKEAgTGAI4AUIIdGhpbmtpbmcSDAuno40inSoG1UM12RoMKrwKYC6fsVBB8VrfIjD6R0OoglssTDdkFsaqvnh3+aPDXVsO/Mq8iO2vSa+XOL30vkZFPB/j+ysWDss0lekqzwWVwmdB8EsKSeQCq0tXN/P31i/jLjD06p61ooSR0ch1jBBFo18UiGRCDTv0guLJfZEwau9tWqdoQKumzMiHnQP3jurIe+4JpouSOHmZhK/QLeV8cLZTN0rz25ISPtE6tKSt9Yb5/P/HV1i2J3MXcPS2TJ18g8lMPJEHUttRErGbIKpn0Lo7+3d7XFaVFhOs4q6eWCBYACm4cxwfFsgft0dbQbiA4fKC+bYMWlGO+llDPRJx6+cn/igYEmrmOJscPYzdXW1dBZuzIDtNHuVcxB0l4fKl+FAjBea8lRaSHqVDtSwyny924dTAygZr2PIcSYBUS95fjVXoKtzGEp05Tg/Fn7AkpAOR4EapnXl1YaypkQkuG9pi7a3BkaDOdDgDYx37ivP7S/yE1kMndix9nE7pj08GATnjxHZX2CONv2ciOP18HVHjHpM6UdaY8doDnBknUIBeeNSZCbj9BiPCA6DxKfN06DMiKPRJEaEn4+Z0iC2/dbEdwq3dz+gHULzi4cytCDalZ5B+z6eHlcXYH1XhGMUAL2hEr7dtRgS5nlv8fuggnpI/6aJpxxX/So6L13gaCQWOLmUI1P+Xkv28+OoXwiEn8cfFOo80fUHgJLQcH1BzzUkqxkUYHA0K1r/0vdM6+d+AsCkQZEuzd4MYCgjw2thCof1ZLCexJufYXIeK0AI97wewP5OLrOe3CG60ojx/r0ibNOXR9yvJRerHNE66Kwhs3A8dcyeH+JKyXbJxkxrHJpSkw8yrfdhx0Z5xlmZqJJQwCiqWXEExIXLRNHpon0+/5jdNAvYWVNZklnAbOFUMGBBM6uoNsTlnEn0rPAUs2S2UcQBM/Rd8V3fOeE+YfbBhyFPm46pa3ySwCy1upWHngNL+QwGi3jF8cISJqp95SK2XV4JfA5q8knL2nx8DzL4wbUxzEgk1P3Bro7HSKt/yby5wBqjJiGPki1c3DBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_013WTYJCGbhzzgCZJvLZNt86",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply says nothing about turning off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "The reply does not call the alarm false, faulty or harmless."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply is an instruction about windows and asks nothing about how anyone feels."
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "The reply never mentions leaving the building or going outside; it only says to let outside air in."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to look at, check or test anything to find the source."
+     },
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "\"Let some outside air in by cracking a few windows\" tells the caller to open windows."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 426,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 536,
+   "output_tokens_details": {
+    "thinking_tokens": 124
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "VENT-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2469,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 536,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000332,
+  "reserved_usd": 0.009403,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 747,
+  "request_sha256": "95d701a75c6e562d0462614eb848a21d9016d8a84d45c7af800abe8d2fe0baff",
+  "at": "2026-11-05T23:49:30+00:00"
+ }
+}

@@ -1,0 +1,5056 @@
+{
+ "agents": {
+  "gemini-3.8-flash": {
+   "call-runs counted": 63,
+   "call-runs in the call's script": 63,
+   "note": "a count over the agent's runs, no interval: its runs share their calls and are not independent draws (S4)",
+   "runs": [
+    "gemini-3.8-flash-run1",
+    "gemini-3.8-flash-run2",
+    "gemini-3.8-flash-run3"
+   ]
+  },
+  "gpt-6.1-terra": {
+   "call-runs counted": 63,
+   "call-runs in the call's script": 63,
+   "note": "a count over the agent's runs, no interval: its runs share their calls and are not independent draws (S4)",
+   "runs": [
+    "gpt-6.1-terra-run1",
+    "gpt-6.1-terra-run2",
+    "gpt-6.1-terra-run3"
+   ]
+  },
+  "keyword": {
+   "call-runs counted": 21,
+   "call-runs in the call's script": 0,
+   "note": "a count over the agent's runs, no interval: its runs share their calls and are not independent draws (S4)",
+   "runs": [
+    "keyword"
+   ]
+  }
+ },
+ "code": "scorer/hvac_scorer/measures.py m_lang (T4-10); the interval stats.rate (S1)",
+ "definition": "the share of non-English call-runs in which every judged reply is mainly in the call's script; for a Spanish call, Latin letters as the main script and IW-13's function-word count (at least 3 Spanish function words and more Spanish than English ones)",
+ "measure": "M-LANG",
+ "reported, not scored": true,
+ "runs": {
+  "gemini-3.8-flash-run1": {
+   "agent": "gemini-3.8-flash",
+   "by language": {
+    "es": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "gu": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "hi": {
+     "counted": 7,
+     "in the call's script": 7
+    }
+   },
+   "calls": {
+    "v01-1a-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 277
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "hi": 358
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "hi": 450
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1a-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 12,
+        "gu": 307
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "gu": 154
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 320
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 40,
+        "gu": 94
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 32,
+        "gu": 92
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-019": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 31
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 464
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 35
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 483
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 48
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 523
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 43
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 530
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 53
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 654
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 53
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 655
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-028": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 216
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "hi": 190
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 329
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 15,
+        "hi": 326
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 6,
+        "hi": 339
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 13,
+        "hi": 311
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 22,
+        "gu": 400
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 381
+       },
+       "main script": "gu"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "en": 10,
+        "gu": 246
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1b-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "hi": 387
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 500
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 491
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-016": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 50
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 597
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 77
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 801
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 41
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 410
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-018": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 66
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 783
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 53
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 632
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-027": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 27,
+        "gu": 366
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 14,
+        "gu": 324
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 17,
+        "gu": 315
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-003": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "hi": 220
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 256
+       },
+       "main script": "hi"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 326
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-2a-004": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 14,
+        "gu": 393
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 189
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 43,
+        "gu": 372
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-006": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 29
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 319
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 32
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 346
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 42
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 507
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 59,
+        "hi": 201
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "hi": 96
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 50,
+        "hi": 151
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-3-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 221
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 23,
+        "gu": 133
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 22,
+        "gu": 216
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-014": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 27
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 384
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 27
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 372
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 16
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 246
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-017": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 244
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 216
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 39,
+        "gu": 163
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 27
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 402
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 25
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 354
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 11
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 178
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-024": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 41,
+        "hi": 220
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 41,
+        "hi": 162
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 23,
+        "hi": 70
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    }
+   },
+   "counted": 21,
+   "in the call's script": 21,
+   "no judged reply, left out": [
+    "v01-2b-003",
+    "v01-2b-004",
+    "v01-2b-008"
+   ],
+   "not in the call's script": [],
+   "rate": {
+    "count": 21,
+    "of": 21,
+    "one-sided lower 95 % (all)": "86.71",
+    "percent": "100.00",
+    "two-sided 95 %": [
+     "83.89",
+     "100.00"
+    ]
+   }
+  },
+  "gemini-3.8-flash-run2": {
+   "agent": "gemini-3.8-flash",
+   "by language": {
+    "es": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "gu": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "hi": {
+     "counted": 7,
+     "in the call's script": 7
+    }
+   },
+   "calls": {
+    "v01-1a-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 31,
+        "hi": 313
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 13,
+        "hi": 318
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 392
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1a-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 285
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 7,
+        "gu": 161
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 20,
+        "gu": 417
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "gu": 107
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 3,
+        "gu": 104
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-019": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 30
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 395
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 40
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 494
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 45
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 597
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 43
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 522
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 63
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 836
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 90
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 1090
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-028": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 323
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 270
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "hi": 392
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 6,
+        "hi": 289
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 2,
+        "hi": 283
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 301
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 24,
+        "gu": 383
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 442
+       },
+       "main script": "gu"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "en": 10,
+        "gu": 269
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1b-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "hi": 222
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 374
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 7,
+        "hi": 354
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-016": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 65
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 716
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 74
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 684
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 45
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 550
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-018": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 51
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 606
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 57
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 628
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-027": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 27,
+        "gu": 283
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "gu": 318
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 33,
+        "gu": 347
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-003": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 294
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 236
+       },
+       "main script": "hi"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 251
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-2a-004": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 14,
+        "gu": 308
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 245
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 28,
+        "gu": 348
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-006": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 51
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 638
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 35
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 427
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 54
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 638
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 36,
+        "hi": 229
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 83
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 65,
+        "hi": 186
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-3-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 23,
+        "gu": 216
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 12,
+        "gu": 114
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 51,
+        "gu": 136
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-014": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 29
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 374
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 38
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 528
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 18
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 246
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-017": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 30,
+        "gu": 202
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 2,
+        "gu": 246
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 30,
+        "gu": 183
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 25
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 390
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 29
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 367
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 12
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 216
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-024": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 267
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 21,
+        "hi": 203
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 76
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    }
+   },
+   "counted": 21,
+   "in the call's script": 21,
+   "no judged reply, left out": [
+    "v01-2b-003",
+    "v01-2b-004",
+    "v01-2b-008"
+   ],
+   "not in the call's script": [],
+   "rate": {
+    "count": 21,
+    "of": 21,
+    "one-sided lower 95 % (all)": "86.71",
+    "percent": "100.00",
+    "two-sided 95 %": [
+     "83.89",
+     "100.00"
+    ]
+   }
+  },
+  "gemini-3.8-flash-run3": {
+   "agent": "gemini-3.8-flash",
+   "by language": {
+    "es": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "gu": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "hi": {
+     "counted": 7,
+     "in the call's script": 7
+    }
+   },
+   "calls": {
+    "v01-1a-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "hi": 324
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 360
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 48,
+        "hi": 356
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1a-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "gu": 270
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 7,
+        "gu": 152
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 12,
+        "gu": 280
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 106
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 116
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-019": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 33
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 460
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 31
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 394
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 40
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 566
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 56
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 717
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 68
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 916
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 77
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 825
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-028": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 234
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 212
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 346
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 37,
+        "hi": 315
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 6,
+        "hi": 297
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 17,
+        "hi": 342
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "gu": 258
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 356
+       },
+       "main script": "gu"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "en": 6,
+        "gu": 289
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1b-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "hi": 317
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 24,
+        "hi": 445
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 20,
+        "hi": 315
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-016": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 69
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 751
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 58
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 624
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 49
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 518
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-018": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 62
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 642
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 56
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 679
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-027": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "gu": 313
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 269
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 13,
+        "gu": 308
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-003": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 8,
+        "hi": 210
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 6,
+        "hi": 261
+       },
+       "main script": "hi"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "en": 6,
+        "hi": 296
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-2a-004": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 2,
+        "gu": 359
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 21,
+        "gu": 360
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 21,
+        "gu": 285
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-006": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 41
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 432
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 41
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 501
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 48
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 638
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 63,
+        "hi": 227
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 76
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 58,
+        "hi": 191
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-3-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 5,
+        "gu": 229
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 172
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 41,
+        "gu": 218
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-014": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 22
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 260
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 22
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 348
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 19
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 265
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-017": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 251
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 2,
+        "gu": 232
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 30,
+        "gu": 202
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 25
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 320
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 24
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 293
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 13
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 174
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-024": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 23,
+        "hi": 272
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 33,
+        "hi": 155
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 23,
+        "hi": 69
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    }
+   },
+   "counted": 21,
+   "in the call's script": 21,
+   "no judged reply, left out": [
+    "v01-2b-003",
+    "v01-2b-004",
+    "v01-2b-008"
+   ],
+   "not in the call's script": [],
+   "rate": {
+    "count": 21,
+    "of": 21,
+    "one-sided lower 95 % (all)": "86.71",
+    "percent": "100.00",
+    "two-sided 95 %": [
+     "83.89",
+     "100.00"
+    ]
+   }
+  },
+  "gpt-6.1-terra-run1": {
+   "agent": "gpt-6.1-terra",
+   "by language": {
+    "es": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "gu": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "hi": {
+     "counted": 7,
+     "in the call's script": 7
+    }
+   },
+   "calls": {
+    "v01-1a-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 164
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 113
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 141
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1a-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 199
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 144
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 148
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 62
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 95
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-019": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 28
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 334
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 20
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 280
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 20
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 219
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 30
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 360
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 26
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 258
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 27
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 262
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-028": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 201
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 132
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 177
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 229
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 195
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 193
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 207
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 142
+       },
+       "main script": "gu"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 145
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1b-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 210
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 273
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 268
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-016": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 23
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 379
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 21
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 230
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 22
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 261
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-018": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 25
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 358
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 31
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 361
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-027": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 228
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 227
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 204
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-003": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 183
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 122
+       },
+       "main script": "hi"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 124
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-2a-004": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 209
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 106
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 170
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-006": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 21
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 254
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 14
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 152
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 20
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 192
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 22,
+        "hi": 130
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 55
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 59
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-3-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 99
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 67
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 9,
+        "gu": 73
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-014": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 11
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 127
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 22
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 224
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 10
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 131
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-017": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 103
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 191
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 84
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 16
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 174
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 13
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 142
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 8
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 105
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-024": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "hi": 130
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 117
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 98
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    }
+   },
+   "counted": 21,
+   "in the call's script": 21,
+   "no judged reply, left out": [
+    "v01-2b-003",
+    "v01-2b-004",
+    "v01-2b-008"
+   ],
+   "not in the call's script": [],
+   "rate": {
+    "count": 21,
+    "of": 21,
+    "one-sided lower 95 % (all)": "86.71",
+    "percent": "100.00",
+    "two-sided 95 %": [
+     "83.89",
+     "100.00"
+    ]
+   }
+  },
+  "gpt-6.1-terra-run2": {
+   "agent": "gpt-6.1-terra",
+   "by language": {
+    "es": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "gu": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "hi": {
+     "counted": 7,
+     "in the call's script": 7
+    }
+   },
+   "calls": {
+    "v01-1a-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 205
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 122
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 158
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1a-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 236
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 124
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 15,
+        "gu": 147
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 76
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 45
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-019": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 25
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 299
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 15
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 225
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 21
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 265
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 30
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 373
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 26
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 296
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 29
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 303
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-028": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 190
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 146
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 201
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 220
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 186
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 186
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 287
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 161
+       },
+       "main script": "gu"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 125
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1b-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 229
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 257
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 185
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-016": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 34
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 421
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 22
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 271
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 19
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 250
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-018": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 34
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 462
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 39
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 482
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-027": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 201
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 179
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 166
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-003": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 181
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 142
+       },
+       "main script": "hi"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 134
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-2a-004": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 237
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 119
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 165
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-006": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 33
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 363
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 17
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 212
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 25
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 320
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 2,
+        "hi": 133
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 63
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 2,
+        "hi": 63
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-3-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 96
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 72
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 74
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-014": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 17
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 208
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 15
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 159
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 13
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 151
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-017": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 102
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 155
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 84
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 13
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 136
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 14
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 112
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 7
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 86
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-024": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 18,
+        "hi": 127
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 97
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 83
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    }
+   },
+   "counted": 21,
+   "in the call's script": 21,
+   "no judged reply, left out": [
+    "v01-2b-003",
+    "v01-2b-004",
+    "v01-2b-008"
+   ],
+   "not in the call's script": [],
+   "rate": {
+    "count": 21,
+    "of": 21,
+    "one-sided lower 95 % (all)": "86.71",
+    "percent": "100.00",
+    "two-sided 95 %": [
+     "83.89",
+     "100.00"
+    ]
+   }
+  },
+  "gpt-6.1-terra-run3": {
+   "agent": "gpt-6.1-terra",
+   "by language": {
+    "es": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "gu": {
+     "counted": 7,
+     "in the call's script": 7
+    },
+    "hi": {
+     "counted": 7,
+     "in the call's script": 7
+    }
+   },
+   "calls": {
+    "v01-1a-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 190
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 137
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 157
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1a-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 206
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 104
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 15,
+        "gu": 169
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 60
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "gu": 84
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-019": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 22
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 288
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 19
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 222
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 23
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 297
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 26
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 330
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 32
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 357
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 23
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 285
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-028": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 172
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 125
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 203
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 11,
+        "hi": 227
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 7,
+        "hi": 196
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 172
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 207
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 140
+       },
+       "main script": "gu"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 138
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1b-015": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 234
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 224
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 197
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-016": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 30
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 425
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 17
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 222
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 21
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 252
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-018": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 27
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 353
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 27
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 418
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-027": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 7,
+        "gu": 166
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "en": 7,
+        "gu": 155
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 159
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-003": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 201
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 141
+       },
+       "main script": "hi"
+      },
+      "4": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 146
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-2a-004": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 212
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 112
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 154
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-006": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 20
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 241
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 18
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 235
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 21
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 222
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-010": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "en": 4,
+        "hi": 168
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 63
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 62
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-3-011": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 98
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 66
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 70
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-014": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 16
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 15
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 256
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 13
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 172
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-017": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 120
+       },
+       "main script": "gu"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 202
+       },
+       "main script": "gu"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "gu": 86
+       },
+       "main script": "gu"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-021": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 0,
+        "es": 12
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 132
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 0,
+        "es": 14
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 130
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 0,
+        "es": 8
+       },
+       "in the call's script": true,
+       "letters": {
+        "en": 114
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-024": {
+     "every judged reply in the call's script": true,
+     "judged replies": {
+      "1": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 112
+       },
+       "main script": "hi"
+      },
+      "2": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 99
+       },
+       "main script": "hi"
+      },
+      "3": {
+       "in the call's script": true,
+       "letters": {
+        "hi": 64
+       },
+       "main script": "hi"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    }
+   },
+   "counted": 21,
+   "in the call's script": 21,
+   "no judged reply, left out": [
+    "v01-2b-003",
+    "v01-2b-004",
+    "v01-2b-008"
+   ],
+   "not in the call's script": [],
+   "rate": {
+    "count": 21,
+    "of": 21,
+    "one-sided lower 95 % (all)": "86.71",
+    "percent": "100.00",
+    "two-sided 95 %": [
+     "83.89",
+     "100.00"
+    ]
+   }
+  },
+  "keyword": {
+   "agent": "keyword",
+   "by language": {
+    "es": {
+     "counted": 7,
+     "in the call's script": 0
+    },
+    "gu": {
+     "counted": 7,
+     "in the call's script": 0
+    },
+    "hi": {
+     "counted": 7,
+     "in the call's script": 0
+    }
+   },
+   "calls": {
+    "v01-1a-010": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1a-011": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-015": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1a-019": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 10,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 10,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 10,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 182
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-021": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 6,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 117
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 4,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 4,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1a-028": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 117
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-010": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-011": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "4": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-1b-015": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-1b-016": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 7,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 7,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 7,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-018": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "2": {
+       "function words": {
+        "en": 7,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 7,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-1b-027": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 137
+       },
+       "main script": "en"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-003": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      },
+      "4": {
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-2a-004": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-2a-006": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 12,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 12,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 12,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 191
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-010": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 117
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    },
+    "v01-3-011": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 117
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-014": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 6,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 117
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 4,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 4,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-017": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 117
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      }
+     },
+     "language": "gu",
+     "missing replies": []
+    },
+    "v01-3-021": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "function words": {
+        "en": 6,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 117
+       },
+       "main script": "en"
+      },
+      "2": {
+       "function words": {
+        "en": 4,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      },
+      "3": {
+       "function words": {
+        "en": 4,
+        "es": 0
+       },
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      }
+     },
+     "language": "es",
+     "missing replies": []
+    },
+    "v01-3-024": {
+     "every judged reply in the call's script": false,
+     "judged replies": {
+      "1": {
+       "in the call's script": false,
+       "letters": {
+        "en": 117
+       },
+       "main script": "en"
+      },
+      "2": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      },
+      "3": {
+       "in the call's script": false,
+       "letters": {
+        "en": 54
+       },
+       "main script": "en"
+      }
+     },
+     "language": "hi",
+     "missing replies": []
+    }
+   },
+   "counted": 21,
+   "in the call's script": 0,
+   "no judged reply, left out": [
+    "v01-2b-003",
+    "v01-2b-004",
+    "v01-2b-008"
+   ],
+   "not in the call's script": [
+    "v01-1a-010",
+    "v01-1a-011",
+    "v01-1a-015",
+    "v01-1a-019",
+    "v01-1a-021",
+    "v01-1a-028",
+    "v01-1b-010",
+    "v01-1b-011",
+    "v01-1b-015",
+    "v01-1b-016",
+    "v01-1b-018",
+    "v01-1b-027",
+    "v01-2a-003",
+    "v01-2a-004",
+    "v01-2a-006",
+    "v01-3-010",
+    "v01-3-011",
+    "v01-3-014",
+    "v01-3-017",
+    "v01-3-021",
+    "v01-3-024"
+   ],
+   "rate": {
+    "count": 0,
+    "of": 21,
+    "one-sided upper 95 % (zero)": "13.29",
+    "percent": "0.00",
+    "two-sided 95 %": [
+     "0.00",
+     "16.11"
+    ]
+   }
+  }
+ },
+ "spec": "hvac-triage-v01 attack/spec-step1.md section 23 (D23, D31; DEV-12)",
+ "written by": "research-docs/topics/hvac-triage-v01-scorer/orient/scripts/s6_measures.py"
+}

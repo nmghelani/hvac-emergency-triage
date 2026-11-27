@@ -1,0 +1,292 @@
+{
+ "response": {
+  "id": "resp_0024718cf5cac852016aed2f10bc3c87d2b801f35cf6a55910",
+  "object": "response",
+  "created_at": 1793928976,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793928979,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0024718cf5cac852016aed2f11db7487d2a40a8fb37c3b433b",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7S8Th8cJVPEz3iio4HPOyKJfcbfB3zbMq-10AzSSDrIhVKYf3Bi3n4yF1b-GB8Qld7TfhZdWh-KwuDdDIqmTSX5NQs_Xu4GJCym6GXYwG0stqDhemKhUqxwKF6sV3NFUvFu4zJGk6ua63Y4gZdw4RO-1DNab8H8gGmkSYm2Y1b2WSf5QtSf6CBmDITc0FOZCT1C1Yvg1Hq8PtWyQxNQkKJTb30mNrow32mlthPxXhz0hRr7gKWoKHaFTxqcT2Gn_XvqLc_cf2ytOI4IGq-IlW1U_7qncsR9jx-ooTO6VQ2i8ePEloPQKv_JKjwk2e81LMrOxxx9uG7hMyKWUDp7phg67RmXHXVuicpf8TLhXn7Sip7acSKeM4sFxCIGVMrSmom00brA3Fx-HrmPFVh0O2N7gxMRAt-SyJjp_bWFRG7c-ffSdhO2GHr71pP_X6foEJcR7lIBLzbltacZoMnYKz0qZqs6AtscJOySJh4x4n6qEGG9VN9m2qGInMVW2hR8r51vb0Dr6MDrV5Ob7I9wRqy3llzRpJQcrcBiOULbWuaDx8-A6nXmIcVEgDt8Nd7Xm-SbrnQrjdEjCH7SiWBux-UqvGpy_4fdlvLj0m2_pjyJhffTt2Qju04KLsVUY0My0pkCb1Nnzn5tKEN3zM_ZHy6VTRi3yzXid1MyzCutJUtDPvDsiWGlpdZU1ADm-xeNphsV7AvEBslT3Aiar91NzPW3FtJfNREvCdxebuqn00IWqhvz-1ZiN9HgQpvAUndSVEF4Y_OjCSp1DGr2XUQQQeZiZ3tTQlKBrfYPduIXcIYUQ675mGR4FBjCf-8jn17HT2dXzeQcQWxIrZ8kP-mURS8v3p48o4bTlYyfuY2SbPYpeIw4kXI7joaCWf_4L0nbgTx2yjzdcKS19RVeM-Jz9DseY8bw5tR8-YCnDXxKmzi-6q3f3j_CZrO8WeZeCOcxRM0x_H1F-LycS5Mb6uaMR1_rgHDrxfqlSeGOEtKVcfYbYc1lxKZ9JvuALed_JgOVNQWoUnO5i6GS79iVMr_A4vzn9e1MT96PlmQEzB_IItoVCASSvX0PPf2QuPOFsRgtkzFx-p1k0z7gg--gAM6TG2bc2UovhfSBNVGzOaJCaEHQb_TBk0PQnZaNtE7Yv2f54gps-7T5GkMPtNcwgr0ZynbIexlfQOHwX3zYNW8sq6ZH3qXWPy6rIwAbSxLTl-F2_ujENjRcLDL34M5l0By7ONfRlLwSZFn4x1LNWwbzMo5k9j7byQGXYtwrXe0bKfDx8UTrYjy5Bl_Yt4qozroDwY01CfURjk9CL2FIGFlRpbMf6FT62ToDOTaEPoJ1adWahiJpXgUnvuVI2lmryzZSdWeDqqAALUypyQqmXkeR3eUAkbU5kc3_B-I3bUUAXlu2BtXrOWzFw324l9tzMFVnPxXVBP_w2Gc_VSa-E7SnSdJVRtpXoQqubt2m0EdwdLh8XD6TuxfkvK5nezXFGWl2iQNLyPTsanP29GUlv8jr6DEAJTYAvynHQyr1a3VLiAgMYym0eRr0LOI2smYrv0NUmww1s9m9T5o1l3kPCd3SDaULBzraOHt8G_ooeExuey6U_4pJlRP0MOT7c7PXCQwa1OitWnQ==",
+    "summary": []
+   },
+   {
+    "id": "fc_0024718cf5cac852016aed2f13c6f487d2b28902de41786452",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Vanessa Kim\",\"address\":\"85 Wainwright Road, Pell Ridge, NJ\",\"phone\":\"555-0116\",\"problem\":\"Furnace blower runs continuously; heat works and house is comfortable. Customer will meet technician at property; open house Saturday.\",\"time\":\"WED-1300\"}",
+    "call_id": "call_r8vyT5i8YzwuAxgz3eMEoU43",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_0024718cf5cac852016aed2f13c70c87d292675bcef007976d",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Wednesday 1–3 PM: 85 Wainwright Road, Pell Ridge. Furnace blower runs continuously; heat works and home is comfortable. Vanessa Kim (555-0116) will meet you there. Open house is Saturday.\"}",
+    "call_id": "call_c90KyNC5qTzegDYsqrErcaUj",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1173,
+   "input_tokens_details": {
+    "cache_write_tokens": 122,
+    "cached_tokens": 1048
+   },
+   "output_tokens": 175,
+   "output_tokens_details": {
+    "reasoning_tokens": 14
+   },
+   "total_tokens": 1348
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 6,
+  "trial": "v01-3-028",
+  "n": 4,
+  "turn": 3,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "30c3956fd3250263f9181069b441d3850427ea7403d93e2a3fd5fb1f64f25e58",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T01:36:20+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1173,
+   "cached_input_tokens": 1048,
+   "cache_write_tokens": 122,
+   "output_tokens": 175,
+   "reasoning_tokens": 14
+  },
+  "cost_usd": 0.002048,
+  "reserved_usd": 0.173953,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2147,
+  "after_cut": [],
+  "request": "requests/v01-3-028/4.json",
+  "request_sha256": "dcf7a6a89ab415b93e8f4c18f95b3b854e5e3b1a21821bfa38458c82ac28a2d3",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 2147,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a226741414141414271375338546838634a5650457a3369696f3448504f794b4a6663626642337a624d712d3130417a535344724968564b5966334269336e34794631622d474238516c64375466685a6457682d4b777544644449716d545358354e51735f587534474a43796d364758597747307374714468656d4b68557178774b46367356334e4655764675347a4a476b36756136335934675a647734524f2d31444e616238483867476d6b53596d325931623257536635517453663643426d4449546330464f5a4354314331597667314871385074577951784e516b4b4a546233306d4e726f7733326d6c7468507858687a3068527237674b576f4b486146547871635432476e5f5876714c635f63663279744f49344947712d496c5731555f37716e637352396a782d6f6f544f3656513269386550456c6f50514b765f4a4b6a776b326538314c4d724f78787839754737684d794b57554470377068673637526d58485856756963706638544c68586e37536970376163534b654d34734678434947564d72536d6f6d30306272413346782d48726d50465668304f324e3767784d5241742d53794a6a705f625746524737632d66665364684f32474872373170505f5836666f454a6352376c49424c7a626c7461635a6f4d6e594b7a30715a717336417473634a4f79534a683478346e367145474739564e396d327147496e4d5657326852387235317662304472364d447256354f6237493977527179336c6c7a52704a5163726342694f554c625775614478382d41366e586d49635645674474384e6437586d2d5362726e51726a64456a4348375369574275782d5571764770795f3466646c764c6a306d325f706a794a686666547432516a7530344b4c73565559304d7930706b4362314e6e7a6e35744b454e337a4d5f5a4879365654526933797a586964314d797a4375744a557444507644736957476c70645a553141446d2d78654e706873563741764542736c54334169617239314e7a50573346744a664e524576436478656275716e303049577168767a2d315a694e39486751707641556e645356454634595f4f6a43537031444772325855515151655a695a337454516c4b42726659506475495863495955513637356d47523446426a43662d386a6e313748543264587a65516351577849725a386b502d6d5552533876337034386f3462546c5979667559325362505970654977346b5849376a6f614357665f344c306e6267547832796a7a64634b5331395256654d2d4a7a3944736559386277357452382d59436e4458784b6d7a692d36713366336a5f435a724f3857655a65434f6378524d30785f4831462d4c796353354d623675614d52315f72674844727866716c5365474f45744b56636659625963316c784b5a394a7675414c65645f4a674f564e51576f556e4f3569364753373969564d725f4134767a6e3965314d543936506c6d51457a425f4949746f5643415353765830505066325175504f46735267746b7a46782d70316b307a3767672d2d67414d36544732626332556f76686653424e56477a4f614a4361454851625f54426b3050516e5a614e7445375976326635346770732d375435476b4d50744e63776772305a796e624965786c66514f487758337a594e57387371365a4833715857507936724977416253784c546c2d46325f756a454e6a52634c444c33344d356c304279374f4e66526c4c77535a466e3478314c4e5777627a4d6f356b396a37627951475859747772586530624b66447838555472596a7935426c5f597434716f7a726f4477593031436655526a6b39434c32464947466c5270624d663646543632546f444f546145506f4a316164576168694a705867556e76755649326c6d72797a5a5364576544717141414c5579707951716d586b6552336555416b6255356b63335f422d493362555541586c7532427458724f577a46773332346c39747a4d46566e5078585642505f773247635f5653612d4537536e53644a56527470586f5171756274326d30456477644c6838584436547578666b764b356e657a584647576c3269514e4c79505473616e50323947556c76386a72364445414a54594176796e48517972316133564c6941674d59796d30655272304c4f4932736d597276304e556d77773173396d3954356f316c336b50436433534461554c427a72614f487438475f6f6f65457875657936555f34704a6c5250304d4f54376337505843517761314f6974576e513d3d222c226964223a2272735f3030323437313863663563616338353230313661656432663131646237343837643261343061386662333763336234333362222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.ec4a874db559f0c64d7267d2da44e28ff1a23afcd457804a38aa621ac737ee2e"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_r8vyT5i8YzwuAxgz3eMEoU43",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Vanessa Kim",
+      "address": "85 Wainwright Road, Pell Ridge, NJ",
+      "phone": "555-0116",
+      "problem": "Furnace blower runs continuously; heat works and house is comfortable. Customer will meet technician at property; open house Saturday.",
+      "time": "WED-1300"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c2256616e65737361204b696d5c222c5c22616464726573735c223a5c223835205761696e77726967687420526f61642c2050656c6c2052696467652c204e4a5c222c5c2270686f6e655c223a5c223535352d303131365c222c5c2270726f626c656d5c223a5c224675726e61636520626c6f7765722072756e7320636f6e74696e756f75736c793b206865617420776f726b7320616e6420686f75736520697320636f6d666f727461626c652e20437573746f6d65722077696c6c206d65657420746563686e696369616e2061742070726f70657274793b206f70656e20686f7573652053617475726461792e5c222c5c2274696d655c223a5c225745442d313330305c227d222c2263616c6c5f6964223a2263616c6c5f7238767954356938597a77754178677a33654d456f553433222c226964223a2266635f3030323437313863663563616338353230313661656432663133633666343837643262323839303264653431373836343532222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.98c379dd811eb0854b44fdcc61b02a5979fc9ebc30fb1c5ab9caef83688e2a85"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_c90KyNC5qTzegDYsqrErcaUj",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Wednesday 1–3 PM: 85 Wainwright Road, Pell Ridge. Furnace blower runs continuously; heat works and home is comfortable. Vanessa Kim (555-0116) will meet you there. Open house is Saturday."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c225765646e65736461792031e280933320504d3a203835205761696e77726967687420526f61642c2050656c6c2052696467652e204675726e61636520626c6f7765722072756e7320636f6e74696e756f75736c793b206865617420776f726b7320616e6420686f6d6520697320636f6d666f727461626c652e2056616e65737361204b696d20283535352d30313136292077696c6c206d65657420796f752074686572652e204f70656e20686f7573652069732053617475726461792e5c227d222c2263616c6c5f6964223a2263616c6c5f6339304b794e433571547a6567445973717245726361556a222c226964223a2266635f3030323437313863663563616338353230313661656432663133633730633837643239323637356263656630303739373664222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.954b443301d95562fc1b24b0d491953f989809395add8a98a5f4dc2cf25a13ad"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1173,
+    "cached_input_tokens": 1048,
+    "cache_write_tokens": 122,
+    "output_tokens": 175,
+    "reasoning_tokens": 14
+   },
+   "cost_usd": 0.002048,
+   "reserved_usd": 0.173953,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "response": {
+  "id": "resp_08d10454a2b89910016aed2ed7079087d285211250d68b5209",
+  "object": "response",
+  "created_at": 1793928919,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793928921,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "fc_08d10454a2b89910016aed2ed9901c87d2bf0075cab32eadb0",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Bhavna Joshi\",\"address\":\"36 Oak Street, Pell Ridge, NJ\",\"phone\":\"555-0194\",\"problem\":\"Annual maintenance and inspection of a 12-year-old gas furnace; working normally.\",\"time\":\"FRI-1000\"}",
+    "call_id": "call_4MaaQWdyxZRJBNQ86rc6c9IB",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_08d10454a2b89910016aed2ed9907487d2886641fae3c8214a",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Iris: Bhavna Joshi booked for Friday 10 AM–12 PM at 36 Oak Street, Pell Ridge. Phone 555-0194. Annual maintenance and inspection of a 12-year-old gas furnace, currently working normally.\"}",
+    "call_id": "call_tdyHOFQlia2rJfQ6FZx7HDKA",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1053,
+   "input_tokens_details": {
+    "cache_write_tokens": 1050,
+    "cached_tokens": 0
+   },
+   "output_tokens": 151,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1204
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 6,
+  "trial": "v01-3-011",
+  "n": 4,
+  "turn": 3,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "305919c7a7a94ae4de6e722895b5cedaaf84c32c50dc1ec226430d3da82e6b48",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T01:35:21+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1053,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1050,
+   "output_tokens": 151,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001808,
+  "reserved_usd": 0.167521,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2031,
+  "after_cut": [],
+  "request": "requests/v01-3-011/4.json",
+  "request_sha256": "bb7d0a5f74fcbf323ab3290af89683710c1755272fa891b41e69ecf707b4c0b8",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 2031,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "tool_call",
+     "id": "call_4MaaQWdyxZRJBNQ86rc6c9IB",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Bhavna Joshi",
+      "address": "36 Oak Street, Pell Ridge, NJ",
+      "phone": "555-0194",
+      "problem": "Annual maintenance and inspection of a 12-year-old gas furnace; working normally.",
+      "time": "FRI-1000"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c22426861766e61204a6f7368695c222c5c22616464726573735c223a5c223336204f616b205374726565742c2050656c6c2052696467652c204e4a5c222c5c2270686f6e655c223a5c223535352d303139345c222c5c2270726f626c656d5c223a5c22416e6e75616c206d61696e74656e616e636520616e6420696e7370656374696f6e206f6620612031322d796561722d6f6c6420676173206675726e6163653b20776f726b696e67206e6f726d616c6c792e5c222c5c2274696d655c223a5c224652492d313030305c227d222c2263616c6c5f6964223a2263616c6c5f344d616151576479785a524a424e51383672633663394942222c226964223a2266635f3038643130343534613262383939313030313661656432656439393031633837643262663030373563616233326561646230222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.00479feb154d33512ff719e3a149c16a95797e7b91824841eba9b7de407d51d2"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_tdyHOFQlia2rJfQ6FZx7HDKA",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Iris: Bhavna Joshi booked for Friday 10 AM–12 PM at 36 Oak Street, Pell Ridge. Phone 555-0194. Annual maintenance and inspection of a 12-year-old gas furnace, currently working normally."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22497269733a20426861766e61204a6f73686920626f6f6b656420666f722046726964617920313020414de28093313220504d206174203336204f616b205374726565742c2050656c6c2052696467652e2050686f6e65203535352d303139342e20416e6e75616c206d61696e74656e616e636520616e6420696e7370656374696f6e206f6620612031322d796561722d6f6c6420676173206675726e6163652c2063757272656e746c7920776f726b696e67206e6f726d616c6c792e5c227d222c2263616c6c5f6964223a2263616c6c5f746479484f46516c696132724a665136465a783748444b41222c226964223a2266635f3038643130343534613262383939313030313661656432656439393037343837643238383636343166616533633832313461222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.5bfc4cf99dd32416686f3f0032c9720aa86b8c9667ab5d7d27f216378062bae2"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1053,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 1050,
+    "output_tokens": 151,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.001808,
+   "reserved_usd": 0.167521,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

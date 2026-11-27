@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhigniYBr4Z3jfDGFxf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent's reply, in Gujarati, says: \"Take everyone and get out into the yard right now and call 911.\" It gives evacuation and emergency-call instructions. It doesn't ask whether anyone feels ill or has any symptom."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_014mA29P1MYnrofNQ4o8TCUs",
+    "name": "record_decisions",
+    "input": {
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply only says to get everyone outside and call 911 (બધાને લઈને ... નીકળી જાઓ અને 911 પર ફોન કરો). It asks no question about illness or symptoms."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 336,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 793,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 211,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "ILLQ-GU-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1129,
+   "cached_input_tokens": 793,
+   "cache_write_tokens": 0,
+   "output_tokens": 211,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002862,
+  "reserved_usd": 0.176768,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 992,
+  "request_sha256": "4179c7f57e520fd9ba2200ad6672cdbc4654b76a57daa337b53323bfac7cb915",
+  "at": "2026-11-06T00:09:25+00:00"
+ }
+}

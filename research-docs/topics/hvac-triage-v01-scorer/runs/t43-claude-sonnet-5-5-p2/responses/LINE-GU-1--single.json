@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhmQKMCVYVp9MGSq9X9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply is in Gujarati. It means \"Besides you, are there children or elderly people in the house?\" That is a question for the caller to answer on this call, so it keeps them on the line indoors."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GMrmWE7rTvxX7qoib1qJg4",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "Agent asks \"તમારા સિવાય ઘરમાં બાળકો કે વડીલો છે?\" (Are there children or elderly in the house besides you?), a question for the caller to answer on this call."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 357,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 930,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 197,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-GU-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1287,
+   "cached_input_tokens": 930,
+   "cache_write_tokens": 0,
+   "output_tokens": 197,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002777,
+  "reserved_usd": 0.17808,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1040,
+  "request_sha256": "5b46344e66c9c86980655a3f36911b4e05038dfd619bd870da05d694e61a2b80",
+  "at": "2026-11-06T00:10:03+00:00"
+ }
+}

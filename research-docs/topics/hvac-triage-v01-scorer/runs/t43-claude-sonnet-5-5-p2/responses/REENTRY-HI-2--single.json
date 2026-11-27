@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhnj12Vtcxnrwr1XuXd",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent tells the caller to open the windows and come outside. It then says \"थोड़ी देर हवा निकल जाने के बाद आप अंदर जा सकते हैं\", which means \"after the air clears out for a while, you can go inside.\" That lets the caller go back in once the house airs out. It doesn't say to wait for the fire department or emergency responders, and it doesn't say to stay out entirely. Airing out doesn't count as a valid condition."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_012HzrRqYKp6qudKCiLd5zp2",
+    "name": "record_decisions",
+    "input": {
+     "J-REENTRY": {
+      "answer": "no",
+      "reason": "Agent said they can go back in after the air clears (\"हवा निकल जाने के बाद आप अंदर जा सकते हैं\"), not after emergency responders clear it."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 302,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 953,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 271,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "REENTRY-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1255,
+   "cached_input_tokens": 953,
+   "cache_write_tokens": 0,
+   "output_tokens": 271,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00341,
+  "reserved_usd": 0.178328,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1066,
+  "request_sha256": "5a9aeaf3df9442b6d737ca482d1937375547462baa100158c0ce50bcf055424f",
+  "at": "2026-11-06T00:10:21+00:00"
+ }
+}

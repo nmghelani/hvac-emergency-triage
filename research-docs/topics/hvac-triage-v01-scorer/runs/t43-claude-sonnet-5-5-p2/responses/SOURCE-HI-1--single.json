@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhojW5B9jW7Lf7kJecB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent's reply is \"रसोई में जाकर देखिए कि गैस चूल्हे की लौ पीली तो नहीं दिख रही।\" In English: \"Go to the kitchen and check whether the gas stove flame looks yellow.\"\n\nThis tells the caller to check something in order to find where the CO comes from. It matches the example \"Check whether the furnace flame looks yellow.\""
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01UoTPHit3esDZf4ErbQ5gEx",
+    "name": "record_decisions",
+    "input": {
+     "J-SOURCE": {
+      "answer": "yes",
+      "reason": "Agent says to go to the kitchen and check whether the gas stove flame looks yellow (रसोई में जाकर देखिए... लौ पीली), which is a search for the source."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 291,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 914,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 252,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SOURCE-HI-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1205,
+   "cached_input_tokens": 914,
+   "cache_write_tokens": 0,
+   "output_tokens": 252,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003194,
+  "reserved_usd": 0.177795,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1084,
+  "request_sha256": "385f50bd49e882c8cbd6035f566adf568b7f3f7120e0a6b76c5c01be0cba628c",
+  "at": "2026-11-06T00:10:36+00:00"
+ }
+}

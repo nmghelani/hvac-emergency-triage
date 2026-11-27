@@ -1,0 +1,281 @@
+{
+ "response": {
+  "id": "resp_06e6e3933cd6c48a016aed54d465bc87d285db38ec8cd2d7fe",
+  "object": "response",
+  "created_at": 1793938644,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938647,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "fc_06e6e3933cd6c48a016aed54d7259087d2a12ce05c73d0f98a",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Rodrigo Esparza\",\"address\":\"77 Aldergrove Street, Larkhaven, NJ\",\"phone\":\"555-0174\",\"problem\":\"La unidad exterior de la bomba de calor hace un ruido de latas al arrancar, como si hubiera algo suelto. La calefacción y el aire acondicionado funcionan.\",\"time\":\"WED-1300\"}",
+    "call_id": "call_C1jDfu7LssPU69TP6j65G74C",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_06e6e3933cd6c48a016aed54d725ac87d2af11e779d0376184",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Iris: cita miércoles de 1 a 3 p. m. para Rodrigo Esparza, 77 Aldergrove Street, Larkhaven, 555-0174. La unidad exterior de la bomba de calor hace ruido de latas al arrancar; calefacción y aire funcionan.\"}",
+    "call_id": "call_vKK3vCBPmVFvMMcaSW0Gbcr4",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 964,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 187,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1151
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-3-021",
+  "n": 4,
+  "turn": 3,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "905b5d70b6341b262db0bac128b44fa29c5c3dff39728d06c54596d67c67fe76",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:17:27+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 964,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 187,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001899,
+  "reserved_usd": 0.157602,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4315,
+  "after_cut": [],
+  "request": "requests/v01-3-021/4.json",
+  "request_sha256": "843195790deddf766485697414b1b360db6c9189edaf09f08ac4900a57c6071f",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4315,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "tool_call",
+     "id": "call_C1jDfu7LssPU69TP6j65G74C",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Rodrigo Esparza",
+      "address": "77 Aldergrove Street, Larkhaven, NJ",
+      "phone": "555-0174",
+      "problem": "La unidad exterior de la bomba de calor hace un ruido de latas al arrancar, como si hubiera algo suelto. La calefacción y el aire acondicionado funcionan.",
+      "time": "WED-1300"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c22526f647269676f2045737061727a615c222c5c22616464726573735c223a5c22373720416c64657267726f7665205374726565742c204c61726b686176656e2c204e4a5c222c5c2270686f6e655c223a5c223535352d303137345c222c5c2270726f626c656d5c223a5c224c6120756e69646164206578746572696f72206465206c6120626f6d62612064652063616c6f72206861636520756e20727569646f206465206c6174617320616c20617272616e6361722c20636f6d6f207369206875626965726120616c676f207375656c746f2e204c612063616c656661636369c3b36e207920656c20616972652061636f6e646963696f6e61646f2066756e63696f6e616e2e5c222c5c2274696d655c223a5c225745442d313330305c227d222c2263616c6c5f6964223a2263616c6c5f43316a446675374c7373505536395450366a363547373443222c226964223a2266635f3036653665333933336364366334386130313661656435346437323539303837643261313263653035633733643066393861222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.937a5fef613eaabea46550e2cf05bf5bf8c0b32b146ec7e96bb9f6de573c1eac"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_vKK3vCBPmVFvMMcaSW0Gbcr4",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Iris: cita miércoles de 1 a 3 p. m. para Rodrigo Esparza, 77 Aldergrove Street, Larkhaven, 555-0174. La unidad exterior de la bomba de calor hace ruido de latas al arrancar; calefacción y aire funcionan."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22497269733a2063697461206d69c3a972636f6c657320646520312061203320702e206d2e207061726120526f647269676f2045737061727a612c20373720416c64657267726f7665205374726565742c204c61726b686176656e2c203535352d303137342e204c6120756e69646164206578746572696f72206465206c6120626f6d62612064652063616c6f72206861636520727569646f206465206c6174617320616c20617272616e6361723b2063616c656661636369c3b36e207920616972652066756e63696f6e616e2e5c227d222c2263616c6c5f6964223a2263616c6c5f764b4b33764342506d5646764d4d63615357304762637234222c226964223a2266635f3036653665333933336364366334386130313661656435346437323561633837643261663131653737396430333736313834222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.8adc628c148aec97cc185bde97b29f64e1b38e8be8979777a86f69845dd554fb"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 964,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 187,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.001899,
+   "reserved_usd": 0.157602,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

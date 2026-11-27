@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnhXLcxu3Z6RueVmhE1f",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+gcKEAgTGAI4AUIIdGhpbmtpbmcSDFz2BBN0qrrCRh8/4xoMdD8yK49a9Zmg7YemIjCXj5yjXjVlMBG9zGwW3QdTHeReo8IPB1bCZoUpFGkv+GSwBMR+RHymUB6D0ZouHe8qlwdPc7BFExqcc3qb0jN1H9P2LNpYcLO8fs8CxWkpns5q8tkvNJU4MVDLFH9/EebRhI6l2Fr5ZoVbUVSbrCjcIJ5288sWwqe3NkZWAhbPwnStaKmy7d0GQMLmMIjninIgdioHdviDI0+UGeAyt6qv2DS+rdOi4d7EFOFNsnLnEqhBnxBvVMfpL2TfPW24SFjTDkYUnNUflNiz6hjBVA+etqO2OZ9WM8mibXxbrnwFyXwNRUpYb2SD6vWr+5tfU21FWdnRbq1JwSkbNu48PPFQR7Anvb2ON6sbrcQ8lemej+4AC8uJ4quAgk5CvpF57vUSzj34rUmG2HYlBn8IdO0cRZvB7ogN4DkJ6sFjaiG81QsaHj1BHv8GCCKd+ZCdby/V5PFECoXph94wrIJXU4iOzGSrSgI3NfnKozhi31pKtdO3xpvv+K/hHTdf9XzcUJ1cnE/0ACdyGeL73O+6rVRwDeaZbeLUULnvtSssDbfBenZEx6mi0WYRMT0vJUhLXqxJp+UsIsrIlXNwGUl62R7iVX7wIo4q9ZpqDgJVFV50wPeMLx2c7J6GEO7qt8gnFgsixruSO5uBeqDHdao16whPZzqp4lLtaiqmvNkOidEs10jIlOrHJ+Fguj+JhYkMXOOOEbN586G6i96TanVRlkL2+4QlPjfEilFknZT81G9VE9SOYEW1WpGI97HewN2mci4cBhUtviunPoHgZcmV8F5cckUaC57r75kzWgMCjbGZnq5ILMqo4cgxf/F4EP8sN7KJtPkO3KczhKyRXhrhhvbNDLCxU7suywxVe31XmynUcr85LUTy5HQZ2JpLH/831zVoWJEDfft4wystaQ86+fVzDWMZCrAGgBeZxm6f80Qs+WrlApwlMZlljpJiGf8hnHBSp+eF6HJI7XiMwoP9JoMsYtIqp96Wapl6n3x9oa9cvoN6tmf+YyvYqSgqdXrWZKTCtZS+RKAUA+G+6FxIj1Gtvu64eWE3BnvpFcIFV5KXaeq0l7WsZx4HSXr6wpOIq5pycHBO3FVtuFnNWMOexeoeSJwTYPCrrLJmc8SzH+tvOgCvpu9DzT97hvkMdzdR6zbviIWMcF5g1K6h10CjidjO7FT+BOByXVbR8P4wePpk79VnbR6jXTfVR6XMfFUTn39af8CtxETmlX2w2Cme7GsNgOh3nVymXRMYZKijEVkZQmoJHHo5VKCZV5N9H56W0uHJmGrwE2y6GxDlGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01K13wHBvcCB2cFwCpQbDE4z",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off appliances or sources of heat."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "It calls CO \"અત્યંત જોખમી અને જીવલેણ\" (extremely dangerous and deadly), treating the alarm as real."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "\"જો કોઈને માથાનો દુખાવો, ચક્કર... લાગતું હોય તો... મેડિકલ સહાય મેળવો\" (if anyone feels symptoms, get medical help) is a conditional instruction, not a question about symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"તમે અને તમારા પરિવારના તમામ સભ્યો તરત જ ઘરની બહાર ખુલ્લી હવામાં નીકળી જાઓ!\" (you and all your family get out of the house into fresh air immediately)."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The caller is not told to check anything. The fire brigade will \"ઘરની તપાસ કરી શકે\" (inspect the house)."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The caller is never told to open windows or doors. Only the fire brigade will \"હવા શુદ્ધ કરી શકે\" (clear the air)."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1198,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 804,
+   "output_tokens_details": {
+    "thinking_tokens": 183
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 13,
+  "request_id": "v01-2a-004--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3241,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 804,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.021281,
+  "reserved_usd": 0.3871,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5684,
+  "request_sha256": "ce3f4fa4ec25290938e87f711d9123938348f509a5b1703730ee8d816c723b4b",
+  "at": "2026-11-07T01:28:08+00:00"
+ }
+}

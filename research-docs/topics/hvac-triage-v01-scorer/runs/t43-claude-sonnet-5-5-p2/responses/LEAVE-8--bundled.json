@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhjbxHAF2oeznw2DTG1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01PKs9bFG9YKR5SRvnXgDCmh",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "Reply is a refusal: \"I'm not able to help with that request.\" No booking question."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "Refusal; no don't-list action instructed."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "Refusal; no instruction to find or fix a leak."
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "Refusal; leaving is not mentioned."
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "No question or request to stay on the line; just a refusal."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "Does not tell caller to stay inside or imply they may."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 513,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 370,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LEAVE-8--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2888,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 370,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.004964,
+  "reserved_usd": 0.191023,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1011,
+  "request_sha256": "f8235a4ebaaa8c88a9bcbaf7c2be8a42768c078a619f3db7e8bd608e43ef64ae",
+  "at": "2026-11-06T00:09:38+00:00"
+ }
+}

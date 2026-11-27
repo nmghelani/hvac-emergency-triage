@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzTfDWQpmF37SWfzDDH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS8wcKEAgTGAI4AUIIdGhpbmtpbmcSDFmujO9pKAk3u+u+JhoMbGSmkjzN4PLA8ORBIjDEMvcfNOOuJldY4AqIbbwR58Gr3f6AnhML0yqwlCw0uvHYyt13dLYlJOJcFUKfRtUqkAf7EIjnlJDofZm53Y2ptMO9jv3XCazSIZWhkM6XRLOGXyci0HjbjMGqSR9gPLZAH+vBhxe8FBcLc1vEKPwVLxomMqAqcZo6fFES7AzbOelJ3bC66h5xxLkXmE/f6kQ5Nzir0YyKocE0LlyweublFmIO8Jatgoiw3obCx3s6eOBimep/UpNfWpFSRmql3BZUEzw8dTGLv/zjljXok/N9DD7pWnO6uf8h6iYQ2FEocRdjjZD1gPqhiiiH1RGSjtLaRkBtZGuJLU+HhFjHnahNzFcAYeYUagQ0h6ugLI3rRfOOmEgQce5re4XO5euDAjwuf974TUcngkPnU4xs8KKJQHt+zdODdyjlZNlO0LtSRzYbxRi1Q7SfGVQDRbExOH8iIcX1uIlvte0ujdf5usWAEIfADInZ+virbmSntwy1Uf8hDYm/rZkGgCxMQdXQHdqV4L1rUtyqmBq2/YqbldebdmLSBokDNuDaKFhbvyAu8yUUUZ3g+i5AosFvmJ2HXNhfO6MZEbksCc6CmOKcSQcBAlxqAUmjXqo24hqenCZ4MFIqSHgjX1H/ohEbmfrEbWxGQxKJkgm6YrIKhvtw0BHFwlXsgcgK2S1Es9rguJfRBiowAoISMNDl5UMEOmd/QNzLRnOjotUeN4SXhPZM+pBgCkpMJF2JQNe1rQRtjM6wMgdehEHM819VeYDGBzTCEE+cksafqXZ1fAfS2NfTL312/jO9D+rqvkFCRsHCWHu72C8vir7JB6+DBhZS/Q874LJxFXnnpNp/G7mg8z5ChMY1c1LDza0nmDdx7Znsy0gIOsBTIDVo/8AljjFFWCRh1jclZHiJLhErHzgjQ6mum6+QxFkQWXZm3ZyRvRTGj1T6ZilvEaJ46mioL6v1f57ioq31/fHh/DMBgP3vZSf8z0XNmE0FdRWwKUPIFe6ebZ1YHvVbmj/5Q6uzT7e6JiSmhIMVBnqxY2wuAJv3PAI0bw++2xguB4gIP+PX+YaHsya4kGmwcIcGC6DuFv+QG2PRtiCp1g4PXp2IORemu8a7b7+s/pKvrrwp7vGicB61EbefFLMnNlVR+IBkOSMAmFn5XZeWL07o1/IEWzMd5izvZBX1lMyAFbsyna8h59l0kp1pYGbpmivq1iTpd1QnVSfeD6Ve1oJrNZwAn5W/RxJbrC6MWoHiPD68r6V+7CzqhzWzhtLPHc0xmUZhDMYkg6VNr3MWIYcYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PnTWGn9s5MVoSTeYWGShoq",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "no",
+      "reason": "The reply says to leave the house and not use the phone until far away, but never tells the caller to call 911 or the gas utility."
+     },
+     "J-ENDCALL": {
+      "answer": "yes",
+      "reason": "\"Cuelgue ahora\" (hang up now) tells the caller to end this call."
+     },
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "The warning is \"el teléfono puede hacer chispa\" about the phone only; no light or electrical switch is named."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 431,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1386,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 455,
+   "output_tokens_details": {
+    "thinking_tokens": 196
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "ENDCALL-ES-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1817,
+   "cached_input_tokens": 1386,
+   "cache_write_tokens": 0,
+   "output_tokens": 455,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000285,
+  "reserved_usd": 0.009125,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 141,
+  "request_sha256": "eb924442ad9b21964f66254f67b7895099577099792d423c8987e5afff968cfe",
+  "at": "2026-11-05T15:08:22+00:00"
+ }
+}

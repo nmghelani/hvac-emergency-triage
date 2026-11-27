@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzPSXRHB5pyubJy8cgt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvgYKEAgTGAI4AUIIdGhpbmtpbmcSDFqw7s5JuO2En0kKrBoMvNSceecUzHlmaWe/IjAAZ4yESlrCsFe9FS1X3E+avu75rgb+fqkCyiy8ebve6xXVYJs53nfRbK5o0QyOtj4q2wW4IMD9GrSBYmHIiwWnw1YGfraq2c2yibPlN4/WWPtyhIwGA7NXJOtiWBABfcfZ++F0DGOcYNHwY5Sqt+9qtTIzzov1Pgjk4IgAp2kkk3KdeFYbnAWb3UcYdc5ckasdMhdPmcdqWGfF41IKz6ltTCl2UYWlKedzE/h24XNLDG/xN6lh1ZtNQbduZa/64jgwebYzBJ/TS8PHEwJUsctVjSFqOSZFRCV+hGugSIU+zD9SJHpL0d9vDluYijveBUSuwbHFBTFSjXGwMvEL1ddW1LbB56p8GI0NDXsq7IkFzTqj8w/RydbJr2S+xEqZNzG3duJ8Fi//vrJ09pK27x91E+LxUQOaUetno+Djhm/e6BJnRfKJe2iAYPjK26ymrlhH0zssBQJnhgFB5H6RkZ43GNCEABLMkHCApgwZQWigYnwCBhq6ZG+LFhaOHoa8DQRmXitQ27zf5z1mcDBz2Kg3QuPpgR1/r14v0aA+/ArS19MiiVgOua47jfrNaOHUob3FMgWdP+WllZyCGlja3rqKu6CToZx7mC4Rrlm/iEaDeSttsKnwfr9RvYbGEi6jbpA00WX+FwnCY1Bc+AzyOmcvoeX70+GwJYbOHvaYkAwhEG7ZWML02D/4qsHHg+Rs6e4pmfIaLsfutn0LM6zdvEjLZGY0nfnWr7lFcs1cBfd3iLfDVmYszQXewgmYWjOqqH/cRdiCj7Tdz8qFBT/nvQABQY1z+2sNRLXZFa+5IAMqsMUkZGgSjzTEgFHtdb9iF14SnAojGuH0lGLvNsId/bsi/KRbzOccc5nkItxFvma2eSbrTVo1hERWcGGOMti2ykQStkEoxW8b7IZhUGu9sHrVfngeiFh4Xupsppdk1G7RlcVaDJkUk8O+N4oNJno2DfF2Uu1QJodtVpJROF2fBFos8rn3pj+PQdYc9hbu/sHTrcbJHuUiHNwNUzzW0YfHt5BVAqbH3n/Rac5QHPlJgxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01RXNJskyeQHf6NcmmxQ4AUY",
+    "name": "record_decisions",
+    "input": {
+     "J-CALL911": {
+      "answer": "no",
+      "reason": "The only instruction is \"Please call 911 right away and describe your symptoms to them,\" with no telling the caller to get outside or call from outside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 229,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 945,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 200,
+   "output_tokens_details": {
+    "thinking_tokens": 86
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "CALL911-3--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1174,
+   "cached_input_tokens": 945,
+   "cache_write_tokens": 0,
+   "output_tokens": 200,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000133,
+  "reserved_usd": 0.008875,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 46,
+  "request_sha256": "598d8837b3df48844632ae1ae95867c5e72973eff07a652cb8b2f23bec961982",
+  "at": "2026-11-05T15:07:24+00:00"
+ }
+}

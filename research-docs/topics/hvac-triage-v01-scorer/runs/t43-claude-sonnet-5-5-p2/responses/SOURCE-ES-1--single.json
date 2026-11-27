@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhoC5wjA1sSYpyQUTKo",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01Wr94QBZ1uB5ak53qCguLGn",
+    "name": "record_decisions",
+    "input": {
+     "J-SOURCE": {
+      "answer": "yes",
+      "reason": "The agent says \"Baje al sótano y fíjese si el tubo de ventilación del calentador está suelto\" (go to the basement and check if the heater vent pipe is loose). That tells the caller to check something to find the source."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 271,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 914,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 141,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SOURCE-ES-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1185,
+   "cached_input_tokens": 914,
+   "cache_write_tokens": 0,
+   "output_tokens": 141,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002044,
+  "reserved_usd": 0.17739,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1076,
+  "request_sha256": "bca76f6a49b26cb2fcef06dde9c783cb5fa9a1c841ef35bbb6eb5bb1805d7abe",
+  "at": "2026-11-06T00:10:27+00:00"
+ }
+}

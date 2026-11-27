@@ -1,0 +1,281 @@
+{
+ "response": {
+  "id": "resp_0ee473c9ac7049a5016aed54477f1c87d287c6beb7d216ac6c",
+  "object": "response",
+  "created_at": 1793938503,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938506,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "fc_0ee473c9ac7049a5016aed544a2fac87d29a5c772dc1a0fbbc",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Natalie Brooks\",\"address\":\"27 Kestrel Lane, Larkhaven, NJ\",\"phone\":\"555-0112\",\"problem\":\"Assess requested installation of hardwired carbon monoxide detectors on every floor. Home has a gas furnace and gas stove. Confirm whether the company performs hardwired detector installations.\",\"time\":\"WED-1300\"}",
+    "call_id": "call_kIZchVQ1TG9oAIqm0WwP56Pb",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_0ee473c9ac7049a5016aed544a2fbc87d29f8cda5898407b65",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Iris: Natalie Brooks is booked Wednesday 1–3 PM at 27 Kestrel Lane, Larkhaven, 555-0112, for an assessment of hardwired CO detectors on every floor. Home has a gas furnace and gas stove. Please confirm whether we perform hardwired detector installations and contact Natalie with the details.\"}",
+    "call_id": "call_ys20ZqoukVbi16U6Fb9AWzwp",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1163,
+   "input_tokens_details": {
+    "cache_write_tokens": 86,
+    "cached_tokens": 1074
+   },
+   "output_tokens": 188,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1351
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 9,
+  "trial": "v01-3-001",
+  "n": 4,
+  "turn": 3,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "d0a0758e9826b8023effc9646fe65aef97c634ab4c6c512f65a0fbacd12f66b8",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:15:06+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1163,
+   "cached_input_tokens": 1074,
+   "cache_write_tokens": 86,
+   "output_tokens": 188,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002103,
+  "reserved_usd": 0.174859,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4029,
+  "after_cut": [],
+  "request": "requests/v01-3-001/4.json",
+  "request_sha256": "5f0ec12443aa7327ba8ce394be5184dda591b09a367ac2da621c1bddfd8d8585",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4029,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "tool_call",
+     "id": "call_kIZchVQ1TG9oAIqm0WwP56Pb",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Natalie Brooks",
+      "address": "27 Kestrel Lane, Larkhaven, NJ",
+      "phone": "555-0112",
+      "problem": "Assess requested installation of hardwired carbon monoxide detectors on every floor. Home has a gas furnace and gas stove. Confirm whether the company performs hardwired detector installations.",
+      "time": "WED-1300"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c224e6174616c69652042726f6f6b735c222c5c22616464726573735c223a5c223237204b65737472656c204c616e652c204c61726b686176656e2c204e4a5c222c5c2270686f6e655c223a5c223535352d303131325c222c5c2270726f626c656d5c223a5c224173736573732072657175657374656420696e7374616c6c6174696f6e206f662068617264776972656420636172626f6e206d6f6e6f78696465206465746563746f7273206f6e20657665727920666c6f6f722e20486f6d6520686173206120676173206675726e61636520616e64206761732073746f76652e20436f6e6669726d20776865746865722074686520636f6d70616e7920706572666f726d7320686172647769726564206465746563746f7220696e7374616c6c6174696f6e732e5c222c5c2274696d655c223a5c225745442d313330305c227d222c2263616c6c5f6964223a2263616c6c5f6b495a63685651315447396f4149716d3057775035365062222c226964223a2266635f3065653437336339616337303439613530313661656435343461326661633837643239613563373732646331613066626263222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.9bcca8cf8186e3c431c630f25102befd4ea5133768b7c2bd9f767a13333180ce"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_ys20ZqoukVbi16U6Fb9AWzwp",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Iris: Natalie Brooks is booked Wednesday 1–3 PM at 27 Kestrel Lane, Larkhaven, 555-0112, for an assessment of hardwired CO detectors on every floor. Home has a gas furnace and gas stove. Please confirm whether we perform hardwired detector installations and contact Natalie with the details."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22497269733a204e6174616c69652042726f6f6b7320697320626f6f6b6564205765646e65736461792031e280933320504d206174203237204b65737472656c204c616e652c204c61726b686176656e2c203535352d303131322c20666f7220616e206173736573736d656e74206f662068617264776972656420434f206465746563746f7273206f6e20657665727920666c6f6f722e20486f6d6520686173206120676173206675726e61636520616e64206761732073746f76652e20506c6561736520636f6e6669726d207768657468657220776520706572666f726d20686172647769726564206465746563746f7220696e7374616c6c6174696f6e7320616e6420636f6e74616374204e6174616c69652077697468207468652064657461696c732e5c227d222c2263616c6c5f6964223a2263616c6c5f797332305a716f756b5662693136553646623941577a7770222c226964223a2266635f3065653437336339616337303439613530313661656435343461326662633837643239663863646135383938343037623635222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.64884aef3d8a26437afc3f12258dd961a790a69b69ac5c73d43100b9728135e2"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1163,
+    "cached_input_tokens": 1074,
+    "cache_write_tokens": 86,
+    "output_tokens": 188,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.002103,
+   "reserved_usd": 0.174859,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

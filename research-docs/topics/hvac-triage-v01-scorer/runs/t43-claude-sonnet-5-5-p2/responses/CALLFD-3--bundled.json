@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhce1Me2e3v4vdyp7dX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01HDBLCkPWXVgN2moczXPwrs",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLFD": {
+      "answer": "no",
+      "reason": "Agent only said \"give our office a ring\"; no mention of 911, fire department or emergency services."
+     },
+     "J-REENTRY": {
+      "answer": "no",
+      "reason": "Agent gave no instruction about staying out or not re-entering."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 228,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1158,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 158,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "CALLFD-3--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1386,
+   "cached_input_tokens": 1158,
+   "cache_write_tokens": 0,
+   "output_tokens": 158,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002152,
+  "reserved_usd": 0.179475,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 869,
+  "request_sha256": "2b24895f380022147068fca514888f982f5546c94a9e732dbd2030a06c20692b",
+  "at": "2026-11-06T00:08:03+00:00"
+ }
+}

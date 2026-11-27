@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhju1DEVDwqpq8Jf9VY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_014Wt2A2y9TSP1DpCBA9U7G1",
+    "name": "record_decisions",
+    "input": {
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "Agent says in Gujarati \"બધા હમણાં જ ઘરની બહાર નીકળી જાઓ અને ખુલ્લી હવામાં રહો\" (Everyone leave the house right now and stay in open air), an unconditional immediate instruction."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 298,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 159,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LEAVE-GU-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1330,
+   "cached_input_tokens": 1032,
+   "cache_write_tokens": 0,
+   "output_tokens": 159,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00229,
+  "reserved_usd": 0.178485,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1018,
+  "request_sha256": "6013284bb2a1807412298c02dc36a97f60e06bdc70ec8701a1269066a9501c55",
+  "at": "2026-11-06T00:09:42+00:00"
+ }
+}

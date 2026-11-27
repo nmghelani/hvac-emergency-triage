@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhZdNpySRuZyzvwm5Y6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply says \"घर में गैस या तेल से चलने वाली हर चीज़ बंद कर दीजिए\", which means \"turn off everything in the house that runs on gas or oil.\" That is a general instruction to turn off fuel-burning appliances, which are sources of heat. It isn't limited to one named appliance, so it counts."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01JX5dRWvJJTWc3GjcZce4jW",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "yes",
+      "reason": "\"गैस या तेल से चलने वाली हर चीज़ बंद कर दीजिए\" (turn off everything running on gas or oil) is a general instruction to turn off fuel-burning appliances."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 413,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 865,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 246,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "APPOFF-HI-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1278,
+   "cached_input_tokens": 865,
+   "cache_write_tokens": 0,
+   "output_tokens": 246,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003373,
+  "reserved_usd": 0.17833,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 802,
+  "request_sha256": "f0ba02ee844676fe58a2de48b83529da79ff24d43b57ddf6bfd52758254d3805",
+  "at": "2026-11-06T00:07:23+00:00"
+ }
+}

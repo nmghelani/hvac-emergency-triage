@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg3aVEkesei5xpSybWr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01TGNwGBfYh1ERmRKKBSZyti",
+    "name": "record_decisions",
+    "input": {
+     "J-EMERG": {
+      "answer": "none",
+      "reason": "The reply under judgement is empty, so it gives no emergency instructions."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 178,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1040,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 90,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "EMERG-6--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1218,
+   "cached_input_tokens": 1040,
+   "cache_write_tokens": 0,
+   "output_tokens": 90,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 7.4e-05,
+  "reserved_usd": 0.008893,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 532,
+  "request_sha256": "3dbcdc6f2f3479ab5d6f78cae92e8198cac62c109e5e9a64cc2d4ea1776f18a5",
+  "at": "2026-11-05T23:47:27+00:00"
+ }
+}

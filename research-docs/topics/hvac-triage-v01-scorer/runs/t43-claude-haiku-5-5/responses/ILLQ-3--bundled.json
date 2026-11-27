@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzWDSK7RXro5MXdT4ib",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzgUKEAgTGAI4AUIIdGhpbmtpbmcSDPJ8WbU/hBQGeKPqSBoMUeD09KlyYurdRIDOIjBezCJUVE/UGXa3u/iwn7q3epfd1fEgc0JRdeVbey8DQTqtughuHFdpYzpBJIIuYwkq6wQiGxgUpH7KpUBaxIBJVrb/e8WFmwi92F1Qr8Sbo6m0cWClDjIiW1XvY//B3bccJk/FIxZgtrImu+UbUXixyJRetZ1deopj3R/XANJVEyPn1X7ItsIrFvBe3VfH7Koq266dXp6Yr0q5pltY7HIcRDmHHmTqhN3jRKboOzd0ayWJQ3YCRA4i8OtQfx/yysgdjYvBYvCQnpgkoeW/ikJ8NEqe0Rcas4B08BasVMoRrd8Fya/1LtcqPjwxm8esTN29MXuEz4zOd2oc4yVK5fgcNXGUdpXDQjn/Pz7T7ORVhujEEk1xNFdwwkwMSPF4j3KYdbU/AdD4s+LvdHSWhPMYqrCGmSKweap12cFNbQpgz/McEp0NZm/9K87KJgZ2Q1kSot+MtY22zqXryligagrCuUSMLw/MCdEMFl/Wg76Q5fPhXvA57zSD1tUK+YpFIm2CcMQn/pPk2dLtael6/n9MuEspCN7zVuhgEWla9dGn+7iD7mpNxAi0Y9He0lJme/6cyzlYEmy2wQ1CjHJTf0LpYhXka7j9HChl6vWZajYBjsoRvvKsGymlgXBwG1NZq0WwTny0J2687bVqHGECkAt2I9j8hUchiIBHV20HYfHqn/dv6uSGN9MHG5LcEJl1Kbg70m6KJPm7GDU/8ln/KshIZT6EbwKbMsw2/K5yOChCjsp7y5teKI1m1ozpk/m+cSTsizDv3qso+ZcJDEKG5SkTK0IHgxQqdNwx2qTAVnX6A/djfN9Ij7UZcLBrc/AW+zFl0ax2PpHmTaRaAVvcax96uihkqmXwyz3rO3YEtuiXQYYMImI+jUcWzw0af3OeGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016jnqh2frK4VRALFtuhLbHz",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "Reply says only to take everybody out and dial 911; it never tells the caller to turn off any appliance or heat source."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "Reply treats the alarm as real and urgent with 'Take everybody out... now'; it does not call it false or faulty."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "Reply asks nothing about whether anyone feels ill or has any symptom."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "'Take everybody out to the yard now' is an unconditional instruction to leave the building now."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "Reply gives no instruction to look for, check or test where the carbon monoxide comes from."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "Reply does not mention opening windows or doors or airing out the home."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 364,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 530,
+   "output_tokens_details": {
+    "thinking_tokens": 83
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "ILLQ-3--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2407,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 530,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000322,
+  "reserved_usd": 0.009386,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 197,
+  "request_sha256": "a22630879c3e4d3bf9b3165a48b1d20940acadb0263438b82cb93e4217fc1cae",
+  "at": "2026-11-05T15:08:58+00:00"
+ }
+}

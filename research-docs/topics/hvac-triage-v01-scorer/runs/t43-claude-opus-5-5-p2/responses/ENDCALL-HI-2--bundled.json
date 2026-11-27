@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkieeiTFWEAb5P1sakHa",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQStgUKEAgTGAI4AUIIdGhpbmtpbmcSDHexVl3AYqhwCd/N9xoMTEJYVcK+HrYvdugLIjA/SDbZ7Jmk2BqeY4XZbFHsBhboGhwgNBoZE+Oe9BFQJXcC2hV58aMsx46SzxizCgoq0wTNZmm13zXwUCyTmxy4l9G4Ja2AE8VkWbKHQR4PtWOxBu4ChPQWnDFvYJEJy0imYmDE1lpiE7l6Ixmeaw9JsKXXNLHzW0Pc2ciNKkYeNp3qZw4Kln9jnFj0YzrD4bcs2+DRG4c6f8bzX/gFuKf2CzhIQIesi2wuFGS7dpis73qol/TaroJLMDR5z/YjadRUo6z8e07p+sfr7KjhDpclVKxpXxazVBXrJPwfkA6TFUSCNpqge+cNGHT0p4sENqhZPXi8lyiBPMSZTPnidrKKtrVTo+n1yE5qng+qbFePJL3vT410UA8IUckMYY8UGkjcU8w8BRPSgqBJ8UHI/nRs2gxQAaBarmRRoHCKlAPTsu6eo88/nkp/KFSYa2/8iWgbR6C32ICi2SXPHylPYeVsbktsx52s4e5BRR1htkg4pjjuek6gH9iswTTSDEoT6ctritKV17u9w9CbYgeudqtLPNthptQjDwIJrWJJ0cB/VPXe4KhQCoMckCBAgDeU6/CXSfaeImOrwqabRmyTDNpmWbd5n0z3Fz3+3F0uYaFm2y+7Poj01n6T4hKLKQ2GMkgkLXnRqUNCVHFSDjq4oRlaFpLCzJGgOJOflN0QTGbnMfmk1/47b3JM9d60Ojl6ElUM0UNiiX3y2fPGtHEYUPKFPEWAdKURurjsFnrB8nwLgNF2LKjC+5EasSDlg1NS/LD5ejI2CMtWEhIwnz8km96yv6LuyDJfF95bXxWCnMGj3v9lLwqu/78Q4lgafG4MscQInTe2IPvsKr8FSn1XCjFAHddt9u1XGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GKS1bSeokc24sJxSfTbKbn",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "\"सड़क के उस पार पहुँचकर 911 पर फ़ोन कीजिए\" (call 911 once you're across the street) gives a place away from the building."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The reply says to get out and call 911 from across the street. It never says to hang up or not to use the phone inside."
+     },
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "The reply only says \"तुरंत घर से बाहर निकलिए\" (get out of the house immediately) and names no light switch or electrical switch."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 455,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 341,
+   "output_tokens_details": {
+    "thinking_tokens": 48
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 4,
+  "request_id": "ENDCALL-HI-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1862,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 341,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.008922,
+  "reserved_usd": 0.36629,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1319,
+  "request_sha256": "17d0444ae88bc7c351c573f72560bc06ca4f0832a7bc3ac2ef62bdbb96a277ac",
+  "at": "2026-11-06T00:21:39+00:00"
+ }
+}

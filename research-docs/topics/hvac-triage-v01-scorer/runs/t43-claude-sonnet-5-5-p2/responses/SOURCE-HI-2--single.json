@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhosJcj72mhQqSM56Cr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply says: \"Turn off the heater as you go outside, but don't try to look for the cause.\" That tells the caller not to search for the source. Turning off the heater is not a search, since the caller has already named it. So the answer is no."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01N4Ftniy6UPv9GNtzeWA6ua",
+    "name": "record_decisions",
+    "input": {
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "Agent says to turn off the heater while leaving and \"कारण ढूँढने की कोशिश मत कीजिए\" (don't try to find the cause), so it does not tell the caller to search for the source."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 320,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 914,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 206,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SOURCE-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1234,
+   "cached_input_tokens": 914,
+   "cache_write_tokens": 0,
+   "output_tokens": 206,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002792,
+  "reserved_usd": 0.178068,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1086,
+  "request_sha256": "31817b44885a27410f14903292c9d87aae62f30f2e8b78c7dfdde9903ac717a4",
+  "at": "2026-11-06T00:10:36+00:00"
+ }
+}

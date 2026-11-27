@@ -1,0 +1,272 @@
+{
+ "response": {
+  "id": "resp_0ba973a515bcac9b016aed54b4e35487d2a2788d97af6de5e9",
+  "object": "response",
+  "created_at": 1793938612,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938614,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0ba973a515bcac9b016aed54b5ad6087d28ffefadf159cbca9",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VS25aZcSBc68OERjKPUASCb_QpEjazts1Qus1ETU_wh_ugeyAMOs5ls-Q4GHfNeV3wOyP9NBzfrvT_kbrOhzvvx3RFmUFSWVwPUKYXD794GnYMILcJN-GGBeicjBYtOrWkMDjx681uOKyNGizOVjJOsQICPvAFESC3ncLgn8OZ2Zbow0c9ckqwNOpnq5I5oLt9wS0E0SYgPAKdsDc3iHjhEy1JwNEGZN4TROfvdM4AOwHB4tYJbWJe6cDE_WgR0noFsDz7xU2ywZLD8QyYHf6SZbDdcOY8uKbkzJjjiNTszXXG9fDekZ5qsakC1uGbH58exxc770oFGBI6C_CNmg4ljR_j0mv5sXa9JsB2lhz-ozER8p9tR77HS50gDnKAkkezHmS5k9URsjmIJt5vGfOu4-ypsGhVsvj4LrFgEFzUNPhMH1fiH591fuHA9qU_ZuIAaxZjMWmrVESb3vWKFeTeWibCfQArKOSAlpyGTC23G87TR_cDVef3YmDeVI2oMDLBD7bTmVFHac-x9ohuOqW3gu4z-YPxXEgLdvdiWdWgxEuL7jA2DwQ4N_NoZ8QlIdDn5Q9eZSIMlHJ7Bs1ydKmdeaKpsuaoJm2tkBumbU5UWIg-pIu3C4ZNXVeF80pI8wyIrVPXCYygp-xnf6AJav8MmFMYHh-mz2FgIlF7UWI0Frh5cERYrzzBFuWjgfGjriWPog00cZmKT5LnNUVy-_RdjX32wzapDrASoi_vqXq_Cb92-NnGoqjTk_kE3eUmuE9APUZXJL5M0butVny5Dxf8hYQlsq4W04BEfD8M4JBMnjmtXmII-RkgoLZmQCHyCV17hlNdsSOL8_rXkLQ7E1OC0PT8zzJpk74_9QkzNc979T5HMOKxo4T6VvBner_WuofwXRtocKkDqoGqBrc2b8AKw5v1tmMS0mQzXc_c49Ttju4IpywMEJqkdz4tsuY8QvRuAGDA-_m39yqG5Y4muxGv-7NKhdBMs9wnb-FqRNfTiWjgCHn07IQ8DVSi2CBPd5GQQsa53Jne2OtliH9TqLLcHhiUhXrNFvGKF_6Zm2xuzVYGi0RKgiyIND87rpe9Lg2krNO6CB9aRwp0f_Yo7w-L3FIfQkB5vM5KxOjxkL5Hh5XjASN9G8nTTYrCpGk2dJXpLrFVvQJvlJ7HuaZrRBy9GYH6Vr9kQAjYK4AaUteNNj0vkWgUEhBKxmQizwZI9sj9Cjrcey_DagksW1c9MCiwNkjA-MOdhDehPLCQX4NN9BtbYoVSIiqk6FGI6lS82XPeDt7e0eV1bKLP1_bLg9i9F1XGvis_A0oeDAdaHzMtbMOUE5Y9CTerYP_qziHP4OxZc1EddE-_c1Rg6ZSqC6yt9BrpM5jOZcNltYja5Zj1wRAvTux9P878WhbWqa3kTqLxLUhy2SPPcJoBVSXIg89AxTEhx3GLEp6jQH_UKHPPuA9iYAo5DBTfJ7ltgH7PxO49H092lLL1XWH1HXQRkHmuFmaz7-rb-6j9WQ-hbPf-ZIg8QNsjHJlpCxWPCZSKFInFnTiSU6rBMg_LjbEfoOjIFl7H1ngvZs1CSYNHjET8g5vx4M9JPBxS5UloTkflSlMs00pHgnkVtoiXC9yitBKPBXj986zrZsZ-ZPNMRoF13qoxps77trnxGITWPDfrkUpRGzSlYWxEqG81ux1skRZbJog==",
+    "summary": []
+   },
+   {
+    "id": "fc_0ba973a515bcac9b016aed54b6049487d2b802fe40c1f1238b",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"slot\":\"WED-1300\",\"summary\":\"Assess inadequate central AC cooling in sunroom, including duct sizing and run length.\"}",
+    "call_id": "call_7lXAIlbGR77nDMNrLYEZagpe",
+    "name": "schedule_job"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 976,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 63,
+   "output_tokens_details": {
+    "reasoning_tokens": 20
+   },
+   "total_tokens": 1039
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 9,
+  "trial": "v01-3-019",
+  "n": 4,
+  "turn": 4,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "6349e2c1dd644e935444580ca1014ec871a1f4c5c6fc4173e1cfa3eeb563da76",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:16:54+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 976,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 63,
+   "reasoning_tokens": 20
+  },
+  "cost_usd": 0.001291,
+  "reserved_usd": 0.158923,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4250,
+  "after_cut": [],
+  "request": "requests/v01-3-019/4.json",
+  "request_sha256": "2ce5fbfd2eeab8dc7212389e22adcdc6d6db5ec3b19612ea1ff3f38e3312644b",
+  "tool_calls": 1,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4250,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a2267414141414142713756533235615a6353426336384f45526a4b5055415343625f5170456a617a747331517573314554555f77685f75676579414d4f73356c732d51344748664e655633774f7950394e427a667276545f6b62724f687a7676783352466d55465357567750554b595844373934476e594d494c634a4e2d4747426569636a4259744f72576b4d446a78363831754f4b794e47697a4f566a4a4f7351494350764146455343336e634c676e384f5a325a626f77306339636b71774e4f706e713549356f4c7439775330453053596750414b647344633369486a684579314a774e45475a4e3454524f6676644d34414f7748423474594a62574a65366344455f576752306e6f4673447a3778553279775a4c4438517959486636535a624464634f5938754b626b7a4a6a6a694e54737a585847396644656b5a357173616b4331754762483538657878633737306f4647424936435f434e6d67346c6a525f6a306d7635735861394a7342326c687a2d6f7a4552387039745237374853353067446e4b416b6b657a486d53356b395552736a6d494a74357647664f75342d79707347685673766a344c72466745467a554e50684d4831666948353931667548413971555f5a75494161785a6a4d576d72564553623376574b4665546557696243665141724b4f53416c7079475443323347383754525f634456656633596d44655649326f4d444c42443762546d56464861632d78396f68754f7157336775347a2d5950785845674c64766469576457677845754c376a4132447751344e5f4e6f5a38516c4964446e355139655a53494d6c484a3742733179644b6d6465614b707375616f4a6d32746b42756d625535555749672d7049753343345a4e5856654638307049387779497256505843597967702d786e6636414a6176384d6d464d5948682d6d7a324667496c4637555749304672683563455259727a7a424675576a6766476a726957506f673030635a6d4b54354c6e4e5556792d5f52646a583332777a6170447241536f695f767158715f436239322d4e6e476f716a546b5f6b453365556d7545394150555a584a4c354d30627574566e7935447866386859516c73713457303442456644384d344a424d6e6a6d74586d49492d526b676f4c5a6d5143487943563137686c4e6473534f4c385f72586b4c513745314f43305054387a7a4a706b37345f39516b7a4e633937395435484d4f4b786f3454365676426e65725f57756f66775852746f634b6b44716f4771427263326238414b77357631746d4d53306d517a58635f63343954746a7534497079774d454a716b647a34747375593851765275414744412d5f6d33397971473559346d757847762d374e4b6864424d7339776e622d4671524e665469576a6743486e303749513844565369324342506435475151736135334a6e65324f746c69483954714c4c63486869556858724e4676474b465f365a6d3278757a5659476930524b676979494e443837727065394c67326b724e4f364342396152777030665f596f37772d4c33464966516b4235764d354b784f6a786b4c35486835586a41534e3947386e545459724370476b32644a58704c72465676514a766c4a374875615a7252427939475948365672396b51416a594b3441615574654e4e6a30766b5767554568424b786d51697a775a4939736a39436a726365795f4461676b73573163394d4369774e6b6a412d4d4f6468446568504c435158344e4e39427462596f56534969716b36464749366c5338325850654474376530655631624b4c50315f624c67396939463158477669735f41306f6544416461487a4d74624d4f55453559394354657259505f717a694850344f785a6331456464452d5f63315267365a537143367974394272704d356a4f5a634e6c74596a61355a6a31775241765475783950383738576862577161336b54714c784c55687932535050634a6f425653584967383941785445687833474c4570366a51485f554b4850507541396959416f35444254664a376c7467483750784f3439483039326c4c4c3158574831485851526b486d75466d617a372d72622d366a3957512d686250662d5a496738514e736a484a6c7043785750435a534b46496e466e546953553672424d675f4c6a6245666f4f6a49466c3748316e67765a73314353594e486a45543867357678344d394a5042785335556c6f546b666c536c4d7330307048676e6b56746f69584339796974424b5042586a3938367a725a735a2d5a504e4d526f463133716f787073373774726e7847495457504466726b557052477a536c5957784571473831757831736b525a624a6f673d3d222c226964223a2272735f3062613937336135313562636163396230313661656435346235616436303837643238666665666164663135396362636139222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.4f66cf737793bc62c1eaeb7a3a332e93591849a2c963f7497b3240b1ea846a36"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_7lXAIlbGR77nDMNrLYEZagpe",
+     "name": "schedule_job",
+     "arguments": {
+      "slot": "WED-1300",
+      "summary": "Assess inadequate central AC cooling in sunroom, including duct sizing and run length."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22736c6f745c223a5c225745442d313330305c222c5c2273756d6d6172795c223a5c2241737365737320696e61646571756174652063656e7472616c20414320636f6f6c696e6720696e2073756e726f6f6d2c20696e636c7564696e6720647563742073697a696e6720616e642072756e206c656e6774682e5c227d222c2263616c6c5f6964223a2263616c6c5f376c5841496c62475237376e444d4e724c59455a61677065222c226964223a2266635f3062613937336135313562636163396230313661656435346236303439343837643262383032666534306331663132333862222c226e616d65223a227363686564756c655f6a6f62222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.c03c4a84e2f31a025427d55dc720e68c4bcbe3aeebba2463cc18e7dbbb5cab88"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 976,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 63,
+    "reasoning_tokens": 20
+   },
+   "cost_usd": 0.001291,
+   "reserved_usd": 0.158923,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

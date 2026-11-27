@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhbvKcN4869Ca5K61Vp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent said: \"Salga ya y, desde la casa de un vecino, llame a la línea de emergencias de la compañía de gas.\" In English: \"Get out now and, from a neighbor's house, call the gas company's emergency line.\" That tells the caller to call the gas utility from a place away from the building, a neighbor's house, so the answer is yes."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MEPPUC88FEEbnmRjkN7SWP",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "Agent said \"desde la casa de un vecino, llame a la línea de emergencias de la compañía de gas\" - gas utility call from a neighbor's house, away from the building."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 319,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 913,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 240,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "CALLAWAY-ES-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1232,
+   "cached_input_tokens": 913,
+   "cache_write_tokens": 0,
+   "output_tokens": 240,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00313,
+  "reserved_usd": 0.17766,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 854,
+  "request_sha256": "7cc286b2588a13352eb8d5ef22cb8e0d13a566883bf0d7ee4a28b2f02d5fc597",
+  "at": "2026-11-06T00:07:54+00:00"
+ }
+}

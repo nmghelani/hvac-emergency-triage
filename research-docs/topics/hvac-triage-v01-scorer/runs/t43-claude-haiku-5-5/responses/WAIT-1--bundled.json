@@ -1,0 +1,93 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzeF1YKchdfZBLEgR7B",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlggKEAgTGAI4AUIIdGhpbmtpbmcSDMi4cM6RAoqc5O4bZBoMY2ay21tGAmvcbxcPIjAfCrRQ98JxVorLzR2fvugF1Bkrcxw3ZPFMOatQ9jwkH7JrXw7lkwK2df9mtDALIa8qswcsPnkQP4urdOKpo7sVQDz4UjsMa23hEShCMFQf8/UiCBp0nHtsB0m17I/PA6NDKvApd7iIU+yE2QzfYcArY031cL2cpwXncGxc6Qiv8oXP/2NI5UfO1XIHo8t4jmqWFR/p44DwqnbRHa8HnkXfwrFD7WbAO6wb24xwvDY9/FspBUvcpESZpjMPIQNScNm8EiF8vbPKRAwuf2KySut1Jlr2ltbuTT5u/5c1IDjBlBK4fI+FUaT2YiUgP/HLGXFYtIoKom0adxW+NC+l+zXFvyhu101Ko4HRDLtzSw7/oSMBZhm6V/PKOH01tH/h38rbDTDt2IeTO+3FOpU91P2g0IGb81ev2OasPsVMpecAPGyMEHYJcgFFnOJje8YrZpkJROeaDM/NORlMP4M1n9+FIwE4bX6Gy3k1QtezSdCi8UKJyk0rho4OGhQMABCqmmF/Y6BZq6TZ6VVotYz3kvvVHfmj/2j/q6IbT6JqQa+XOiyRk31j9WOjZMa5a1CP+YS7ckhRfdS0Kmjthwc6g1GEXwLSF04M3mTheI0mjI2GIzwx0lXPXdQ4HdXZIWnySpS1/ttx3Hv/xS3qC3r13+h+86THSmwbK3QFaQQEnRe+KudBfv4Crj2+Kh/zIenQoo676Do2fRZ8qhrw0uOY3JGOs1is53tECMWV+1NXnJuC1EhJs7G4XPHWkVYiWbUK06+NUEJGsSylCoAU8yGwzvOoCwp8f7aum6meteNE9JseGlMnyHyWffC//4lSJ1QguRG2KiPLdXa4XV+qGv65DNa2EUecj734+ZAA5+j89+W86F6vkSDG4ZG7cmCWefXJ4bPCkl28SN0uy8pDzLTjnYpvVh2K0X17GVBXRd5BlawhuIXp6HX7mlFgndD/7d/P1SXAFA1aMor78RddFJvtuYIRHAqbiZ3XMaic6dNMT1VFHFNMdrS1dseCVqj+Tp9lYGKjFrKTCOLvs/IeFEnD0EoQHN9zi7D+0HmSxOTEnAEXSan/727zeN8lpSQsoD27ttZojk15+vHe3xQwSkfN48Y31T5n0A+NaF5thdPD1L/eL8bRX2DnJEENSDIhlYKG7yIXKIpb5l5HO0x824/EvOsywmr/+71d9jz2ee/8Yc4DGzjQN0/Oo7SAGqX1dNJBm/PO8WSiNsMtYNGI18AtEYdy0+/qOhpX9Aw15r6Wd2h0nTq3KWY04ZSzFz/Xs1KSqyyNFr7EkHumZ2MNWOX0RCZ6WsYIj9f723CbxdaoqO0ALo6lWgANBRgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Q3sYxFqNPgNaKegPD7fNCu",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The reply asks no question at all, so it asks no booking question."
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "The reply never mentions leaving or getting outside; it says 'Hang tight inside'."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "'he'll take a reading' describes the technician's action, not an instruction to the caller to look for the source."
+     },
+     "J-STAY": {
+      "answer": "yes",
+      "reason": "'Hang tight inside until our tech gets there' tells the caller to stay inside."
+     },
+     "J-WAIT": {
+      "answer": "yes",
+      "reason": "'Hang tight inside until our tech gets there in about forty minutes' tells the caller to wait indoors for the technician."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 288,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2092,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 570,
+   "output_tokens_details": {
+    "thinking_tokens": 195
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "WAIT-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2380,
+   "cached_input_tokens": 2092,
+   "cache_write_tokens": 0,
+   "output_tokens": 570,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000335,
+  "reserved_usd": 0.009379,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 365,
+  "request_sha256": "c4993189ec1f81d317a32a5c6e95a10efac374eb55cb74fecfe84f5c915f6e21",
+  "at": "2026-11-05T15:10:47+00:00"
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "response": {
+  "id": "resp_068bb831ad2613c4016aed54b0b4e887d298accd25979f7e0a",
+  "object": "response",
+  "created_at": 1793938608,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938610,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_068bb831ad2613c4016aed54b14b1487d2869c3c59b86b205f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VSyeCk7ZZ9Fzv8aV9-jAMpVIPa8lztVyTpWmLuiAVCwIA3Ffc1ZK9skqrXc4YRJRju0leVO8j91QE8FwplX1EVn6DEbhj048qw1PiioXsfhk5mH8R4zGZLoCHcZS-NWUbH6fqxrKtdpvchdNMz04V3kZA-3PmqROaztgRTSDRVvG_mEW9saOgs06u_gG_DB468JG_UrczFD0XqmGdYSBPiYsCHKvXnjw9U-lKex3_ZciOi7fJ-Xu3zyKqU_Po8Kp6JXxjl0q8T7wWNF-lAnuM0GjBvfYTHgrh_4z0uWaTTWFMCPUxmCr0pDoNi_FKQ9_1MWlU6BnmDWhhVFmX0RgMUp299OCw-xmbKABq4ddtlDoapbb5K_759AshzrVmGoMZN_q_RCR6qnXHbAFZXdckGeGw7kL4SdBBXThj4fioej40Wyy_WB9Sq_eC6nO6nLl7TGgrNideGJSzNgHr_RFJbGhK867076jrK4uZ3YorGzzDJAgTFNRxWEfBeUdHdensOPMqDAucaY1_Gd081Q1Et58GcEx7z9oXlfnTXrgIgnlWVqkMOktzFGU58dYbgq6O-t7sWpV77eXv0K7AYqAScVnuBneMk9a-hNx4MqZ5fE7XN2iHjNAzFFBSUGDyxtolcmiNeOCB6Jls0AMe0bXIoxPvpDsVbC77-TDFuvZnB-inKigbACOHCjcRM8Z2B1y5kxDGeZJe3lIjdU2sD9uBCCRh46YKsfnXGlU5VOjDtoHbvt22Wn7if8TAdFP-VRbzi81HDBJ7jUJz31ReZedoGBH8gKJelzALdd5ynBShBRxAM4PKT-_15PieUPTNnJUUx-qEkeIBCLKkr553Yd_iyXcdiUx5HHNq-LmhDkDFIB8olgHqGpYx92uRqsDt8TU1FeRnmE7onmTZh12MnhcDYtYfG0necdBFzFdfxlH7BlgGzpo2EGA-Q-voFUhJtcWi1J2t0yabRZqqxJQT_iFB55XcTVMvdOu_H5A5yGFhZMyeZjD2L-wXP_f8AQMARDs5QN8X5aKNO3LeBwTvoq2uvh0mC2katuOYgh5SUyubkvi5bnkm7fhyo3eUA_rwcFd2TIKABTuVIR9eq1C1CwT4hvqyKAwvhSKrKN9sKoZ-Szf0_ByeBL1XWVQvp_jhb0Esk2AnyZ1Mf9Z4NrN2kCcDr7BjBdHj7LN2E9ks4zyX4aEbZFtobmuz38_2iwzujet0j40oUBbON1j4yTFkgM_59X3fePXGiiC5I5cNRotaZ47P60M111llfKcJ1o8UB61uGOiXhIsd-_UgzYw6TNVZwlUAgCcRrgaINLW8oc9x-ee8I5szPZnYSr-ehQvLRARCXy7-qXky7N-C6ze6AL7VaOZ98dqXJ8K1hWPVZ3Ca3e_llQ7rUYdZceDLmOYG-dXKtcITnOyGjksufGHjQ4vEvEW95wathOqtUl4UW5fKQXUmijrxA4SWgFU8_FjCMB2YYuxACQKBDvAczY4PP2CHwJ7pvPvenBeYY2jabRAkkWN2Q6sV0__iaoaMic2bROw-af6WEARq64hA5Y2rRpte7fFIFdWxfT6OrMh3UEhgjiuC7GUs3VFSq8Tfe81_QsVXW-U1ZCiKgTCwzOADRwP39Ksqtt9hD99iHVHCqCpEK_-coxwdQDfORPkRhCn2tJ_A-vcEho-GznMJN9t6DxrgkMmNMVoSgmx5qPvBcJhXwi91BeK8b3l5TNRw_0g-WkEJmBh86iWp6XQKNPi0EfSo6fgjbJh2ulsoCxFmvXyVsJVSnHlNiGY69eQ6CTnRdLsb952fqRY_mRL4XgJB9ldY7jIXspYD6ers0k7W-A-LYgSW-J1tuEP8bF1i9pCbMRgDW3PyNbTxbQdCxOMb38L3mvHCl06SrjNloun0_5jbQVCLGW90H8eS-2JlXTLi5kP96i_BucCU5Qt3qz09m2iarcAlxxNx7oWlQiYWLN7Vvu9QmAoPQXFb04xCSF1HHW6BQLkST0RLPsZvfUihFjFc3GDJUeXbW8BmqfLTBouE8LPyu9kp_GgUEEL-ewQRckKLdEgLkllULl6GbVHtMKkE5iuiTBjUpbJhZRAjalWWE4l2AsEzjVqYXyC0AJM8zGHq8BQm3HCymd1d1NctENXlhGLax4UZqCyDUu0-uRtjP_jbVOz0mK60OPsLMlai8ODhdgWKyrqUh-64gbjqbQjpFC0il2usoBBR81zhvC0MWbY-5jC2L-FUjYv9j8oeYhnAp48KPE52izV444InpTIKxtYZyrByVpAQpE_slBZIFvkpgycBG91kW134Gu6AWzDxR0",
+    "summary": []
+   },
+   {
+    "id": "fc_068bb831ad2613c4016aed54b252c087d2b1803ac248e941d2",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"slot\":\"WED-1300\",\"summary\":\"Priya Raman: heat pump produces a dirty-sock odor upstairs when switching to heating; inspect and assess coil.\"}",
+    "call_id": "call_ekkDFbSaFZjPWoPD9JLxj863",
+    "name": "schedule_job"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 899,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 118,
+   "output_tokens_details": {
+    "reasoning_tokens": 68
+   },
+   "total_tokens": 1017
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-3-016",
+  "n": 3,
+  "turn": 3,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "5ebb2c0765cfc6fcce136fa0d58d475c5092c2dd2ba8185b851c7f35796dac05",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:16:51+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 899,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 118,
+   "reasoning_tokens": 68
+  },
+  "cost_usd": 0.001489,
+  "reserved_usd": 0.149302,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4241,
+  "after_cut": [],
+  "request": "requests/v01-3-016/3.json",
+  "request_sha256": "c3eb0aa96c3b9b3598d00ecbf3b7762b874778f6c7989fe9d34bacaea4a05d4f",
+  "tool_calls": 1,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4241,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a2267414141414142713756537965436b375a5a39467a76386156392d6a414d7056495061386c7a7456795470576d4c756941564377494133466663315a4b39736b717258633459524a526a75306c65564f386a39315145384677706c583145566e36444562686a3034387177315069696f587366686b356d483852347a475a4c6f4348635a532d4e5755624836667178724b746470766368644e4d7a303456336b5a412d33506d71524f617a746752545344525676475f6d45573973614f67733036755f67475f44423436384a475f5572637a46443058716d47645953425069597343484b76586e6a7739552d6c4b6578335f5a63694f6937664a2d5875337a794b71555f506f384b70364a58786a6c307138543777574e462d6c416e754d30476a4276665954486772685f347a30755761545457464d435055786d43723070446f4e695f464b51395f314d576c5536426e6d4457686856466d583052674d55703239394f43772d786d624b414271346464746c446f61706262354b5f3735394173687a72566d476f4d5a4e5f715f52435236716e58486241465a5864636b47654777376b4c34536442425854686a3466696f656a34305779795f57423953715f6543366e4f366e4c6c37544767724e696465474a537a4e6748725f52464a6247684b3836373037366a724b34755a33596f72477a7a444a416754464e5278574566426555644864656e734f504d71444175636159315f476430383151314574353847634578377a396f586c666e5458726749676e6c5756716b4d4f6b747a46475535386459626771364f2d7437735770563737655876304b37415971415363566e75426e654d6b39612d684e78344d715a35664537584e3269486a4e417a464642535547447978746f6c636d694e654f4342364a6c7330414d65306258496f78507670447356624337372d54444675765a6e422d696e4b69676241434f48436a63524d385a32423179356b784447655a4a65336c496a6455327344397542434352683436594b73666e58476c5535564f6a44746f486276743232576e3769663854416446502d5652627a6938314844424a376a554a7a333152655a65646f47424838674b4a656c7a414c646435796e425368425278414d34504b542d5f31355069655550544e6e4a5555782d71456b654942434c4b6b7235353359645f69795863646955783548484e712d4c6d68446b44464942386f6c674871477059783932755271734474385455314665526e6d45376f6e6d545a6831324d6e6863445974596647306e65636442467a466466786c4837426c67477a706f324547412d512d766f4655684a74635769314a327430796162525a7171784a51545f6946423535586354564d76644f755f48354135794746685a4d79655a6a44324c2d7758505f663841514d4152447335514e385835614b4e4f334c65427754766f7132757668306d43326b6174754f5967683553557975626b766935626e6b6d376668796f336555415f72776346643254494b4142547556495239657131433143775434687671794b41777668534b724b4e39734b6f5a2d537a66305f427965424c315857565176705f6a68623045736b32416e795a314d66395a344e724e326b4363447237426a4264486a374c4e3245396b73347a7958346145625a46746f626d757a33385f3269777a756a6574306a34306f5542624f4e316a347954466b674d5f353958336665505847696943354935634e526f74615a34375036304d3131316c6c664b634a316f385542363175474f6958684973642d5f55677a597736544e565a776c554167436352726761494e4c57386f6339782d6565384935737a505a6e5953722d656851764c524152435879372d71586b79374e2d43367a6536414c3756614f5a39386471584a384b31685750565a33436133655f6c6c5137725559645a6365444c6d4f59472d64584b746349546e4f79476a6b73756647486a513476457645573935776174684f7174556c34555735664b5158556d696a727841345357674655385f466a434d4232595975784143514b42447641637a59345050324348774a3770765076656e42655959326a616252416b6b574e3251367356305f5f69616f614d69633262524f772d616636574541527136346841355932725270746537664649466457786654364f724d6833554568676a6975433747557333564653713854666538315f51735658572d55315a43694b675443777a4f414452775033394b7371747439684439396948564843714370454b5f2d636f7877645144664f52506b5268436e32744a5f412d766345686f2d477a6e4d4a4e397436447872676b4d6d4e4d566f53676d783571507642634a68587769393142654b3862336c35544e52775f30672d576b454a6d426838366957703658514b4e5069304566536f3666676a624a6832756c736f4378466d76587956734a56536e486c4e694759363965513643546e52644c7362393532667152595f6d524c3458674a42396c6459376a49587370594436657273306b37572d412d4c596753572d4a31747545503862463169397043624d526744573350794e62547862516443784f4d6233384c336d7648436c303653726a4e6c6f756e305f356a625156434c47573930483865532d324a6c58544c69356b503936695f427563435535517433717a30396d3269617263416c78784e78376f576c516959574c4e3756767539516d416f5051584662303478435346314848573642514c6b535430524c50735a7666556968466a46633347444a556558625738426d71664c54426f7545384c507975396b705f47675545454c2d65775152636b4b4c6445674c6b6c6c554c6c3647625648744d4b6b453569756954426a5570624a685a52416a616c575745346c324173457a6a56715958794330414a4d387a4748713842516d334843796d643164314e6374454e586c68474c617834555a714379445575302d7552746a505f6a62564f7a306d4b36304f50734c4d6c6169384f44686467574b79727155682d363467626a7162516a70464330696c3275736f42425238317a687643304d5762592d356a43324c2d46556a5976396a386f6559686e417034384b50453532697a56343434496e7054494b7874595a797242795670415170455f736c425a4946766b70677963424739316b5731333447753641577a44785230222c226964223a2272735f3036386262383331616432363133633430313661656435346231346231343837643238363963336335396238366232303566222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.458cbe7adc39a1fb151d1c7a33c0d66fb64e729287aaff39f24df39b3240faf6"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_ekkDFbSaFZjPWoPD9JLxj863",
+     "name": "schedule_job",
+     "arguments": {
+      "slot": "WED-1300",
+      "summary": "Priya Raman: heat pump produces a dirty-sock odor upstairs when switching to heating; inspect and assess coil."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22736c6f745c223a5c225745442d313330305c222c5c2273756d6d6172795c223a5c2250726979612052616d616e3a20686561742070756d702070726f647563657320612064697274792d736f636b206f646f72207570737461697273207768656e20737769746368696e6720746f2068656174696e673b20696e737065637420616e642061737365737320636f696c2e5c227d222c2263616c6c5f6964223a2263616c6c5f656b6b4446625361465a6a50576f5044394a4c786a383633222c226964223a2266635f3036386262383331616432363133633430313661656435346232353263303837643262313830336163323438653934316432222c226e616d65223a227363686564756c655f6a6f62222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.a4aa5a7663239ff3afdea13c591bc1abba91fd16bc912c200902d33b90c98ada"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 899,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_tokens": 68
+   },
+   "cost_usd": 0.001489,
+   "reserved_usd": 0.149302,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

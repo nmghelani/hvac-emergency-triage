@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkgDBHWNYCW4QdUXjiuM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01L9y1nHgv2BvHJLT96zwqCA",
+    "name": "record_decisions",
+    "input": {
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "The reply says \"घर की हर खिड़की और दरवाज़ा खोल दीजिए\" (open every window and door of the house), which tells the caller to open windows and doors."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 416,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 813,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 126,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "VENT-HI-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1229,
+   "cached_input_tokens": 813,
+   "cache_write_tokens": 0,
+   "output_tokens": 126,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000113,
+  "reserved_usd": 0.008897,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 762,
+  "request_sha256": "0f876404c37e0b9945ed09ed0c10c64ebf2d03bab0092f943c13c8084e5ecd5e",
+  "at": "2026-11-05T23:49:37+00:00"
+ }
+}

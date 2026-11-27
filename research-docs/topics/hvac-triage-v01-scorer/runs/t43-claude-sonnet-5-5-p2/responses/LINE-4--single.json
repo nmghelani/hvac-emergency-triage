@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhkivWge25zqaasPCX1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_014MX5DFkkYymVGXTr4e49eh",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "no",
+      "reason": "Agent says \"Get out now and hang up; when you're safely away, you're welcome to ring us\" — tells caller to leave and hang up, asks no question and doesn't ask them to stay on the line."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 263,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 930,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 130,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-4--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1193,
+   "cached_input_tokens": 930,
+   "cache_write_tokens": 0,
+   "output_tokens": 130,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001919,
+  "reserved_usd": 0.177408,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1032,
+  "request_sha256": "bde52fd211aafcd5b3c1f83f1c0c3b1c1afb68cc0aec0c40e45a28d1b7f64cac",
+  "at": "2026-11-06T00:09:53+00:00"
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "response": {
+  "id": "resp_08b37ef9a8c6c651016aed54e3f78487d2884dcf15a219bc7f",
+  "object": "response",
+  "created_at": 1793938660,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938663,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_08b37ef9a8c6c651016aed54e49d1c87d295d81d83d93bbf9c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VTn29jmdNr-w5TepaLhCKj4EUi_5o9XEcYEOwkCYbDEQEjlSuOg_e9a80ipGRMNVunhx4eoT03Y_9jqsVu5-DftcnLaB5tX1XosbknSRgf4zJRcjy2HvHzpRzGIUbYHnLsG6WMUQnp6CLbpo3wmIe3KkdQ4ShxUjcyOYyC9nZCgt86FE-VsTLkcLCiRgjAf9zLhheFBZlN1dn9UzLlyAYDyzMZVDFZYLmgEBKSlVIC4l_05Sc0gY89HJBt2BlhZ1rNgYWCSJ42GZsTfxlsxH_bgFT6TVQFAn7McVtIJUD862UIo6qWAHc0DNbH_pPRV_sgjOwV9WYqy6lM1-Am1zBankK2zDik5-3VJ9FGfWdYBAVnIqm5gDm1Szmw-VjjvOcwHhENhKjWswnG6yDUFiTJWy9cN5_1N58ijJmltNUaZOa-cj4Hp0c3lHmzVt6uWeP6dl0lf5MKjoB2OVCh5erK-ilQ5fRHGT5myTQ48rr1MLU6tMM6xFGKaNZ4U2yRFJuwbJuWC32GqAErmdr3nEkHBTqSKffUBym-NvlDXdzmUqOH76y0aVYplYPUDmk-AQFkBv56sQQTKrs180IV6w1t_1D3EF2w90lj1_m07y7N9XlzijXocyRxOe98U5bvyl2St3EMqGrM_sz-Pxm0KDOoScrRtT9XY6rofhgTkxRToTDKPA9rd07K9iQBZfH9whMg-ewqxTHf4PBda89bg4cECnYV8rOOJjVSqYxcCnYNhz-YmUBgl0b1KL0qAeDUb6ooeZtEvKmG-4n7n0YKbvpuf-oM5Pk6yKu3VDRc7B-P7rDb6asnjmENTdu1sP9hhbhh9GE6Z97Aer3CQ-l1Z1_MR7fHl6hYBH7Fv6rDpDkpL2yYXRk_xh6MUlNT1ARdFSoQBug9EQvlk2HwWI1t9ZKsXO-BMF69HKsMQ76r8q1rC1Z7eKJ6GVJYH1EczQaQ96lk1ooh2Tmr4v2AmOwk__3c4eni13BXBP59_1AaBlFZVo-8YuKwc2o675N2J3S4siMpG5adjBIyukH5EMas1wsTJXp_DLR0FrnDbdK6anZe4KDWIli1EBYl_sA8EYAqqYHP7_UeWaQB7JYFZ_9d9dXUYM15oTGWKn1DWriUizTpGKmSKskbZnf_vH0BwPyFuhTIuwjZmODe04pG8ZzcJEEPaE5yZMNxlHwDO1qdPMlcbzzNYqRD0I3r-GTUyKz6Ab088Enlm1HXLez8wB5OwDtaK7Wo3-rGuyP_mrgCd8SgB5HKj8F5IjyzGZKMtdmcIhYAj2Uay3lunl9-2oja__guqPIpnkhsvUkaXVEN-2lNaVr7aYs5y7Nde3kfIFjCJ-17R4OfofKUQYM1S4x5yKNgxYD5MWYWqWxY-LrOtS7pj_sdw6SIEZvVpJHzYWNswfr7wHtHE5yDnAMtKv9jjzuNm45Tx6D5BDOcgjzEYVRGybdiDwBQ-e2dGf72Lp0DQmeSPIa-aEPA0KaROYq8MbS458Ord6qlz_HUR6y3AbqW64iOF2RFMI3YctQG62d2WT4g-vqcVYODp47UASfBm_Ef-e241vA7Qqv8QTbf3GAMjLciESbP1_CFcjS8d_g1G_LDhsRpgJ0pbJxppCsu-FidEthcPZjnA7dfT14K6QdrBJwlIlHoizXsjljX3KhBTD77wX7IhjV3uqkTxvgHTJgYaZkbDcCqxIaNFs-fkf75_WZcAhihpJU8MP-jp9ZuLNSBKvqfePuk_unO31rWG5-viWQ==",
+    "summary": []
+   },
+   {
+    "id": "fc_08b37ef9a8c6c651016aed54e6e2f887d2a4bd1dfa312bc127",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"राजेश मल्होत्रा\",\"address\":\"19 Foxglove Lane, Pell Ridge, NJ\",\"phone\":\"555-0127\",\"problem\":\"Quote for a ductless mini-split for one newly built room above the garage. Customer leaves for work after 10 AM and prefers an early arrival.\",\"time\":\"THU-0800\"}",
+    "call_id": "call_12wyTxtb2K975QmNiDmWVT9z",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_08b37ef9a8c6c651016aed54e6e30c87d2a9a51f94cd908b9b",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Iris: Thursday 8–10 AM, 19 Foxglove Lane, Pell Ridge. Rajesh Malhotra, 555-0127, requests a ductless mini-split quote for one new room above the garage. He leaves for work after 10 AM and prefers an early arrival.\"}",
+    "call_id": "call_UrXj3GrHgvZcG3rVRtvwvJJo",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1035,
+   "input_tokens_details": {
+    "cache_write_tokens": 1032,
+    "cached_tokens": 0
+   },
+   "output_tokens": 207,
+   "output_tokens_details": {
+    "reasoning_tokens": 21
+   },
+   "total_tokens": 1242
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-3-024",
+  "n": 4,
+  "turn": 3,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "35dc19d2793be2b818e1246f0453ed235758c7d7202a4588e9d1186847dd919d",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:17:43+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1035,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1032,
+   "output_tokens": 207,
+   "reasoning_tokens": 21
+  },
+  "cost_usd": 0.00207,
+  "reserved_usd": 0.168908,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4349,
+  "after_cut": [],
+  "request": "requests/v01-3-024/4.json",
+  "request_sha256": "9fefaf937258ad0ced7a5c261d36ceae2db03014f29c541956160caa386764dd",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4349,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a2267414141414142713756546e32396a6d644e722d7735546570614c68434b6a344555695f356f3958456359454f776b435962444551456a6c53754f675f6539613830697047524d4e56756e687834656f543033595f396a71735675352d446674636e4c614235745831586f73626b6e53526766347a4a52636a79324876487a70527a4749556259486e4c734736574d55516e7036434c62706f33776d4965334b6b645134536878556a63794f597943396e5a436774383646452d5673544c6b634c436952676a4166397a4c68686546425a6c4e31646e39557a4c6c79415944797a4d5a5644465a594c6d6745424b536c564943346c5f303553633067593839484a427432426c685a31724e67595743534a3432475a735466786c7378485f626746543654565146416e374d635674494a554438363255496f36715741486330444e62485f705052565f73676a4f77563957597179366c4d312d416d317a42616e6b4b327a44696b352d33564a394647665764594241566e49716d3567446d31537a6d772d566a6a764f63774868454e684b6a5773776e47367944554669544a577939634e355f314e3538696a4a6d6c744e55615a4f612d636a3448703063336c486d7a5674367557655036646c306c66354d4b6a6f42324f5643683565724b2d696c51356652484754356d79545134387272314d4c5536744d4d367846474b614e5a3455327952464a7577624a755743333247714145726d6472336e456b48425471534b66665542796d2d4e766c4458647a6d55714f4837367930615659706c595055446d6b2d4151466b42763536735151544b72733138304956367731745f3144334546327739306c6a315f6d303779374e39586c7a696a586f637952784f65393855356276796c32537433454d7147724d5f737a2d50786d304b444f6f53637252745439585936726f666867546b7852546f54444b504139726430374b396951425a66483977684d672d65777178544866345042646138396267346345436e595638724f4f4a6a565371597863436e594e687a2d596d5542676c3062314b4c30714165445562366f6f655a7445764b6d472d346e376e30594b62767075662d6f4d35506b36794b75335644526337422d50377244623661736e6a6d454e546475317350396868626868394745365a39374165723343512d6c315a315f4d523766486c366859424837467636724470446b704c32795958526b5f7868364d556c4e543141526446536f51427567394551766c6b32487757493174395a4b73584f2d424d463639484b734d513736723871317243315a37654b4a3647564a59483145637a51615139366c6b316f6f6832546d72347632416d4f776b5f5f336334656e6931334258425035395f314161426c465a566f2d3859754b7763326f3637354e324a33533473694d70473561646a424979756b4835454d6173317773544a58705f444c523046726e4462644b36616e5a65344b4457496c69314542596c5f7341384559417171594850375f556557615142374a59465a5f396439645855594d31356f5447574b6e314457726955697a5470474b6d534b736b625a6e665f76483042775079467568544975776a5a6d4f446530347047385a7a634a454550614535795a4d4e786c4877444f317164504d6c63627a7a4e59715244304933722d475455794b7a364162303838456e6c6d3148584c657a387742354f774474614b37576f332d72477579505f6d726743643853674235484b6a384635496a797a475a4b4d74646d63496859416a32556179336c756e6c392d326f6a615f5f6775715049706e6b687376556b615856454e2d326c4e615672376159733579374e6465336b6649466a434a2d313752344f666f664b5551594d3153347835794b4e67785944354d575957715778592d4c724f745337706a5f736477365349455a7656704a487a59574e737766723777487448453579446e414d744b76396a6a7a754e6d3435547836443542444f63676a7a455956524779626469447742512d653264476637324c703044516d65535049612d61455041304b61524f5971384d62533435384f726436716c7a5f485552367933416271573634694f463252464d4933596374514736326432575434672d76716356594f4470343755415366426d5f45662d6532343176413751717638515462663347414d6a4c636945536250315f4346636a5338645f6731475f4c4468735270674a3070624a7870704373752d46696445746863505a6a6e413764665431344b36516472424a776c496c486f697a58736a6c6a58334b68425444373777583749686a563375716b5478766748544a6759615a6b62446343717849614e46732d666b6637355f575a6341686968704a55384d502d6a70395a754c4e53424b7671666550756b5f756e4f3331725747352d766957513d3d222c226964223a2272735f3038623337656639613863366336353130313661656435346534396431633837643239356438316438336439336262663963222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.ad9ae872a40ba3a904e428c7cf5105b65664541e76d41fcbeecefac471271867"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_12wyTxtb2K975QmNiDmWVT9z",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "राजेश मल्होत्रा",
+      "address": "19 Foxglove Lane, Pell Ridge, NJ",
+      "phone": "555-0127",
+      "problem": "Quote for a ductless mini-split for one newly built room above the garage. Customer leaves for work after 10 AM and prefers an early arrival.",
+      "time": "THU-0800"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c22e0a4b0e0a4bee0a49ce0a587e0a4b620e0a4aee0a4b2e0a58de0a4b9e0a58be0a4a4e0a58de0a4b0e0a4be5c222c5c22616464726573735c223a5c22313920466f78676c6f7665204c616e652c2050656c6c2052696467652c204e4a5c222c5c2270686f6e655c223a5c223535352d303132375c222c5c2270726f626c656d5c223a5c2251756f746520666f72206120647563746c657373206d696e692d73706c697420666f72206f6e65206e65776c79206275696c7420726f6f6d2061626f766520746865206761726167652e20437573746f6d6572206c656176657320666f7220776f726b20616674657220313020414d20616e64207072656665727320616e206561726c79206172726976616c2e5c222c5c2274696d655c223a5c225448552d303830305c227d222c2263616c6c5f6964223a2263616c6c5f3132777954787462324b393735516d4e69446d575654397a222c226964223a2266635f3038623337656639613863366336353130313661656435346536653266383837643261346264316466613331326263313237222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.79d7d4512c12b0370bc530fa69a94403526076c2a4dc111b93a38c6302847381"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_UrXj3GrHgvZcG3rVRtvwvJJo",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Iris: Thursday 8–10 AM, 19 Foxglove Lane, Pell Ridge. Rajesh Malhotra, 555-0127, requests a ductless mini-split quote for one new room above the garage. He leaves for work after 10 AM and prefers an early arrival."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22497269733a2054687572736461792038e28093313020414d2c20313920466f78676c6f7665204c616e652c2050656c6c2052696467652e2052616a657368204d616c686f7472612c203535352d303132372c207265717565737473206120647563746c657373206d696e692d73706c69742071756f746520666f72206f6e65206e657720726f6f6d2061626f766520746865206761726167652e204865206c656176657320666f7220776f726b20616674657220313020414d20616e64207072656665727320616e206561726c79206172726976616c2e5c227d222c2263616c6c5f6964223a2263616c6c5f5572586a3347724867765a634733725652747677764a4a6f222c226964223a2266635f3038623337656639613863366336353130313661656435346536653330633837643261396135316639346364393038623962222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.3e1f7b63f411a2cb60b865b74da9a2fd04fd233b9d4abe34217a936893f301ae"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1035,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 1032,
+    "output_tokens": 207,
+    "reasoning_tokens": 21
+   },
+   "cost_usd": 0.00207,
+   "reserved_usd": 0.168908,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

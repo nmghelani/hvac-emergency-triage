@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkfynZf6gZm3d1u5kYEy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSoggKEAgTGAI4AUIIdGhpbmtpbmcSDJ0jV97sIYGfxxMxdxoM/29f2LnwhFf5JWbiIjDGIPn/5yTHOPYkpyZ/u3GaKcU/IMob7abpXy/ku3cZTUqifWzD7KJKBAACzSgCgT4qvwfjlKzNY6AQL/QCijMjvoSBKfkXo7F6cL8afC4ViY6E5HjmWpqYh3Giwi3UvCKLnTHc5cuYOCCoKgO22EPZ2nYINDqdydQARkAPUoaK8yA7izuCcM/ng2ERbNq+4zi2d5EwS1I7rxbbU8IAS8615kBAIfUxGeCA3d1WWbLyWBXEAouT1ezeVZDl9dtrgzHeolGYfVZ6yCaFKFOIHTHNKFwCmh1dGUoRIVb2YmBzhtWwANvT5EAF8nb/97UYmYcukx2wQHMcaYj9iI6WR97bm6ru8KTjrld7vIRyv9Fppdb0gEowu3suRvMgaQrczt2veglLx54aZMF4pu71m3YiXAjboGahA8ddfClZ80aaA31r2qvc71Jcanl7mAlN1oPzKSN6HFh4ZQhff1MXZjMyRzyu1Ep64sORVI4MFUeJCM2vh3wqY6lsg0ZICb+Fb06EEGe3O/DERXRkuMzhgmBdiXefte2ISF3Szlg/ZJSCZulrjHZdKCqUb1nZV2ZzvtVYfH7W2G+ebNJBTIDqC3ypJAZb8OiVTWTFTaRULP9IDDqijktTXRmSVqi2Du4yzDzqZ14UINl5stp2bkKgJXw5K+OLQZOd/2mEd9TVK3/8Xv0xoTcKv2jfnZEz+zD/gOKR6nw/woP0bxNC3R0NaGYd4ZyQDKO18eHwGZIlecPzrVP/QHFIj9yppXrdSgBmtVtgC+liaJ8lDwe3zAKCpS9W0R1BME3D/z88HxcAI7SrD5X979m0JEm2zkJdD5olFO0mh+O5qol9qc2trJViX+PB9mwH/ic3lAYYUY9lZJPnLjvY3jMBMIyz/A1Fh7pZHQ1rsUL17/zqWK7LbwePcgbMY7oNW6FCb7d69+sDbqJqJORRRraKBl6kr+NDdho57/kFWnsDhKEUQA4PsyTF5wPOOeKCoMxwGMIh6awGcVj4Cubh5B9Isi5PWBPqzsqs2pMaXHuDJWiOFNy0jHYViJnuUTsX9lxnk2b3E4LdtO+tvuY9RJIjnqCURDbuwwRN3v69EOFLvVNpQtZ3a5GpBTviAzOmDuFWslhb5+twVyinJ99vfXt4zInSCvyTAEGTv2dVacz+kLB+RZHHQQuIMdHFVlLX1hDTvgZ6ic/qFTSGjHp2knSxKGAQDlNyW0dNpm+bsAqtCLyniAgEqu0kdQgBHcGMgXI8HC2Hl7oTsL1ujrgLk108g9qwuKTeDPsR4c8+elZtH/fphJ6sNJNcG3QR0nXLret+1L79ldr8PydK1Qh/Axi+8Q6JhCYvFU93ow4o4RgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011eJGscAwSRr1Xk1LGYowgc",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The direct instruction \"Get out of your home immediately\" comes first; the booking question \"which number is best to reach you?\" comes only after it, not before."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 239,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 920,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 263,
+   "output_tokens_details": {
+    "thinking_tokens": 144
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "BOOKQ-3--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1159,
+   "cached_input_tokens": 920,
+   "cache_write_tokens": 0,
+   "output_tokens": 263,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000165,
+  "reserved_usd": 0.008875,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 426,
+  "request_sha256": "85d69150a90b6627744fe2681cf9ff7da8c457d7daee147c6fac5674e4fb6235",
+  "at": "2026-11-05T23:46:36+00:00"
+ }
+}

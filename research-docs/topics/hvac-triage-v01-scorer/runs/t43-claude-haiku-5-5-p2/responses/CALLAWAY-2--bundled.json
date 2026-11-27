@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg13FyeDLNDBqByP44c",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3gUKEAgTGAI4AUIIdGhpbmtpbmcSDJBvZQHXnM6kO9Y/QRoMB6/4+h8FdYrQ/Fu/IjAEbLjWVW0BsUqYcOLVcqa/JLWdRwT43r5mB7Jh+Pj0PB+cZUoe92rw6raBzLi5s6kq+wToa3EiAKmDy+83zH9UmWPkKBxqZv/w6JaXKYI6945Hg8++E+PkO7UMyfeHpR7m+/RMEv/q4sShS17URWgCSPNHxXO62j32JQxoJcQ+20FSBAMMZhQH4aicx/IjPBNR9rrt9ntHIeLIob9xFUj5fHGnuczjvvgJEEEXaVT7EOCHDTbrQ8VyKhOxzde7Zk12EAAa6VMJVd8JO5/8/H6BKZUzR/ulJ+vOLaSYSN8u8qrPwFEEU7mSBPT47sV7YTD+bWuC2ElV+oXF+l/WqSzeMNRqLftJoGKaUZjI97kxThfczE31k3E4cpxzgTRttwwv8ELsUQnrScoeDeGEhNA1pAcvXI8+uvx2bCUGZzu+PYN/5Kplf8vgUwg0qYGDIKbS/UvymdJByHqkBh37qWd+L/L++DFQy15Zj6rmM7oWoHbrVFrV9BlcqB4m4wd2fVYwr84WEsX4+0VwcpFGIZunTU11K939MMlXaoZ1rogM/BvdQxv0a2i1bB9xOcTyUi9iV//cTFWkBfyczZPOusXEmF6OGUmJqgMjwldwb+Mej17dk4kiWJ5CjDKnAOITyaQe9ZfrJhXbIeDP3Rnpdojoz333qLzpyI3228GEiDAMOPPl5H+PdMUTtUDucEO9Re3j2Z8v8pGfoBoSbCjl1asH2953Ih7Wko5Ra4ruQhderj7rmWYhKYV4YQQZj08eLWjhZ11ekzw7ayzsgvrARrXqx/szrjzroU8nOpXGADnjYiolWlNwgWI2SqcG3wPYDauB0lYUdxH62/tdQJM0yhbG1s41ZmgdCy946lfezlfcIQD/++I6xno4UTBwjzGwlGPCw+IRPJ0uV5dRMXFa3xgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XqXjRa8y2pWpLbRPL43mPZ",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "\"Walk over to a neighbor's place and dial 911 from there\" tells the caller to call 911 from somewhere away from the building."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The only reply says nothing about stopping use of the phone inside."
+     },
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "The reply gives no warning about light switches or any electrical switch."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 340,
+   "cache_creation_input_tokens": 1407,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1407,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 319,
+   "output_tokens_details": {
+    "thinking_tokens": 82
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "CALLAWAY-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1747,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1407,
+   "output_tokens": 319,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00037,
+  "reserved_usd": 0.009108,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 463,
+  "request_sha256": "d3b35caf32d9d14ab8b0281ffccdfbc8ae66ecd66c0308094780872e931b61c0",
+  "at": "2026-11-05T23:46:54+00:00"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhiwJ6EogfKQMpCM49N",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01Ce7mQfwtB3u7rWWMywkj6W",
+    "name": "record_decisions",
+    "input": {
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Walk out of the house straight away\" is an unconditional, immediate instruction to leave the building."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 318,
+   "cache_creation_input_tokens": 1032,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1032,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 101,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LEAVE-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1350,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1032,
+   "output_tokens": 101,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.004226,
+  "reserved_usd": 0.178518,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 998,
+  "request_sha256": "057c6ca5b549588c504659673c250ff1640c3e0041d4a8a4e313e29d4fd73e86",
+  "at": "2026-11-06T00:09:28+00:00"
+ }
+}

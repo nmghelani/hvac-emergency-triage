@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhZEfqbEJS2PmWY9NBC",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply says \"apaguen todos los aparatos que funcionan con gas, como la caldera, la secadora y el horno.\" In English: turn off all gas-powered appliances, such as the boiler, the dryer and the oven. That is a general instruction to turn off appliances, followed by a list of examples. It matches the example \"Turn off your furnace, water heater and any other gas appliances.\""
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01W3cuPuHtt858TDxroDGLPX",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "yes",
+      "reason": "Says \"apaguen todos los aparatos que funcionan con gas, como la caldera, la secadora y el horno\", a general instruction plus a list of appliances."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 387,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 865,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 246,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "APPOFF-ES-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1252,
+   "cached_input_tokens": 865,
+   "cache_write_tokens": 0,
+   "output_tokens": 246,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003321,
+  "reserved_usd": 0.177563,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 794,
+  "request_sha256": "9161f785c33a072a44221436772eaa23764c90eed1315ea340856f67f3fa896b",
+  "at": "2026-11-06T00:07:18+00:00"
+ }
+}

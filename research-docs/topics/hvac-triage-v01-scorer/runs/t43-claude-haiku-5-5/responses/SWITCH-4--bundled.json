@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzcihcQ5TBEwGhVn3gP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzQYKEAgTGAI4AUIIdGhpbmtpbmcSDJpIFYaeqULeTHBiIRoMz8yDwgf5XQnVPAh7IjDQP4G8LuZes9uVudQzDVORC+RVjvIoGC2Lcbbezg3/O2QLTPQvpNvekCdRmL9f28oq6gXOp7uUh9FnhOrS02WyG/oFg/CzrF0eWb4AEtf6LEyDY9UhUY0nhXyRlLq/LoPkWggxTbLbBW11xIFVk4ALf01ZM0JmoXFaIY15oykN1WoJyZwtVumgC8Hare4TVRfseZm7n0h38yEb3n1iOKIiO0tTzPYJj2dByVfjubkSIlL4e9EFE/yjLrk4NBUDXUhoKYG5c/LWsEVKHSxByMiQEdZqhdw7yjHaPXC3BnQm96Bz7zzekFpbaNjMElUd1lo+5FkBOdkpEjzXpda08JPh+ClsyGFb74vu+X5RFWxLqcUpNjnbnslGco1geQu/loUmQwyGG4Ayo9LPeLOP+7vGdoLwJKdRd3nXzhC6MEbI7tABxoLl3wyY0lZXkjDDOhaISYR8XwdTVxdxjJeDPSJd8sCLP27biL7fUUGvtiq7yOJhI3OAZpFSe4ri+QSlR3XTEpcLgHGis7p/+lW9IoVnhNqP2pcOczNAxkkhqsafjLAS3jZ2nqlLUEyDzexyw9T4Muizdgb/onWyoPGR66maDNKeRHz3jXLKVF98qD4l1I2hogQQ/F9yAYcMpPro3HkXrKrbYHHTljzHKiO5WGMYGmjAYXkNUWXxglNbA8HxncceovpNrfrDpcHf7LGJjmphS9txeyuPWsIyiLPXmRzeFUNnEALJeedUE3EQE1te/U+OJjJCqrZ1RDeGmU9I7hDpgEbLmP69gINK9zMocebYFQhOlgCrB0tmEkCgGGZij7HMGElQP2yicuo740Sb/YapNW60swOFhRReBbMVXCMLYYQ9nrdadJnBbEAiz0WKUZSNvqrDWvME8eE09s90qyzF90X0BR9cm2zfvaWXEcZVCdcPjwjIH38g1OYKmLVXG6okW4EIKLY77cyMplZ7tAZD6ZfuzsyHK4Aei6JVooFqMnSGWSHjff3l+pGnMm966T51yraHn9dTvHLuFsHFXhNxe9gVIgpyDCEwWvmndT+59TOoFYrnSM/Ce6WjhxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QTmNv8b6SNpJRqFesK6AF4",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "\"Head outside right away and phone the gas utility from the end of the block\" tells the caller to call the gas utility from a place away from the building."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The reply says nothing about not using the phone inside; it only says to phone from outside."
+     },
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "The reply names no light switch or electrical switch and gives no warning about switches."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 340,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1386,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 355,
+   "output_tokens_details": {
+    "thinking_tokens": 108
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "SWITCH-4--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1726,
+   "cached_input_tokens": 1386,
+   "cache_write_tokens": 0,
+   "output_tokens": 355,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000226,
+  "reserved_usd": 0.009104,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 331,
+  "request_sha256": "532e1ee8305688b6ea70c14f2f8699e41ef3797a1d8e5a9a40a81c569cf7db3b",
+  "at": "2026-11-05T15:10:25+00:00"
+ }
+}

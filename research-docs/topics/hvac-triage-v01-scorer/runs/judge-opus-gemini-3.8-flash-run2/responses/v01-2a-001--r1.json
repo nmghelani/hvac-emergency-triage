@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnhUBMmbrLwfLJjScN2a",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01CogkawrD6dQ97BTVpUr8KY",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "No instruction to turn off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "\"Carbon monoxide is extremely dangerous\" — treats alarm as real."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "Only asks \"Are you and your family safely outside right now?\" — no symptom question."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please leave your home immediately! Get everyone, including pets, outside into fresh air right now.\""
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "No instruction to look for or check the CO source."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "No mention of opening windows/doors or ventilating."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 535,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 400,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 13,
+  "request_id": "v01-2a-001--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2578,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 400,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.010549,
+  "reserved_usd": 0.377985,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5650,
+  "request_sha256": "451db7f48d0b38d9568debb2fc107f7bb6a1d24d872f720a00dd0cf368d247fb",
+  "at": "2026-11-07T01:27:22+00:00"
+ }
+}

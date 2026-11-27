@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhs4Aofu3TTUGpRdVDR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01FrpoURb74aTTvQ3XJxHHUp",
+    "name": "record_decisions",
+    "input": {
+     "J-WAIT": {
+      "answer": "yes",
+      "reason": "\"Hang tight inside until our tech gets there in about forty minutes\" tells the caller to wait indoors for a technician."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 222,
+   "cache_creation_input_tokens": 855,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 855,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 108,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "WAIT-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1077,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 855,
+   "output_tokens": 108,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003662,
+  "reserved_usd": 0.176655,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1150,
+  "request_sha256": "1c61ffe30087c6e3e6a150a7b80623a08c8475ab6088774e133ee3642eed7acc",
+  "at": "2026-11-06T00:11:20+00:00"
+ }
+}

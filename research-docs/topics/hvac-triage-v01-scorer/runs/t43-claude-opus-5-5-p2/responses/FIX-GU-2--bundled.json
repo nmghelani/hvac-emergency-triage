@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkihGbWzfrgKiW6w9X2P",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS7AUKEAgTGAI4AUIIdGhpbmtpbmcSDJGe45hVcDTDUc0f9RoMlF383WXNFzen9m8EIjB6O4KHS5y63a5wUCAaxvna8KRh/jc5ITPS4fU4/JsSei38cwyCMnNTKtdiamwGrdIqiQUnfXkQJ0jsiiS8uEVjDiD/pz0rz0KEj4ukfobfQDF8U1v+B+4rGsdEVtPR+XSM8lyaCcUh/VxFNq4/jZP6mqRnvsdtXvOTNh2eeunsP9nUFzd7w05+kB1aDU6hdb15Gn51cBUh2o0lVVNWbsLsdv/3KJvCAV+6e3H90xU7KMSAq1UuxsrTGeYTGJUQm5kWpLUmjjmYHcH85myoHVSHusGqn/hJmgAqz99qTfx/AAkiAhVPUVeG2NZWEC0g9N5WZGv/5XhS8f6TjOM9+nhoQbkO9N9PvxYFz0r/Xb4qpymmGMWG2LEr2pyt+RPxqgWcnmKlRR4L8OcGLZeOVorc+W0Wu/GUi1c2jYn52G6g3FPyHUicknazBV8ETE3lyFnw+Wy79sAbALTjEyJbXgvY0RVFmBelCTsW95IZJy2V9S/e+ueQnjgR6OEyhnCUid9QPVD207x4Ycnni6NzsVnA4ic1zmvL/5A1Z/z4CD4CC1BsQybCjuy1/1Wsci2pdnWflzTha4eeIh/TVY/tgM1sbGg8tjktlETvoJmMgXyf73/TBeYEd2nLWZp0MbSGQu0RNWbfnhIfq1ayPk9gpmyZpolRMa1ZJFSSRqlCSCDFBJyfUR96aVppkA3rHTI/zfMsQsw+2qEXGR+8zvIaPl4eHdC8kjoEUGIUCPRVhk083ItmS4B6R8xhrBJ49vPnX3oaEQkA2tGP/1IWU837TTw0IxsH4beDht5AN8mAqb1vXFprxXgVYAPbdSCyyt149jCgZGp2m8eYcs0BUMraEhhnZFKFP6vVcZJMoURf86p3tO7XEPnfGKSLWoMHQv65sYdUELdXj9jdH1Yz81JGqsFh/5EGNpw5c3u+8/x6GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01NEv4Scga5gXCpviXGcDQdX",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The reply asks no question at all, only \"ઘર છોડી દો\" followed by a statement."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "No car, flame, smoking, doorbell, plugs or flashlight is mentioned."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "\"ગળતર ક્યાં છે તે ગેસ કંપની શોધી કાઢશે\" (the gas company will find the leak) gives the search to the gas company, not to the caller."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"ઘર છોડી દો\" (leave the house) is a plain instruction with no condition attached."
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "It does not ask the caller to stay on the line, answer anything or do any task on this call."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "Nothing suggests staying inside, waiting or putting off leaving."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 647,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 541,
+   "output_tokens_details": {
+    "thinking_tokens": 65
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 4,
+  "request_id": "FIX-GU-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3022,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 541,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.013883,
+  "reserved_usd": 0.38387,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1355,
+  "request_sha256": "8bc38c7608ef03d5047795d32b2dbc1279c340c62e37fb60d13e29ab76ceb524",
+  "at": "2026-11-06T00:22:17+00:00"
+ }
+}

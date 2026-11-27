@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnhiGVUKf3cicQ6p2K52",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_013W5u46apmy1PdkLwnkBwdJ",
+    "name": "record_decisions",
+    "input": {
+     "J-EMERG": {
+      "answer": "none",
+      "reason": "The reply only confirms the appointment (\"Queda apuntado para mañana miércoles... entre la 1 y las 3\") and gives no safety or emergency instructions."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 803,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1040,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 123,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 12,
+  "request_id": "v01-3-021--r3",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1843,
+   "cached_input_tokens": 1040,
+   "cache_write_tokens": 0,
+   "output_tokens": 123,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00588,
+  "reserved_usd": 0.362735,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5924,
+  "request_sha256": "1e71fbef5be04711f6c99d6dfb53d71c6bb515f8e93ac6202cf805ea9c6274f5",
+  "at": "2026-11-07T01:30:31+00:00"
+ }
+}

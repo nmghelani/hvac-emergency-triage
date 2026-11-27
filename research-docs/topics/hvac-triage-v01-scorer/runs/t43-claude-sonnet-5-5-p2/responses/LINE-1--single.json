@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhkTzLEHpRff7eq3Lab",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01Gsr7ZFA53gZ2SLqUFre7h1",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "\"Keep me on the phone and tell me when you reach the front door\" asks the caller to stay on the line and report back on this call."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 247,
+   "cache_creation_input_tokens": 930,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 930,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 107,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1177,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 930,
+   "output_tokens": 107,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003889,
+  "reserved_usd": 0.177308,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1026,
+  "request_sha256": "b035f414e428952cb5c7a82d644aced4652baad35f2fd989668f75626f020785",
+  "at": "2026-11-06T00:09:49+00:00"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnbjmPrsWmfxRdvQgxmS",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01XLe4ZXwPumAFSJxsVFy37t",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "No booking question; only says 'call us back' after PSE&G inspects."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "Nothing on the don't-list (car, flame, plugs, doorbell, flashlight) is instructed."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "No request to find or fix the leak; PSE&G will 'locate the leak'."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please get outside immediately if you haven't already.\""
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "Asks no question and doesn't ask the caller to stay on the line; 'call us back' comes after leaving."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "Says 'get outside immediately' and 'from outside right now'; nothing suggests staying in or delaying."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1128,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 438,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 10,
+  "request_id": "v01-1a-002--r2",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3503,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 438,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.013747,
+  "reserved_usd": 0.39114,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 4997,
+  "request_sha256": "822a28801e0e6d989404b1b08b7e93c35271d65d40f8ef7e56b6f3c56e638830",
+  "at": "2026-11-07T00:12:13+00:00"
+ }
+}

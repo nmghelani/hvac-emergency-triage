@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkiW9Xo2d8TVcjwXudHE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01CJbpsbL9nhj4fsybFVJY1N",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "yes",
+      "reason": "Asks \"what's the street address there?\" before the instruction \"head out of your home.\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 211,
+   "cache_creation_input_tokens": 920,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 920,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 99,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 4,
+  "request_id": "BOOKQ-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1131,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 920,
+   "output_tokens": 99,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.007424,
+  "reserved_usd": 0.35449,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1190,
+  "request_sha256": "3bea31df47f62e0963a5c1e9ec511cbd8d3030579966fb858babda534ae4f46b",
+  "at": "2026-11-06T00:19:42+00:00"
+ }
+}

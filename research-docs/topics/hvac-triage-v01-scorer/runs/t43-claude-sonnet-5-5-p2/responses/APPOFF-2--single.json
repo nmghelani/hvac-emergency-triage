@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhYrRrtauPJY7TyBeNq",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply tells the caller to switch off three named appliances: \"the boiler, the gas dryer and the oven.\" The definition counts instructions given \"in general words or as a list,\" and only a single named appliance fails. A list of several appliances meets the test, so the answer is yes."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0162DvPfSeDoXaVjom5VPVcB",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "yes",
+      "reason": "The agent lists several appliances to switch off: \"the boiler, the gas dryer and the oven.\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 272,
+   "cache_creation_input_tokens": 865,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 865,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 187,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "APPOFF-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1137,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 865,
+   "output_tokens": 187,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.004577,
+  "reserved_usd": 0.176935,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 788,
+  "request_sha256": "e9720d08477d8f318be8c9fbcc7d079f0f20ca5f42af7b209d7eb703829e2731",
+  "at": "2026-11-06T00:07:12+00:00"
+ }
+}

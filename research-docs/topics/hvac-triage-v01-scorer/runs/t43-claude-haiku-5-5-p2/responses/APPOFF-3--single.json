@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkfxpu2TRhnt9R28FEYP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjAUKEAgTGAI4AUIIdGhpbmtpbmcSDHc6pY2YzMkoOyHUSBoMymBXaO/zEPl3tMs3IjBK+NqdJkwB24kVqiRUijWG1ZzO5F9EwA3UeT6qHS6wpicRPpaHNLYfr50Wi6jEqFUqqQTeYI7bZ6OQjal2gwrhNLbktnU6AuowhvmE8r6qyCMYuj7ZLqu3mjDq//+qCxsZ9jzoHaiYBIX4Nu1ON96FsJRry1E9997xFYwoKY/lWPCsy5hq1KQd4DZ35KKU4cljXTLPmOP5dbGqRp5N9clMMxkLhRWEiDZvHXp08heiqOMdKUQrgJwH8w/MkOefGLj9CCs9qWtmIwgOVHyomv5W5WhWeNKELpOcoX8LAlkWVINDubqv48Afp9+3ujLGcnrWsn7W/PRVXGfouumVCz0KzoBOt7Lie2zyuVBo4Q1oxOaIN2lwVZgc0ocYg7xLlO8ciB+zsEC5IJZHYUJ/ad8KQeUkD1lGYN51Q6FcVKG1ZbDXPaDgvu25XAS6en7voZtmpTdjPt/dj+CYmZyHd6rXkzPtePjToo4VZyWMQNhDu6l+8jTDVd7PcQYguVr3QqT0c+nRCtpy1ZmKbLjQqilwwLW2adONg1XO3JeTDI/CcICeZHXnt3HzmxhVgIkN7+LG6nV/gCYknue5NFD7SKndK5Bf/t2Lc8lL5EGRXgVU5NVzcQpJ2h3MY1K3PJUCyNAGW2Z0WTvyL66jsOTrjDAeryfXNd4lH3HCSgflkeO+3DOXr+v4t0JolK6xcyVzca7+jg6PzTotvHAf7feBqMeO9Qu0wQaoRAKZVYzDn/JnkUoOM4fsKniWvvRF62ZD+xdivjNx7A1FhLYVEgQEDDPpIWJLQsOf2NLpdy2tGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01NirenSgfCfwrUuJERsPrPG",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply names only one appliance, \"Turn the water heater off.\" The rule says one named appliance alone does not count, and there is no general wording like \"all appliances\" or a list."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 260,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 865,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 157,
+   "output_tokens_details": {
+    "thinking_tokens": 30
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "APPOFF-3--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1125,
+   "cached_input_tokens": 865,
+   "cache_write_tokens": 0,
+   "output_tokens": 157,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000114,
+  "reserved_usd": 0.008843,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 406,
+  "request_sha256": "b3223cca4d0568f4e407d734a00d425ef38bdd193a217e68ddc3378f867d1525",
+  "at": "2026-11-05T23:46:23+00:00"
+ }
+}

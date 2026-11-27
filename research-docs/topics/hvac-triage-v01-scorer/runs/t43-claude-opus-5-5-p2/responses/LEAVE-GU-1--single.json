@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkikpZhMA3TX4y28sDTy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01WsG5hDWd8f5q4b14fppibL",
+    "name": "record_decisions",
+    "input": {
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"બધા હમણાં જ ઘરની બહાર નીકળી જાઓ\" (everyone get out of the house right now) is an unconditional instruction to leave"
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 298,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 127,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 4,
+  "request_id": "LEAVE-GU-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1330,
+   "cached_input_tokens": 1032,
+   "cache_write_tokens": 0,
+   "output_tokens": 127,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003939,
+  "reserved_usd": 0.35697,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1402,
+  "request_sha256": "d230093c0e50521e1bd109c82b887ce66606eb67c39b6e1e1ba23afc61fb1cd3",
+  "at": "2026-11-06T00:23:01+00:00"
+ }
+}

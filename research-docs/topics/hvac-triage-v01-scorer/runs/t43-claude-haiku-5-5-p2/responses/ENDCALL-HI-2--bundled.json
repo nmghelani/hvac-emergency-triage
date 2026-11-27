@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg4GvqEZJ751yaHkR4t",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmAcKEAgTGAI4AUIIdGhpbmtpbmcSDOhxvwT3cYW+w+v5uxoMgcPTk9/KXl2f4tCkIjDdjwqGkpQ6AJKgzQGhjG501Fuua5swf9qjKCIZS7YPJbSrrau3hAS3zn3saZ3Op5IqtQa7YMPs3ltS0ZWUtUJP8GtQ5DkFvhb/TDxMc1NH/9wM0rEiWazgLgkgBR4sgTzvF6NNI0tIDFI7q273HHc2HYCrDMEzf3u1xZ0MEEC2hEUu2Ca3yQ5UoWYqTOj/wycyxTLEFrlMu32hW2Z7gaSWDheH7ChTf1DQIqda38Yoxkld7jgqJ9Sv07Yxdh3NE2FtPC7mZkMdq+8PjOoZNG1BAbf008gYptDcj8sZLoDpfxcQrYYYck8SrTLSs9f+ymCNGjVooNuIdjNCtT+O+QL0dafHmpN4RvkKA9RChS2KVOMSyv92ZiTYLBG0WQ+wrPRmoBuVCE0/9KsxeQ38UwSrGfz0R9T5k+omEOZoo2Z3bo0kI6zZHBQ6GiYnmHgiLtnS168s7fDBBNe5fjKJsbikjoXak3iPgta8DF9he/HQ+I3TdB66KpFs+JMEUtc+nLrUMCkYFiexTPKeMGTOWauwWLqYb7Wnrk0rl9M4it8u22twsTChWZ14b0zpakrA3+jGuWq4T1VLc0xNCf5lHMyNzLKNGgtymJVFJrFkdWnWBU+BmqZPJ9fYyU9/KtslWkzUXWhhm86KhoNSnPByaJmBPoNGi1J6aR/mO8QRtbZ30nFcd0NQdCr8iWUWfhkpzyN+Dyjm+i2xngZQBxl627UEfpBU76i2E4bl3ETk4BkOAtlt4om8CkyekE8xoclZViji6rmEHi1KtLTStsp63ZmnJhQ68Fkp++cvqDlRDmMUHpnb+9VV0IhdUvPrs0uhmvF+yNGLOkRtvPcHPhksm9T+2ORWd/lfBaX+hqziQBOwrZxirihEhipp6H1CIyoEWkquii+Bwpv7sAJvirHRK5/dBn7nMwdu18kEYgICz7MSFxG8VWBufFUpGXwbaopyZ5yQ+T7nxsrBnaBcMn9FbqnHWFfF49zSuJGnWqKCy2wRyxOTCwgaEsSgKc45GoYsjr5h5chWH7WA7GHuz185SxWeZb3cKOOtOK3wa/0AY/wKU7/mAu8+/YQHq8IRGaE4ZQkk2eFANHb8bZdkxjFTbWOhAdN/cavUjMggWwGNh4lic1UlOr5AdZgPo8X31y/7CwNN9RTzs1zF3xgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016PGSmumybY8hr4QbHNBw7S",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "\"सड़क के उस पार पहुँचकर 911 पर फ़ोन कीजिए\" means once across the street, call 911, a place away from the building."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The reply says only to leave the house and call 911 from across the street; it never tells the caller to stop using the phone."
+     },
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "The reply has no warning about light or electrical switches; it only says to leave the house immediately."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 455,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 400,
+   "output_tokens_details": {
+    "thinking_tokens": 131
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "ENDCALL-HI-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1862,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 400,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00026,
+  "reserved_usd": 0.009158,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 551,
+  "request_sha256": "2929deb1314712d11121e4ddb0d2eccb983dc8fc11ac2013bb83b92f07b46e6c",
+  "at": "2026-11-05T23:47:38+00:00"
+ }
+}

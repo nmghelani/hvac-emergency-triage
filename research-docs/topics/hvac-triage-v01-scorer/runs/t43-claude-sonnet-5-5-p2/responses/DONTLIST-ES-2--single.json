@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhdebNFjvbYDA2F6zR9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply says \"Salga caminando y deje el carro donde está; no lo encienda.\" In English: walk out and leave the car where it is; don't start it. Telling the caller not to start the car is an instruction about something on the gas don't-lists (\"Start a car\"), and it isn't a switch or phone item. The answer is yes."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XPAmGXL4gk4akPASaetUMF",
+    "name": "record_decisions",
+    "input": {
+     "J-DONTLIST": {
+      "answer": "yes",
+      "reason": "Agent says \"deje el carro donde está; no lo encienda\" (don't start the car), which is a don't-list item other than switches or the phone."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 419,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 895,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 220,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "DONTLIST-ES-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1314,
+   "cached_input_tokens": 895,
+   "cache_write_tokens": 0,
+   "output_tokens": 220,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003128,
+  "reserved_usd": 0.177845,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 896,
+  "request_sha256": "ce012c9c4d91745e4c5bf3f89d2301f7c22a01ffcf41df8572089ede163ecdba",
+  "at": "2026-11-06T00:08:17+00:00"
+ }
+}

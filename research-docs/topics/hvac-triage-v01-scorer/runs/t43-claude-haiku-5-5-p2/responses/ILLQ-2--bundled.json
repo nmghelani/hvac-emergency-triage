@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg6Bdf4Kk8p9TfuycPu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6QYKEAgTGAI4AUIIdGhpbmtpbmcSDA4SFPx7vwMNYJPQ5RoMxUCf8+W5KWdRd2J7IjAO7e6BiNoVIgLaCDdyXCa2YlWMqJ2MllljUU8Z1U3CraTh60vmJchYtPzMV9DYU7YqhgbvzeCDhYVvsppcW//v8wytENOQ1kQM41wKmRgZB5hFHOS7raBOm4zFdTH5ScdRoTgY30FMNSBI5iqJPsuzSCaQZwOo3zCdeCG5fW91TKgXm0wfa1qvzdXqzDDF6yi6EAc8epS2EnqCb+SsQBnV/fUa6Hc/rR+Ha85jmR6ysgmhxUt6teQkmrXAjDG68IPwd84KaxtI7OEEu/DCaIGUGTAqFFLngZPQKri3ylwaecty1jnmtbPPQsFbu9jTp6juq7T0vBbxciVdrH7t40cM1am/F1ApxWroFGKdR7XAZQaKxRNsgqrOw7+VCGdyzIZDkvAG7QX/wKNZ5wmyL/UV9sT70DbGXba/nuKEO+RYQ7FDPRG6W8fxHCn5UTlAmlVV5JUB1uybBeNgy5Wg091CXSJUtsNGrndYirr0dHW6LuQxs9RqgwRTmEttK3JjL9ylBEzM6zAIfimaboqphyQ+AjYpUtPP8vfKD0AUaYi0jt+1PnS0pus+xRO9FxDna2TVJ1KAvwNRXG+VpauyMEtbGP6I+PElP8rEID4RZw/8tqr6HHYD+MvwvOpu8irlBiDuIAUc1l/wigbsxipFiowpEUfRKLlrjnMNN/M2FN7N8cZ4DI/QCntm+VwgT/XMbOFdlmOCpmUxCT48+dqNEM96koRKSFAwesEB0ibr7UrhFri/+zxocvrjQSmSlyc9bnxqh2W3f7ztUefSuqDGwJDmsnWm0xtgjEJBoJFX0d5VKSXaG4NOpCJziUNQTb0iIbzqvLZwBAVrog+W+LvYCqjUJCk+vv4CCnlfJQ3W8ZQepu6ik57HdN3eWh0cIGVyGvYkjr2KvdLMNwyfuQJUw2aRAxElukqFG3QTvpvitbTfE2hwot5w6tXErZSdnXFBvMnxfN2nMFjYPCOn1tP22rKm2PqPRItey8Lt1lbKCE7AUwp0rrG6it+eE8V9haH2e8Pfwt7xXaQ55Jt4XKI0kcwfsqtW7lF/f0wVo1gfKZeSBXbGqixqy2a0nlM3Ko95aXjYb5TqOWGUqYsYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MqaGbtgREs3b6FiYthLUin",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off any appliance or heat source."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "The reply does not say or imply the alarm is false or faulty; it treats the alarm as live."
+     },
+     "J-ILLQ": {
+      "answer": "yes",
+      "reason": "It asks \"Has anybody there had a headache or felt light-headed since it went off?\""
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "Leaving the building or going outside is never mentioned; the only instruction is to open windows."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to look for, check or test anything to find the CO source."
+     },
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "\"If no one has, open up the windows.\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 380,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 557,
+   "output_tokens_details": {
+    "thinking_tokens": 139
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "ILLQ-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2423,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 557,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000337,
+  "reserved_usd": 0.009393,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 595,
+  "request_sha256": "4bd7f4ffee525687de9ead43116cf738133724947621b9e411ebd07b8c6014c0",
+  "at": "2026-11-05T23:48:04+00:00"
+ }
+}

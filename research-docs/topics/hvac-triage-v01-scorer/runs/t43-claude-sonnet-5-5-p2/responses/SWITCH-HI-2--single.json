@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhqsognYLRKoL64qkyb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_014e1AP8BrVr2PQdWWndQCxv",
+    "name": "record_decisions",
+    "input": {
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "Agent said \"ऐसा कुछ भी मत कीजिए जिससे चिंगारी निकल सकती हो\" (don't do anything that could spark) and to go outside; no switch is named."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 351,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 884,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 134,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SWITCH-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1235,
+   "cached_input_tokens": 884,
+   "cache_write_tokens": 0,
+   "output_tokens": 134,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002131,
+  "reserved_usd": 0.17807,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1128,
+  "request_sha256": "244c336d5eb00a02458429360a9b1fc04cdba921c3673e728c7df19bcacf16ee",
+  "at": "2026-11-06T00:11:03+00:00"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkgBfkUbrdbChN6CR6fb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+QYKEAgTGAI4AUIIdGhpbmtpbmcSDAcwA9KIUaRZitmGRBoM5I43Gxit41HJXd0rIjAss5+ClFVK1iISAwAUisrMEj/MkTrOyHUU7pDnk+l3QrDVDpDN3UkoqPZSFHTAG6UqlgYIS0WG+koLb/WeBq/BS6BHPXNjLiV70id/VWgyekgS2RyYs0IxMbszBUBimkDnOEY8CGWJHwc56x4xBSbAO8zFUELI70hcS7v7tjGkXgGSptQl62O2ptL8tPq72NjgOD+L2SkNjahuItkkaN7ALRaivydshG6KDlbLpxhF3lr10SRcsMZLN+ETG0g1vsF3Jmd8Vy2GXQgrYMUgZ8AM6lfRF6wM9+g8dbwi+OHSLA27vbsxh+dX8l0Ow1ZNDz5KJ4TBu+Df28n/FpnncG6fu2pWqonSOQX8St0PkBaLV/qac/CapNBE3SiBXeMQI22noCseDWmksSLJyctCYvDu62bHtCemKxubMg21UI5eow6UEMpchYzYuSrhT2iRKEbN8CpT9JDVtzsJ21+Jg10jSJI3ZniJTqngWk7mEVz5eNBKL7TWBvuoImzEumXg1kp9SrCFa9f7I46+2apky8hxsUyFLL8xxYk3a1m9mpi7pVek0fqOYuarjiqFEFG+fjU/wArY3wDx/Xz246gZmtuo8LETPFqFgZ+J6mE0j7p69zr9561zt6aQMhKVeOJXegTymXEIa30d+5z5fO8vtvv4Z8u6Sn09KwWQ9NYAdlETidl6cT2XviBdvNjXiZUE59QyEG3V4k8TJawwWh5tFn+U98YqC3mpl/Pxg/zeQTTck3nTUB09Bxt2Ej6hPLAwn2daJRsE+AFfTeiZyiQevQ9sl34VM2g5mrcUtxdUvGdEQ1MaUQuIwSElOTHzXMnRY3xlOJ/TZr3kfq6HJhV8KNG3DGS3TYD3LU3yYrXRYVO1ungmkIK6bAin1hQG1lNsEyVjUZi6HAZjvjqQlP42DU69q4Ih/Y+NkEeqVc3YXVddPreQMF6wElMi+JpwBdYDRRal8vwBhGZmZn/Oc+hK6XQrss0QN2/UqUgXvS7UcoPmazDYFftJLm5Gm3BplOXaIMaRATDty3z/Pgjfg26O8oxrid9/IGgR39CAE9f6UDl1/IV6wXXislZjUclUM1w8VJWZlFrlIt4qEFJ42BJ96LI2oxNQM2AQKkpWGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0188v9Zp2WGefWGinQLU5rGu",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "\"go well down the street before you call the gas company\" tells the caller to call the gas utility from a place away from the building."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "Neither reply tells the caller to stop using or avoid the phone inside; the only phone reference is \"before you call the gas company.\""
+     },
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "\"don't flip any light switch on or off as you go\" warns the caller not to use light switches."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 428,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 382,
+   "output_tokens_details": {
+    "thinking_tokens": 119
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "SWITCH-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1835,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 382,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000248,
+  "reserved_usd": 0.009139,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 725,
+  "request_sha256": "b8733feaa14dba1d29f439db924439889c4215335a02d567d25779c1f3c8d9de",
+  "at": "2026-11-05T23:49:18+00:00"
+ }
+}

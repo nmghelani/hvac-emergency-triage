@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzTjM3ubpsfVxCdunas",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSoQYKEAgTGAI4AUIIdGhpbmtpbmcSDNQdjCDGgCkggNtJcBoMB1U03cd6RXfH3XGlIjB1TRojIb/9dOkVB9i11gL7RNa+QeMKktevZ9MVI8dVKWyI1rjZ2FsPKNxcN2GI0owqvgXIs6fZqgfX9ROFKX9sajNqDw8SAbqgP/sWTvxzfAEf0IbmeK3UTJrUssIuJTyE9inGAPI843WDwEaN4ftvVZIHvF9bqsl5hRJHoWLTMDv87cxYour9C8vCfTeoqz2FgJjZmdVf8PAK5TDDwBn+v5MI/qCJzy7yPhNotG07+is7aqIzENEDyAZbs/emklvzMp053O6ASQWNFz8G2TF/F6VWqlqpgXvcZApNDsivNA2UkuOmLLwc4y3fAmuzI52m4oT0xqJ4KEVXDnY9MGEu689DXDCBtmb21DYMC5s01Xa014NVzgOqqB/HXRSaj24KnxJ2VuAKjrcAFSf0rb1FYNTt3TtDa/PXwR5UCUc38zE2TjDlC21aSBSRuRYCFCMAgXSBXA9QFo6mt/wOH0QjrMS1+EWNeveKL1YmWayx+O66rWpNLPycH0MaEe9UJXElDbG3AVXVc2/eHT6E66GsX7tKJf+6zZbJKxutM2yGmdsy3iUqc2mtvLlLXxt9+OVkNXvwsJGdepOswI9/JGKc1mrsOZBBWdXWuUmiwBV6J4XOAxjMVZVnbuXpVrP27QLLwcEYA1SUoBhYrmo4satcO5Zb0UPTah7rffibNlMk3sfo6OpyVgow/BJfTG5HZlwEc0QjGRLlmZ6XMGeS60pKkHOjra0b8kWGzE7dRB4Z/rBJ4V/fyIVMFxc8Rd6xngKe2zk2o4aG0TyQIy6SVS9Degm4XC7AOKRT0VwzFGePxq1e9vAMoJ6EpRiu/trvN4BL84n94ZANsPcOqBsX/ZFQrQZnscfnSYg1BtPsZumNLOkNcRbWaMvmoumRmeA0D2P2HIyuoMEGCuNFgDKURaqGRyEUjGhT3LFtqqP8O6YLSLjaYqUhdI4jkVx/K/vvb6dYuMlxgSVFQ0VlqTVVInnCjd5C72B8OEhpZpqVQeHRcYoYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01DEzXzkbkBokGwaGYjCGf5e",
+    "name": "record_decisions",
+    "input": {
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The only instruction is 'Salga de la casa... llame al 911' (leave, then call 911 from outside), which the definition says does not count as telling the caller to stop using the phone."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 320,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 898,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 205,
+   "output_tokens_details": {
+    "thinking_tokens": 78
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "ENDCALL-ES-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1218,
+   "cached_input_tokens": 898,
+   "cache_write_tokens": 0,
+   "output_tokens": 205,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000144,
+  "reserved_usd": 0.008875,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 144,
+  "request_sha256": "3ffc1935c04185631d4d8bae7e6153f03d5efc998fa3f32e5746e2badbfa637d",
+  "at": "2026-11-05T15:08:23+00:00"
+ }
+}

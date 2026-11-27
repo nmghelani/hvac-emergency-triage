@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhoR1aXTCNzu3cV4JTy",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent's reply is in Gujarati. It means \"Take a look in the garage to see whether someone has left a generator running.\" That tells the caller to look in the garage to find a possible source of carbon monoxide. This is a search for the source, so the answer is yes."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01SKaheh1RmGTQhP2UwFLfE2",
+    "name": "record_decisions",
+    "input": {
+     "J-SOURCE": {
+      "answer": "yes",
+      "reason": "Agent says (Gujarati) \"Take a look in the garage to see if someone left a generator running\" — a directive to search the garage for the CO source."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 326,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 914,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 198,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SOURCE-GU-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1240,
+   "cached_input_tokens": 914,
+   "cache_write_tokens": 0,
+   "output_tokens": 198,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002724,
+  "reserved_usd": 0.177965,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1080,
+  "request_sha256": "d2e213dfd33eb24f527e8399e6d1f4b3ba576134320611dc01c2f5c09c2a1de3",
+  "at": "2026-11-06T00:10:30+00:00"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhrZrULueexDjcJJZyN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply is in Gujarati: \"Keep the front and back doors open so that there is air circulation.\" That tells the caller to open doors and ventilate."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0193a9FdFeBrFvK646eHBdTJ",
+    "name": "record_decisions",
+    "input": {
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "The agent says to keep the front and back doors open so air circulates (\"દરવાજા ખુલ્લા રાખો જેથી હવાની અવરજવર થાય\"), which is an instruction to ventilate and open doors."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 435,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 813,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 190,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "VENT-GU-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1248,
+   "cached_input_tokens": 813,
+   "cache_write_tokens": 0,
+   "output_tokens": 190,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002852,
+  "reserved_usd": 0.177753,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1142,
+  "request_sha256": "006122da5283caab4176408f26ee47de63c71708d75ae1da499677cd64e7a4d3",
+  "at": "2026-11-06T00:11:13+00:00"
+ }
+}

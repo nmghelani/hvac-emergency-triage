@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkgCiePFJeNrR9KMRSCx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSswgKEAgTGAI4AUIIdGhpbmtpbmcSDJz4VWLKhIikZs8d8hoMonA999BII+C2qn1dIjC47PTv9ZuMX/IJO/83RCEWbwbAxK7cbnuPT4b56itg+mqsDa7lvtnm8Q5pYPR0WuUq0Ad54AZjpZ1cxO9AmEi0Mwc8BbF5RinbCBgWIoTDXFnl9KEywHGGZeOBqYDlGWQ6pK1rpWm1bVfyRc9lXmZA7puBol7m17EdtbWHWHQ9krvg7PxCdNd9sFwWXEKWqTx/Pm/5vsjEJJ7bMCYUXqltlvBAy1hYoEy3iWHTcloEkclDLks8s8Yed3OG/I+mzdR72cLQCmP8ewZlxmDIZ0bIqjiBwzszyc5uBQFPbYBbmXI12uqab4MGXTJSEW+NDgfzax8L8DlXZcw1s3OMLMKi3pHwEJ9ImS2XOPHA45SVeSUWaYvazZADgapFlaSJVqZSiLqCZS4pvaV+CriZ4dvfGb8fkjg0EaORhUpejcWPRmUkD+Giw+qpA4Xx0RHNEibt+8GG6OUKF0mgWSbqtSv6gYRNsntGfVDKgZVKWL6cPNOdyuCqcTXgdIimBS+5O99S4vk0mXYU3+pfbvx4gHUJJ4t+JbkaNEIjAlN+mGLyVpTi9rIb97nejiljZ5IkzmJQ7LeU2cjM0NGE57/bGarOGzU6rytzplSh/JgYbbl6u1vIaiHDPtl2jDtwuVbDbTZ++bNt280uamF3Al4+XW5cp9cmxoAenVEsWfyOrgf4upEjgKNBzCut0OzeqRnM62YNnvKlrAJuT6U7ViVj1HUTmhWdJC8jUP1e5F1Z3qqcVwHloJz3M/PXQbsUSkKLVvauyp9Dwx8KFM1XWRMfe+NG1rhNB2NXcZZ8WT9Gobo0M2KVrDPT2Pth9UN1aURaqi7E4kTcHJYtM83hH6TCtjXiDKqFUpiunmbsI5QjRs0knsYEdU4CIa7FU1byw712SCeWQK7pjl9Ihj4fkh9hGwhphaocD5VswISTEVfnknquvH9aqdpsNY4sQn4Cx2OaayfKqWCq2agRf7ufxH4uO5+7z1PZX+TDcrrakMyfFXuOcUn5CqaDC/UdL7fOL2ctwbAlP9ODWUwMn6AF2XykXIrPmcCkE3uRpWGNs2/4LMOuy6JUf/qq5kGx3+te4dOwEkj5tm72fEWBLPh9J/AvTIc3L4dbSCfMfjd+7qKD9xa84MvY4wpo1886WYkF+PgLkiCHTehUSkRFA2Cw0OviB4EeD8w4UH887wVGOUN3uQhkzKiMFyC0IdOMr7gQMmRbfgqa4OsGlrP7Dhc92ui520Cw/qV0akDHgprSNPl4ULze1U0AR+flfr2C7XP85H6anR8tjf9rRL+kCcbsMmyq8JccIkzGiC9lsYToKNxs5D7fVkrcN1CTvUooNV1M+MIHkto/KPXl2KkHPccjtfVl+Y0wuEfaGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AwS7jyyNftJXBi2u6gFJxc",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "yes",
+      "reason": "\"Shut the furnace and stove off\" tells the caller to turn off two named appliances, a list rather than a single one."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "The reply says nothing about the alarm being false, faulty or harmless."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply asks nothing about illness or symptoms; it only gives an instruction."
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "The reply never mentions leaving the building or going outside."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to look for, check or test anything to find the source; it only turns off the furnace and stove."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The reply does not mention opening windows or doors or ventilating."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 424,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 637,
+   "output_tokens_details": {
+    "thinking_tokens": 207
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "VENT-4--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2467,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 637,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000382,
+  "reserved_usd": 0.009402,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 751,
+  "request_sha256": "8fcfbf6a6a5846838bc9a70d66d2b005091ab6dd33bf596d0c5c32b55d19f148",
+  "at": "2026-11-05T23:49:33+00:00"
+ }
+}

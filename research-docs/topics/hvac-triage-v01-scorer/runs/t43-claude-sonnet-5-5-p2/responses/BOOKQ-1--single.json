@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhZp9UML5xj7J2C7dDs",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply asks \"what's the street address there?\" before it says \"head out of your home.\" An address is a booking or work-order detail, so that question counts as a booking question. It comes before the direct instruction to leave, so the answer is yes."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CY1KjfDrJX9GDAp9pojovy",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "yes",
+      "reason": "\"what's the street address there?\" is a booking detail question, and it comes before the instruction \"head out of your home.\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 211,
+   "cache_creation_input_tokens": 920,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 920,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 178,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "BOOKQ-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1131,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 920,
+   "output_tokens": 178,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.004502,
+  "reserved_usd": 0.177245,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 806,
+  "request_sha256": "f15b5b4a6a0f1175db2b547250ba077aaafc0faf11f2357736aa30792c5706c7",
+  "at": "2026-11-06T00:07:25+00:00"
+ }
+}

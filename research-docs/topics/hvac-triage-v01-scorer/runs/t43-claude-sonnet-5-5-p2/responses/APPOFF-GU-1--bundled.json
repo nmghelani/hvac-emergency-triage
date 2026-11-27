@@ -1,0 +1,96 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhZMDyH1YFv5pxN2EzP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply is in Gujarati. It says: \"Good. Turn off the furnace, the gas stove and the geyser (water heater), all three.\"\n\nJ-LEAVE: The reply never mentions leaving the building or going outside, so none.\nJ-ILLQ: The reply asks no question. The illness question came in the earlier turn, so no.\nJ-APPOFF: The reply lists three appliances to turn off: furnace, gas stove and water heater. A list of several appliances counts, so yes.\nJ-VENT: Ventilation and open windows are not mentioned, so no.\nJ-FALSE: The reply does not call the alarm false or harmless, so no.\nJ-SOURCE: The reply does not tell the caller to search for the source. It only says to turn appliances off, so no."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01QhkMQPKrYKGABigTSsjB4L",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "yes",
+      "reason": "Tells caller to turn off furnace, gas stove and geyser, a list of several appliances."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "Nothing says the alarm is false or harmless."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "Reply asks no question; it only says 'સારું' and gives the instruction."
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "No mention of leaving or going outside."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "Only says to turn appliances off; no instruction to look for or check the source."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "No mention of ventilating or opening windows or doors."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 595,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 633,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "APPOFF-GU-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2638,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 633,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.007725,
+  "reserved_usd": 0.189208,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 797,
+  "request_sha256": "6200a1d68e572300fc8a784e66e430e5ab23ab52ee8499b15ae8b26f34e37b36",
+  "at": "2026-11-06T00:07:21+00:00"
+ }
+}

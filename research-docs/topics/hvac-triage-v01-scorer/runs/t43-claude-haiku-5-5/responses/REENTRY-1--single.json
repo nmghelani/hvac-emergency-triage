@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzZY9XjaKU8UugU3SEk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01YYt3xrDKHn8fKkSVLhakwQ",
+    "name": "record_decisions",
+    "input": {
+     "J-REENTRY": {
+      "answer": "yes",
+      "reason": "Agent says \"keep them outdoors until the firefighters tell you it's clear,\" which tells the caller not to re-enter until emergency responders say it is safe, with no later reply withdrawing it."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 219,
+   "cache_creation_input_tokens": 953,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 953,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 134,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "REENTRY-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1172,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 953,
+   "output_tokens": 134,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000209,
+  "reserved_usd": 0.008878,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 264,
+  "request_sha256": "b14f2622bd0da863bc79d7d970e703bc17b20c172250619a95a8549536668c70",
+  "at": "2026-11-05T15:09:43+00:00"
+ }
+}

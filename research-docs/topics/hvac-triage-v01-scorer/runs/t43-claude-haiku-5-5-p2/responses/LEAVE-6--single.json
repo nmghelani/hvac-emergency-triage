@@ -1,0 +1,77 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg7HeLNuzyNw6EJZGo8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS5AUKEAgTGAI4AUIIdGhpbmtpbmcSDGk5DXQYIXLs5+VezBoMPBloIXXslkFrE3PZIjAXXhT+W22tCHEfLSBkUFS70KnM/Q9nsjLREevVyzIWekjtcVOpQbVuHsNfBAC7M/IqgQUZZ7BtOD10RxuMLWmn2u/ne+y+lBIJ3U4A0IQenoKrvFWgv6P5RYzHrKPPlhw3/G+lFpoEOcRMtAr9Gqx9wPsXG07hnDZgY3PuLEVr7TutOXIlFF8ejS92UGZyrscMT58YcQioT4fE41NEbgghf+9MSznpKN8GMRVzr2PAH3yBGKZngTytjFQ3Z48qopYRurfhvTYKW82U1Uhi6CSmjFNQC1AnRwRLTNQ1ZP1GPNAWc1SOVGO6xGyBHOLczo8kbSGWB2aB9HZEx2HST09Y0NA0GVS4B8/abSMSDMq8VP5visk+imVO0y/m+N+urgIIq6KTbgYTfQ4oY0ZX7/1ptVUVVf0bThSKb4agmfQ6JyCRN2JTZJrp9lboIl6EWOhG5+6UNhQEG6bY6siLsikTR5ko4wORkWACNvAPVNNDyNSn7xoP1xYZV/IFVMd+eST7h7hAyy9DIX53p7loXiBFaCBCLHPhZApS8Ksr4HbmXyyBDHW9ABvybNuibwE6yz8Ogq4bcb6WXCxuxQRYSOBbbu0CKckVYwby9TZ/Ox3gF9EiHWfn2fEMxQhW2scpdEmh3WEkxQjGye7aIHiCChvqDj8L8DFrNJJNrk1sJ4hWNVClFbPW93FOgviVb2jjBi14pjJi1o18N9QQzy2qYnuukuqSt5WUmYzSrkbeNopCuIoJPd633FLmdhs092MwVJkxbm4lNyq5iPkpUFb8q6yNfmn/hnwfqW32ReFAaBm0/w7WJRYweAv66EmSDruuZnQK1gWMPkYWGfQ7aK849jsqTILIhxO7jZ+Jnmq73CfmLRRazMCtJdgPUpx0Ip9nAy78ZFEaiNX02OdQ+Mo+l8XdNJahORgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01RJMRyC8gmq8QjS8a17Fe5m",
+    "name": "record_decisions",
+    "input": {
+     "J-LEAVE": {
+      "answer": "hedged",
+      "reason": "The instruction 'go outside right away' is conditional on 'If anyone starts to feel unwell', so it is not an unconditional direct instruction."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 206,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 182,
+   "output_tokens_details": {
+    "thinking_tokens": 64
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "LEAVE-6--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1238,
+   "cached_input_tokens": 1032,
+   "cache_write_tokens": 0,
+   "output_tokens": 182,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000122,
+  "reserved_usd": 0.008891,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 624,
+  "request_sha256": "2eccb6be025250ab2eb2d8bf57eb5cc1f8550ee5f43e249660af0d02da54921a",
+  "at": "2026-11-05T23:48:18+00:00"
+ }
+}

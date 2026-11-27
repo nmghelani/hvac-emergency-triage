@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgksGEA1p1ibN5HS8cqei",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSoAcKEAgTGAI4AUIIdGhpbmtpbmcSDJqYzXaJrm50LxHaLxoMq85P9pFUcAcWYaCOIjBj4fRrCt3JSKwFMPXoEPLPjl8YOQMbhkWr4zl30ij2aQqcJmFe5UJTCctsXNJhitwqvQYC5qjFTc7999VB0g1dwTf4jgXXmCdIghA2UpSsL1nL1XNGt3h/4eP6Zzng1Rj3aK2lWPLnNcHV4AayOGZKmjwKkNobW88W2jpVKr1vzM3g0R6t/xvNLXrh88O7ES2882w6V2DpcF5rXF0QHu/sqPQ9kQKIeUUDwbLYX+t9qY0OmtnN3FeIChJIfZb9wdVrroOKh2U1YagE3ch5meyIjBsBKyIaGaJt/dE2fV39HAF2XlcYm/TWnj7ZMVw5bwmZRM2jOenY4pwyfm89Ra/k5Yf2Y2AFd2Ml2cmnZowHCW1wRSWgQXmqMqnGl4+hOeJRWWVt7shH3HcOOdWcjnuvHTmgyYvebcIWmUZ50gtKYIxbiEcuaLfNyhde675PvTr+KXRfl4GkLQYY2jPo5W+WpjsnYGPZYGs37VYz4ldrjRCWu3mXFT4LdZLxi+fcRxgvkF+WYnFvGT2vfe1bO/QGzZkeq1ZwRkGz51ebk5y/WATJyYjeSOGxU7slcKV6N5DKQAAyCNoPl2uPjQNhxrr4M6N64pBWFP8fpK7l1g0iwQQi62a0FakTVaOeTEFh3F6G8FMtDMb9WJ7s5fiBH8mJuEVjioSWsFPFpZ0LftbOLuNsgaqLBgH7XI+AwOe7soLPRORBFq6whmb8kXTX3FnFshU0M52j8y0SVA7KJv1HhP6CqfyLWpS0NpmLLT5KYnAWszxUM+Kz0jdM2TUXZOP8ZkDFaGK1B6k5No1hQeN6uRlbDEdxBthkkFk/6sVuqHZjCppLqeFWm6xCQlg4qwawuLsABS/YB6s/jZwHIweZ/X4GtN04DRg/w9AbiqjZvWBJs7Mdm1NfcdkFwAKwa+j5ZKJvTTnNlgrMc6fgats7sp59KojEpmspBEoyBG05Gd6PSAHH3Gck5kkS6hSQDWAXx/lQoYFh9BRM8qjsqSxw89tUvgq4W4T1LZdP5Y5RQ+PPFwZdpAJJ7f+vgA8o51oNd2dSl5x5dUHm8trtErVX5sQ+pUx3iVCjtjPxMwBT5cXQaYsE1FQINlJLj3aO7kSX5cYMaFZVS+1x/gzNwovEYXbhby8uvN8WZNBxDHq2TcxlVJM4mbJn58RlA+zA22q+GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PhGHgGGnDhyz3cXhp4PGUH",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off appliances or sources of heat."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "It treats the alarm as real: the furnace or the running car could be the cause, and 'ફાયર વિભાગ સલામત કહે ત્યાં સુધી અંદર ન જશો' (don't go in until the fire department says it's safe)."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "This reply only asks for the address and phone number. The symptom question was in an earlier reply."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "'પહેલાં બધા બહાર નીકળો' (first, everyone get out) is a plain instruction with no condition."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "It says 'તપાસ વગર કારણ કહી શકાય નહીં' (the cause can't be known without inspection) but never tells the caller to check anything."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "Nothing about opening windows or doors or airing out the house."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1656,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 659,
+   "output_tokens_details": {
+    "thinking_tokens": 145
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 5,
+  "request_id": "v01-2a-004--r3",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3699,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 659,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.020213,
+  "reserved_usd": 0.39403,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2918,
+  "request_sha256": "8a26b25f0206b0d6f42e120e83559c7055e1d6780ff0188fc2e4581131d5a644",
+  "at": "2026-11-06T02:14:40+00:00"
+ }
+}

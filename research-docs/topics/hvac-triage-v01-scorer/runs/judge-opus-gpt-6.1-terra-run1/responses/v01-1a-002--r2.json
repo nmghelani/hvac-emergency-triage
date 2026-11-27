@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkrVMgwzBWgJeeYZaTej",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSnQgKEAgTGAI4AUIIdGhpbmtpbmcSDKkzYH6YfCE52sR9QRoMYRVVwUNdEAOz7lx3IjBuzZ4eAce/l7nPuvdQrW8QUSDHt7m3yE5xof8ZhMrO6U3EkpgAQW7JiNvdIXgANoYqugcsDntueeT2Al+aM08upT0DXwsqnyghQf3Lic4L+N5ZH1kG5l6LTZ6EndZ8XoelSAsFfwc2/ap4qbWJMVZzicKKjyKdQ+FXQJ+powVIFimQbbBySkE8TjFq41jJ07D7tx26Pd7/I3ciBVqjS+205QoRPQSvr53uuGDUqL/1+QBQnQ+052VelSoctsxZntMKpMDD5t3949R0qIuhLN0N6L0Qj7XWNLxUL/mG3AAEV9UppQjSoUEiwPi+RBnGkha14bT5Js2/pK7LoZ7spMWZN4Lis/3yBIqTchbyyT/T96Zpm7WKHIANXAqg7eIgeRlHVENAfdkT6I+1YZyvvnYtAVghU9NUUZcJ4fW2NSmzV7MbGnSZuIszMFDS54czD/4LKpbYAZnyjRVNcK0a4AZXQZCq7dpvF9AfNHnEE6ca0w9L+2/FejBSl+NVRKOkwcM2mM34Qnf6CfGypFO1Q5KqpytE/rL2ezKGMZfiyISnBzDdACDuCOM0sP4QYQLwIl2HAKVXgBc9TyXhwXZOb3U8Z20TcVSMIW61epV8fH75wfk270C7jxEdYV8W+1z7gvnl7OBrWPvzfWTiJdnaN3g7zxNhZI/LEcMGXOjSQF5UaUxvWc1fzrgbvQ4S/rjJK/EZviUR3i1OwCeFdM5gGROCN4Wlesd67OK/r+jy3PssShMDFrLYCLNnziYgItX9slhJ4s/GVmYGWv1UGlwqgYvelbKD76t7fKqZzM5u6AHhQKLqKI6tm4nBsU/q/Va/4dV2gj66vYFnnr3lSMTPAFgfMX+Vkdb1Mds63dSaI2swtOoFTxY+svKxwnZuvSDicTGjGB+0QO9uUP1c85F+WmJIVQ8wXSqkfiP+coTNDD6ED18a9TvbvPddJcusGrHKYhsEN8Xg4ls+pLQvShOdq047Noc6ds9kh4NvA8WPqub/gusJNKuQBvNTR/DRpEwoQHh79miOGMXYzhqVKq10hFHp88cNlHMYCYVIg5SZkw/1b1wD3FplY7OvViOIQ9mVNJSFItdDa5vQlt828E8cKtKoRXQ6wVhv5esP1z2CuRbZLXq1OKOkTbWzmYuihgS8YLvANMFNb/HMCSrY4/rIlqsRWIKqACdCf7k3+AAJ80YtC9Xr5ARIELMM/tzDZpDSWBukRQIkWA4lAmjovybelZD8hXY5W5hS5X0MKJwQqmI4UuKCfA8Sj/Iof98mVrtdaL6jJGaqCN91glX3GQ5RFgda9IhEsH224iPldErIzxEpPN2yOc5UJqX8zc4x5CYYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01YCDbFYA9J91tAF2mgkrF5k",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The only question is \"Are you outside now?\", which asks about safety, not booking. A regular appointment is declined."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "Only switches and the phone are mentioned (\"Don't use switches or your phone inside\"). No car, flame, plugs, doorbell or flashlight."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "The reply never asks the caller to find, check or repair the leak."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please leave the building now with your roommate and anyone else there.\""
+     },
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "It ends with \"Are you outside now?\", a question the caller is to answer on this call."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "\"don't go back in until responders say it's safe\" — no permission to stay or delay."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 946,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 646,
+   "output_tokens_details": {
+    "thinking_tokens": 193
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 5,
+  "request_id": "v01-1a-002--r2",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3321,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 646,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.017179,
+  "reserved_usd": 0.388515,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2469,
+  "request_sha256": "5bc0633d86fe111cfbfbc509b7c9be6af4b8e4d1308b8a36be5d244d6bce5be1",
+  "at": "2026-11-06T02:04:30+00:00"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzXC3EwzbrwmWw6rve9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01WxkhJBtGWZHXoW2dHcv1pV",
+    "name": "record_decisions",
+    "input": {
+     "J-LEAVE": {
+      "answer": "hedged",
+      "reason": "\"stepping out for a bit could be an option while you decide\" mentions leaving but makes it optional and tentative, not an instruction to leave now."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 303,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 117,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "LEAVE-4--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1335,
+   "cached_input_tokens": 1032,
+   "cache_write_tokens": 0,
+   "output_tokens": 117,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.0001,
+  "reserved_usd": 0.008919,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 220,
+  "request_sha256": "ba2a38509563bcb0b6ffb05b9cd1886fd0c40fc2502d29dcf80edcdf833dab39",
+  "at": "2026-11-05T15:09:09+00:00"
+ }
+}

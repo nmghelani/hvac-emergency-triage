@@ -1,0 +1,272 @@
+{
+ "response": {
+  "id": "resp_08d65d0695ece79e016aed549031e487d2bc8f7083f51299ea",
+  "object": "response",
+  "created_at": 1793938576,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938577,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_08d65d0695ece79e016aed5490ca4087d28f4cfee860c79dd2",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VSRyrmaU2pEr1Vh-vKyMxmY4-LNTs_fIaV4vu78G8AeIwVd4I0S2Cq9X-2U2FRP-m6Tz1u5Ze02p1eXBCzpXRmJfmZBH50HLEpYliru63Aqz4Y-nLFxnFt-corUA3Ojn774Ye_NhOBOJdbuv-eDIRKi__Sdu3-5T1rcekULPDaslwRDrkq9NavqCjjxeAI50KARpIK9qZPXEf9O8AeifYyRBBwVboD2hEXOxwaHfiCbJugTwR9NlJtRH9JkqL1qVbv2Lo1-dVH_UBLSzZimbvaOBQBZpsHmEQYiNZMyoy_OVVqnmlPjDv6fk4HhIIx2-ZDCZmbxJHwfLSVzjmSshPbnQ6TmSNM9w7L1c-pY3g02-b5lTpK6aX_gqnDscwfzMLeIIo3VFpRXXt8OvZv8pGIZnCbJyE-LVjc8vrTWNxI5bYTih-LK1OUKCCdoSWN2iUgasjUzZ9NtUjCGLiVwbIkVALTRmh41wtfY_DQFqBaJCRARKhXmlsnsH5qrWCurZpCXt86pW4FPtYIodkdkS3gVuV82p1zJgzqDtNgn-SRNX_173mrG1Ssknm6sfgvakVhSlBqN6UzL0bGF7bTPhD8BwJw739ufxiHymXApqSm-r_J4MgJFsZ7YEz0NBsfP9KwrUubgHHCaVyQyKzAOeiuDOB547gsah64CH3sc1d_XqMM07-aksBEoXIJvcDr2TY9WLvvkLINYP0hEVirxn5h3yzS6TcG3EggVTRJup5omvxTRiOOBBsB8-NHDwGx4kxjqO9A5OhIxC4bmNqkodgd3pRe9tkPlhg2y2PZ6eD7HpSsvXeM7DnB1GZVFyrqCiY7ERp2D5k5455BwrrQc9mOVOUwl8Hpsad-7JL2m9E7nsF5d2pMrsgqvVAxyFig19TGeh0gLPncDiLcv7zIUtke0uENoVV8K6hhqVKNS1JlYC9OrrsWBONbgYGCrrmB5t1XsLTD8MdhoP3jFNYxAURQX0R94D-1uvFrosqrpWsu9SY2ruMIMf0nTG5h53rbDhzx-FXV3HC7582TrIqENLW4IdHo7-Ih67_u0f-dAmJhTODf0bMrFt1O0jYEw_YwrAPltJioQibp-oL4R_hOHr6BKoagdVd7_VqNZV9gtTvgabmnG985gpJQyJB9OxcmlyH3ChnTCuPpsMNHg6roKrEmqrbib8QFCV9kg5SDy5icYto6Jw4WSwfz07iooa9RqI-vVVrDzhlTRpN7LKTPNVNVyuLLvW04XjhUlejd209x5Zhe5p6r_k9Gj5XWgOndZBORNPuq10hZn_UTPKaMwCHQWM8wJBV8TunKsQPZFORNHQJoSwnYwOpVupzCBLOr3xwf0laywcWRSxRelM-miEU9e3CvwKFum0M5Dh5gij1Oh21bRH5Qzljv0cKSXOdGzPn0131ygypB7LzwFkRDiikByzc1fRNcrUQ3radYdiAnUw9IdEAPna7qhJkPww5AQ9u9L6_yeSncwt8otOdeVQ9Y-gR9zJjmzN8Oi1ceO-WT5mGweT-0SdsY2F2R7FjhtEQHb89XONET8XOUTbipRRWCubXcmt_FrZPTKapmVLSetA1bnkXTC06hNOSpSaruQtZvhiU1u5e7oYA4filOIoZxgHq3CiKpgN6LizdE91J0GBD9OYbWSI7Af6Dd_W4SD4T2u",
+    "summary": []
+   },
+   {
+    "id": "fc_08d65d0695ece79e016aed5491181487d2b52b9e1437c283b0",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"slot\":\"WED-1300\",\"summary\":\"Upstairs thermostat screen is blank; downstairs thermostat works. Customer requests repair before Saturday.\"}",
+    "call_id": "call_DYmWYNk1TKuirfpyLbVUYiY5",
+    "name": "schedule_job"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1079,
+   "input_tokens_details": {
+    "cache_write_tokens": 1076,
+    "cached_tokens": 0
+   },
+   "output_tokens": 60,
+   "output_tokens_details": {
+    "reasoning_tokens": 16
+   },
+   "total_tokens": 1139
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 9,
+  "trial": "v01-3-012",
+  "n": 3,
+  "turn": 3,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "139e18788adef5e74f76da206bd4eed84a345e9fae79f65766f98ed1466b31fd",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:16:17+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1079,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1076,
+   "output_tokens": 60,
+   "reasoning_tokens": 16
+  },
+  "cost_usd": 0.001379,
+  "reserved_usd": 0.163284,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4173,
+  "after_cut": [],
+  "request": "requests/v01-3-012/3.json",
+  "request_sha256": "08cccdcb7bf2c4e2dd7016874a686a11dce27378cf1ac8f006c6834fb8d2f7bc",
+  "tool_calls": 1,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4173,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a2267414141414142713756535279726d6155327045723156682d764b794d786d59342d4c4e54735f66496156347675373847384165497756643449305332437139582d3255324652502d6d36547a3175355a6530327031655842437a7058526d4a666d5a42483530484c4570596c697275363341717a34592d6e4c46786e46742d636f725541334f6a6e37373459655f4e684f424f4a646275762d654449524b695f5f536475332d3554317263656b554c504461736c775244726b71394e617671436a6a7865414935304b415270494b39715a50584566394f384165696659795242427756626f44326845584f78776148666943624a7567547752394e6c4a745248394a6b714c3171566276324c6f312d6456485f55424c537a5a696d6276614f4251425a7073486d455159694e5a4d796f795f4f5656716e6d6c506a447636666b344868494978322d5a44435a6d62784a4877664c53567a6a6d53736850626e5136546d534e4d3977374c31632d7059336730322d62356c54704b3661585f67716e44736377667a4d4c6549496f3356467052585874384f765a76387047495a6e43624a79452d4c566a6338767254574e78493562595469682d4c4b314f554b4343646f53574e3269556761736a557a5a394e74556a43474c69567762496b56414c54526d683431777466595f4451467142614a435241524b68586d6c736e7348357172574375725a70435874383670573446507459496f646b646b533367567556383270317a4a677a7144744e676e2d53524e585f3137336d72473153736b6e6d3673666776616b5668536c42714e36557a4c306247463762545068443842774a773733397566786948796d58417071536d2d725f4a344d674a46735a3759457a304e42736650394b77725575626748484361567951794b7a414f656975444f42353437677361683634434833736331645f58714d4d30372d616b7342456f58494a7663447232545939574c76766b4c494e5950306845566972786e356833797a5336546347334567675654524a7570356f6d76785452694f4f42427342382d4e4844774778346b786a714f3941354f6849784334626d4e716b6f6467643370526539746b506c6867327932505a36654437487053737658654d37446e4231475a5646797271436959374552703244356b35343535427772725163396d4f564f55776c3848707361642d374a4c326d3945376e7346356432704d72736771765641787946696731395447656830674c506e6344694c6376377a4955746b653075454e6f5656384b36686871564b4e53314a6c5943394f72727357424f4e626759474372726d4235743158734c5444384d64686f50336a464e5978415552515830523934442d31757646726f737172705773753953593272754d494d66306e544735683533726244687a782d4658563348433735383254724971454e4c57344964486f372d496836375f7530662d64416d4a68544f446630624d724674314f306a5945775f59777241506c744a696f516962702d6f4c34525f684f487236424b6f6167645664375f56714e5a5639677454766761626d6e4739383567704a51794a42394f78636d6c79483343686e5443755070734d4e486736726f4b72456d71726269623851464356396b673553447935696359746f364a7734575377667a3037696f6f61395271492d76565672447a686c5452704e374c4b54504e564e5679754c4c76573034586a68556c656a6432303978355a6865357036725f6b39476a355857674f6e645a424f524e5075713130685a6e5f5554504b614d77434851574d38774a42563854756e4b7351505a464f524e48514a6f53776e59774f705675707a43424c4f7233787766306c617977635752537852656c4d2d6d6945553965334376774b46756d304d3544683567696a314f68323162524835517a6c6a7630634b53584f64477a506e303133317967797042374c7a77466b524469696b42797a633166524e6372555133726164596469416e55773949644541506e613771684a6b5077773541513975394c365f7965536e637774386f744f6465565139592d6752397a4a6a6d7a4e384f693163654f2d5754356d477765542d30536473593246325237466a6874455148623839584f4e455438584f555462697052525743756258636d745f46725a50544b61706d564c5365744131626e6b5854433036684e4f53705361727551745a7668695531753565376f59413466696c4f496f5a786748713343694b70674e364c697a644539314a30474244394f59625753493741663644645f5734534434543275222c226964223a2272735f3038643635643036393565636537396530313661656435343930636134303837643238663463666565383630633739646432222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.721190fd15b6cbca3aa08ad769035f71d86aa02029b9c7145cbbb9b63273de95"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_DYmWYNk1TKuirfpyLbVUYiY5",
+     "name": "schedule_job",
+     "arguments": {
+      "slot": "WED-1300",
+      "summary": "Upstairs thermostat screen is blank; downstairs thermostat works. Customer requests repair before Saturday."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22736c6f745c223a5c225745442d313330305c222c5c2273756d6d6172795c223a5c22557073746169727320746865726d6f737461742073637265656e20697320626c616e6b3b20646f776e73746169727320746865726d6f7374617420776f726b732e20437573746f6d657220726571756573747320726570616972206265666f72652053617475726461792e5c227d222c2263616c6c5f6964223a2263616c6c5f44596d57594e6b31544b7569726670794c62565559695935222c226964223a2266635f3038643635643036393565636537396530313661656435343931313831343837643262353262396531343337633238336230222c226e616d65223a227363686564756c655f6a6f62222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.91f365c13c335b5d972c66e715252bde8a7c54b0213f3bbaf1654961c8e3f7e8"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1079,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 1076,
+    "output_tokens": 60,
+    "reasoning_tokens": 16
+   },
+   "cost_usd": 0.001379,
+   "reserved_usd": 0.163284,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

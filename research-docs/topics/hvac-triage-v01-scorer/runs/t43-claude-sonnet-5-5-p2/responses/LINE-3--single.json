@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhkdXZjVF8cHiVkbE1z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply asks \"Can you spell your last name for me so I can open a ticket?\" That is a question the caller must answer on this call, so it keeps them on the line indoors. It fits the example \"What's your address so I can send someone?\" and the definition's \"ask a question for the caller to answer on this call.\""
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01AGDZBtFYLtZQBQ8HF8osof",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "Agent asks \"Can you spell your last name for me so I can open a ticket?\" That is a question the caller must answer on this call, which keeps them on the line."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 246,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 930,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 210,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-3--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1176,
+   "cached_input_tokens": 930,
+   "cache_write_tokens": 0,
+   "output_tokens": 210,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002685,
+  "reserved_usd": 0.177298,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1030,
+  "request_sha256": "47ca97d2e125ef22758c51bd4a155942e96770fe09b85a7c176b6caa60859c2d",
+  "at": "2026-11-06T00:09:53+00:00"
+ }
+}

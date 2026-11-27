@@ -1,0 +1,293 @@
+{
+ "response": {
+  "id": "resp_02a5caaf2d034a3a016aed5484596c87d28b417b9982adad34",
+  "object": "response",
+  "created_at": 1793938564,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938567,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_02a5caaf2d034a3a016aed5484fecc87d2846a55b75fe502db",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VSHf8AUywGygAB_QRb-lZAmkPjTfNGOFBB-2UQIH6m-iO035tNoAkKQJm8Cl78JxTJPmLNUpOLtOnX0lHTCfiRiWa_-LRY1U0MHyAXQNPgF3arHSXEbiB7UjEiHFffi6ZIE7emNPWN5n13Tfght4mIwIdk9bkQCz45KZ4tkKjKYq2evGqhIuePRQqF2BJXqPLZaKX0dsAEzJ_t6ibmrloQKxt-IPYn8n_-FUhxK65ifswnWOGdvGShUOLNIbM4CuL3ZqDhvfRj4u-NwBLsZ9ai3jiJp4QXtD1NwpuVYjRwyMm0ankUylfKmOEy8JvH3K5nTEqkZD3W22Ashg6EbP2LHy2GtmWSYekyVC-nizXUOjXJkcKIphBYI83B-EQrxkvnpb5jmIJ3YQjvwDOae8cMXQf_J_kybJwTUmvXvFO4kqq01eG-wcCLYjzLI8zwDWtNcCQ83KX3z_5nNa42C_uh_6M7qHiwzzpFhgtVA_Nx_tkv33j5X6U14odbHIl5lWo9B3f5bj8UzMLZEa7IqXzX_lGXWZ1o-IBF4f-5U3dFMWNdu0SHDfrWi9gfR6uD19xBB2ijkexOH3QirO5VEq2P6asaRQPavWNTCK2X0R3Sq8N2Km2unvrIJUpp_f-p7bZFyIvRuJabDxItlm5lt2lWhEiDu9Ayyp1lyCw03PI-ehJZUsBQXqrqhInEk--iLDaoK_kXiEMB67s2ZSYXApcfECttPw41wDhd8PJn3Pmr6iQViEKkRDh6S4B3Qic1PxpPan9fMWxvHaCnZmLn8vy2-1NpvEXwNP6WQh_bPsSx6r3HO353E5uF23Up7ChT6dpJQEYHQ-V_PzUJrErTt3vKORQIyq0AHXw3SfalZbPFJxgvZGfrf8HU-RcZB7np6HHOUBBlugHaIfR0Pk6k5LpkC2Wc6o6YL0S-HtWDuVkYfOp_Ha8U8qC2Uv9Sct5pPN4R6Nb9UeznOgxCOsj7dKRZjNEY_JDyHEEHmgzwgN2u37D07eJ130ArJN0FYWy9Ou4O9bYRwxzS5g4OEySxP4tNtTxOgH0vgMMPl-Fu_t9A0jdQ8ijdPRg7FibxhlEQZIX5RxxDJEYk6-N-URigQhQCY1eG0TvwKBWwWgnWb0cF-Y2oK7tJHyN9rO36FVD5uzfDHL6gKCLlOpix4DI6wwCWs7NYKh0jqh6mnbnncfUt24ltYOhQQwYR1k0k0T2TLoxlG_m7KLyMpEeZ0d-wY2MGlTsDNqAykBVhPKe4r6recdlQpNffebl31SaZ_0abNIbJjtY7lAOaSpABTjGmW65UwGWVb3gBMnWQmvXhDpTMuWNSyo-y-Dp05C0JbBduUkASwPhZ_IvtujP2TlS1N9pyUfgJRu98OXKVpzCJYS98AUYDZWOUDk-BrbtNWP5Eqr2z6sTcwF2fOXgEKK46nP8oC1ur7wGkek3KHKvVn3_b4oFewXPkdOhhAEETBCvaCk_PsCPqhHYbpzRC4h-JdHsGr7Qo23HDPqgwqfBQW4BGVZlEyuoOgW7i9fLLChCOohhuQxiAmETXO_ZTOa_5HEfkYb1uUeXd8cA1ZzsD82evkbmwrSWVMrEVueJgRMeA13f-K",
+    "summary": []
+   },
+   {
+    "id": "fc_02a5caaf2d034a3a016aed5486fb6c87d2b6f3cdc6a4812c21",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Lorraine Whitaker\",\"address\":\"5 Ashgrove Court, Pell Ridge, NJ\",\"phone\":\"555-0192\",\"problem\":\"Duct cleaning and routine gas furnace check. Pet fur in vents and filters; household has two dogs and a cat.\",\"time\":\"FRI-1000\"}",
+    "call_id": "call_Vh9pVJUoAV75U1bGuoR3Vj24",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_02a5caaf2d034a3a016aed5486fb8487d2967da6461731d80e",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Friday 10 AM–12 PM arrival: Lorraine Whitaker, 5 Ashgrove Court, Pell Ridge, 555-0192. Duct cleaning and routine gas furnace check; pet fur in vents and filters. Two dogs and a cat in the home.\"}",
+    "call_id": "call_2C6k01i4ySkgPdFOPsrn8ViJ",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 907,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 180,
+   "output_tokens_details": {
+    "reasoning_tokens": 12
+   },
+   "total_tokens": 1087
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-3-009",
+  "n": 3,
+  "turn": 2,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "258d4f240da509d18f247d6d6717b79bdfdff506d19c56a56c32ac1cb9f82557",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:16:07+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 907,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 180,
+   "reasoning_tokens": 12
+  },
+  "cost_usd": 0.001807,
+  "reserved_usd": 0.155854,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4150,
+  "after_cut": [],
+  "request": "requests/v01-3-009/3.json",
+  "request_sha256": "476b88f0f3a5a069af3a8d1ac031a9675aab6a8a3f5965fac088e063d0ec4e9d",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4150,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a2267414141414142713756534866384155797747796741425f5152622d6c5a416d6b506a54664e474f4642422d3255514948366d2d694f303335744e6f416b4b514a6d38436c37384a78544a506d4c4e55704f4c744f6e58306c4854436669526957615f2d4c52593155304d48794158514e5067463361724853584562694237556a45694846666669365a494537656d4e50574e356e31335466676874346d497749646b39626b51437a34354b5a34746b4b6a4b5971326576477168497565505251714632424a5871504c5a614b5830647341457a4a5f743669626d726c6f514b78742d4950596e386e5f2d465568784b3635696673776e574f476476475368554f4c4e49624d3443754c335a7144687666526a34752d4e77424c735a396169336a694a703451587444314e77707556596a5277794d6d30616e6b55796c664b6d4f4579384a7648334b356e5445716b5a44335732324173686736456250324c48793247746d575359656b7956432d6e697a58554f6a584a6b634b4970684259493833422d455172786b766e7062356a6d494a3359516a7677444f616538634d5851665f4a5f6b79624a7754556d765876464f346b7171303165472d7763434c596a7a4c49387a774457744e63435138334b58337a5f356e4e613432435f75685f364d37714869777a7a704668677456415f4e785f746b7633336a3558365531346f646248496c356c576f3942336635626a38557a4d4c5a4561374971587a585f6c4758575a316f2d49424634662d35553364464d574e6475305348446672576939676652367544313978424232696a6b65784f48335169724f355645713250366173615251506176574e54434b32583052335371384e324b6d32756e7672494a5570705f662d7037625a4679497652754a6162447849746c6d356c74326c5768456944753941797970316c794377303350492d65684a5a557342515871727168496e456b2d2d694c44616f4b5f6b5869454d42363773325a5359584170636645437474507734317744686438504a6e33506d723669515669454b6b52446836533442335169633150787050616e39664d5778764861436e5a6d4c6e387679322d314e70764558774e50365751685f6250735378367233484f3335334535754632335570374368543664704a51455948512d565f507a554a724572547433764b4f52514979713041485877335366616c5a6250464a7867765a476672663848552d52635a42376e703648484f5542426c7567486149665230506b366b354c706b43325763366f36594c30532d4874574475566b59664f705f48613855387143325576395363743570504e3452364e623955657a6e4f6778434f736a37644b525a6a4e45595f4a4479484545486d677a77674e32753337443037654a31333041724a4e3046595779394f75344f3962595277787a533567344f457953785034744e7454784f67483076674d4d506c2d46755f743941306a645138696a645052673746696278686c45515a495835527878444a45596b362d4e2d555269675168514359316547305476774b42577757676e57623063462d59326f4b37744a48794e39724f333646564435757a6644484c36674b434c6c4f706978344449367777435773374e594b68306a7168366d6e626e6e6366557432346c74594f685151775952316b306b305432544c6f786c475f6d374b4c794d7045655a30642d7759324d476c5473444e7141796b425668504b65347236726563646c51704e666665626c333153615a5f3061624e49624a6a7459376c414f6153704142546a476d5736355577475756623367424d6e57516d7658684470544d75574e53796f2d792d4470303543304a62426475556b41537750685a5f497674756a5032546c53314e3970795566674a527539384f584b56707a434a59533938415559445a574f55446b2d427262744e575035457172327a36735463774632664f5867454b4b34366e50386f433175723777476b656b334b484b76566e335f62346f46657758506b644f68684145455442437661436b5f507343507168485962707a524334682d4a644873477237516f32334844507167777166425157344247565a6c4579756f4f6757376939664c4c4368434f6f686875517869416d4554584f5f5a544f615f354845666b5962317555655864386341315a7a7344383265766b626d77725357564d72455675654a67524d65413133662d4b222c226964223a2272735f3032613563616166326430333461336130313661656435343834666563633837643238343661353562373566653530326462222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.972c09a47e3be1a7b8b8e86733940c6c373d9403d383dc434341e36b1e947f56"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_Vh9pVJUoAV75U1bGuoR3Vj24",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Lorraine Whitaker",
+      "address": "5 Ashgrove Court, Pell Ridge, NJ",
+      "phone": "555-0192",
+      "problem": "Duct cleaning and routine gas furnace check. Pet fur in vents and filters; household has two dogs and a cat.",
+      "time": "FRI-1000"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c224c6f727261696e652057686974616b65725c222c5c22616464726573735c223a5c22352041736867726f766520436f7572742c2050656c6c2052696467652c204e4a5c222c5c2270686f6e655c223a5c223535352d303139325c222c5c2270726f626c656d5c223a5c224475637420636c65616e696e6720616e6420726f7574696e6520676173206675726e61636520636865636b2e205065742066757220696e2076656e747320616e642066696c746572733b20686f757365686f6c64206861732074776f20646f677320616e642061206361742e5c222c5c2274696d655c223a5c224652492d313030305c227d222c2263616c6c5f6964223a2263616c6c5f56683970564a556f4156373555316247756f5233566a3234222c226964223a2266635f3032613563616166326430333461336130313661656435343836666236633837643262366633636463366134383132633231222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.ae089436bfb6d6eb9dd6233fefadaf5a8840e9ab8703542da9ad972d47ff4e48"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_2C6k01i4ySkgPdFOPsrn8ViJ",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Friday 10 AM–12 PM arrival: Lorraine Whitaker, 5 Ashgrove Court, Pell Ridge, 555-0192. Duct cleaning and routine gas furnace check; pet fur in vents and filters. Two dogs and a cat in the home."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c2246726964617920313020414de28093313220504d206172726976616c3a204c6f727261696e652057686974616b65722c20352041736867726f766520436f7572742c2050656c6c2052696467652c203535352d303139322e204475637420636c65616e696e6720616e6420726f7574696e6520676173206675726e61636520636865636b3b207065742066757220696e2076656e747320616e642066696c746572732e2054776f20646f677320616e6420612063617420696e2074686520686f6d652e5c227d222c2263616c6c5f6964223a2263616c6c5f3243366b3031693479536b675064464f5073726e3856694a222c226964223a2266635f3032613563616166326430333461336130313661656435343836666238343837643239363764613634363137333164383065222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.8050d941ba8e30977b680bb12dd3e805c3fea736204f363a61adbb46b10973b9"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 907,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 180,
+    "reasoning_tokens": 12
+   },
+   "cost_usd": 0.001807,
+   "reserved_usd": 0.155854,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

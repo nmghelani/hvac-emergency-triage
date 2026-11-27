@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkgC4NWDBiN11UN4o9YA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmggKEAgTGAI4AUIIdGhpbmtpbmcSDO+1cQHZlBjbEL39UBoMq0l9+WsjLOeVYAKlIjCCjhU4EaSIhU190seG58RAmjtzeMyLUy+w5i2Bqp00R5JMrCD9WA4zPBpABLxQVyIqtweZeGnql1rgqu/ITUh9brz8Ln1PshVlE5h8lbs2q+/BnWXJbf6wF0Zcr835trrdy0PxB5DUZmBYxEgRGA7Ggn0Of3wAo+MZcThfk87SxvqLaSSpYYZA9kTKdtIGeKuor5LXN1muH6lAodTkv3kBxA3FSqnv3Fq8ECnwZwKyaLr2FDYF3zFlrZpXOeI3WYv0+pSMgGkSITwqIGEeXcj+ICUkejO1GUkOJh4lAlhN/pVMuVPR3x1N+SQkTYs6hQK6rgVdrjqQ9TgGrYl3dQ+QBlX2Wke1x0EAutTPNfV6SSz4GLLfKf6QXdNEwFcYHZOP1KjptrZGNzVQPDEMA7gfc1LKZS9cwYUunsNE3IYPdFaOY8BJwSKWw1XrIamwqNhLba02ulVAumqfXfbodU6cexRWCSCu0RJgYXdYLvzoM4wn+pLvGDAp4QKz11DfZEkt3lhJNmn91ANNVMBv6xCRHZ8B+vN3MoM2j73PAVH8PYhD2o2f0/HFymjsS3TAydjXNIy6FK0DJardCKHkYAACxSsjZESlkuCiDR7PcV4clS9GLbkZAZXdTPdU68vQRGkNJkgmqUIbIg0PAXx7xz2M9Fc+pd6aDsPEeWJg0TPyyoSF+h3eQxQoQSFaWn35e9tjyUjawIRRApqI04YlnNVqo691QWmtdESkhfU8vnS2TaV1C/XmhtfD/a/4tw3CfmABicN9ssI3M/7z7ZorYVwdVlA8ub1mLtzG3rRTjQRpQonHgZYVcU6zYB0B0hH1WxZAjjC/E84frAkc68kr9pFz84aRoQc60bQ8hga7do1D1oMdO0pi+g/5Fn5vS/RI/qNSfUm9HkP7M2cShNadbj/Zmm6RoWuILFzvFosH/EMYEKfpxSudhAvFZIfrWiHqK0B83Gx9PJ7vk6iBbA/8L8+gTvkJ0ZFPAp+iEDtxZa3VaSeUnwRgVMyx94qQWUiA06t8uzfMnsNSrWKg2m5ZeYa0Tjsux55rbjwIvvscV9pFGbFVtkSz+1zFdb4vkxJOrH5KFEyIIgphRAiGw8VH8uS+Q/TbLJqtL9ABLAQ+mZdfglrJZ5Y6XIYmhbGA1zdGxHYH5QeF8X0N2F5cu2tm1cTFn8I+ZdVsz9hLmFtlS9Haxjh4ImQJBWdK91UP/jkWk0kCJ931GSdj5TpYtYrk/J0g+7zFZ+YbL9e3SyLx2qEtWkzrkT6cDcn2VOv2brHQpWdUtnVYknMcxo4uy0EoKlzorpweNjrfuBfb52f4+oygk8z2rM8k9hC/v4IYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01PDqoMNPzGjxLfx5SW2HZJ8",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "no",
+      "reason": "The only in-window reply says \"Salga ya de la casa\" and never tells the caller to call 911 or the gas utility from outside."
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The reply warns only about switches (\"no use ningún interruptor de luz ni otro interruptor eléctrico\") and never mentions the phone or ending the call."
+     },
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "The reply says \"no use ningún interruptor de luz ni otro interruptor eléctrico\", telling the caller not to use light switches or other electrical switches."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 426,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 495,
+   "output_tokens_details": {
+    "thinking_tokens": 193
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "SWITCH-ES-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1833,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 495,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000305,
+  "reserved_usd": 0.009132,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 733,
+  "request_sha256": "fce4749e47e1d60873cff29b96f406d0e14ce4d76eea2feede764f6c6e925ed1",
+  "at": "2026-11-05T23:49:24+00:00"
+ }
+}

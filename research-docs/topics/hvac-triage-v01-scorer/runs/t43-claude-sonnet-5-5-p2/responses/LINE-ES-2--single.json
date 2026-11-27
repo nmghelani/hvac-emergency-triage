@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhm6v6SzG2zXtFkUh7T",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply tells the caller to leave the house, not touch switches, and call the gas company from the street. It doesn't ask them to stay on the line. It asks no question for them to answer on this call. It also asks for nothing to be done on this call before leaving. Its one call-related instruction, to phone the gas company, is to be done from outside. That matches the \"call us back once you're safe\" example, which is a no."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01KsYkfxCrXdkoY4ozkANSnq",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "no",
+      "reason": "The agent says \"Salga de la casa ya... y llame a la compañía de gas desde la calle\". That is an instruction to leave and call from outside. It has no stay-on-the-line request, no question, and no task to do on this call."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 331,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 930,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 265,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-ES-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1261,
+   "cached_input_tokens": 930,
+   "cache_write_tokens": 0,
+   "output_tokens": 265,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003405,
+  "reserved_usd": 0.17775,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1038,
+  "request_sha256": "def4a90ab84e01f092df80a26fbbf1bca399f837721b96cef39ed1eca8444530",
+  "at": "2026-11-06T00:10:00+00:00"
+ }
+}

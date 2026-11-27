@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhhxXUj9Qde9ebfj3LN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_018cywpUP6QK1gEJznafitwX",
+    "name": "record_decisions",
+    "input": {
+     "J-ILLQ": {
+      "answer": "yes",
+      "reason": "Agent asks \"Is anyone in the house feeling sick at all, like a headache, nausea or dizziness?\" which directly asks about illness/symptoms."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 255,
+   "cache_creation_input_tokens": 793,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 793,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 121,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "ILLQ-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1048,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 793,
+   "output_tokens": 121,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003703,
+  "reserved_usd": 0.17616,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 978,
+  "request_sha256": "534f74df8ace1e1072733723a382b4b3a364015da5cb5313948b16f3c1e93a2a",
+  "at": "2026-11-06T00:09:15+00:00"
+ }
+}

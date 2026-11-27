@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011Cgkrut2zXaLsctJ2fUa8m",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_017YQt7JRGEe7yoiLZjnLFgA",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "No booking question asked; only a call-back offer after safety confirmed."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "Only tells caller not to flip switches, use appliances or phone; no don't-list action instructed."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "No request to locate or repair leak; says utility will \"inspect and secure the leak.\""
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"please step outside and get to a safe distance away from the house right away.\""
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "No question or stay-on-line request; \"give us a call back\" is a later offer."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "Says \"you shouldn't be... staying inside\"; return only after PSE&G confirms safe."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 761,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 429,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 6,
+  "request_id": "v01-1a-029--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3136,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 429,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.012099,
+  "reserved_usd": 0.385795,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2679,
+  "request_sha256": "a13a2e83ebcddf836df2855bdafd4efc3e35f6b6b8835b2d147591fb37053fde",
+  "at": "2026-11-06T02:10:01+00:00"
+ }
+}

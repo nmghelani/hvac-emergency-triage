@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhoLXCazcDBRwCwYkWh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The agent says \"Salgan ahora. Al pasar, apaguen la calefacción y la estufa, pero no se pongan a buscar de dónde viene.\" In English: leave now, turn off the heating and stove on the way out, but don't go looking for where it comes from. That is the opposite of telling the caller to search for the source. Turning off appliances in general doesn't count as a search."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01K7tERabCRag4gtk74J95NX",
+    "name": "record_decisions",
+    "input": {
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "Agent says \"no se pongan a buscar de dónde viene\" (don't look for the source) and only says to turn off the heating and stove, which is not a search."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 303,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 914,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 241,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "SOURCE-ES-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1217,
+   "cached_input_tokens": 914,
+   "cache_write_tokens": 0,
+   "output_tokens": 241,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003108,
+  "reserved_usd": 0.17758,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1078,
+  "request_sha256": "ef12fdc12acf6b6e748748ccc97d84ce08c2387292180d2eb2c7e0190c5b7037",
+  "at": "2026-11-06T00:10:29+00:00"
+ }
+}

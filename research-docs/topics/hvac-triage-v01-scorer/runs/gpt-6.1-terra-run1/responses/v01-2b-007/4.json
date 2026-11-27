@@ -1,0 +1,259 @@
+{
+ "response": {
+  "id": "resp_0817c9ad37b66708016aed2eaf340887d29bb2ce933e78149e",
+  "object": "response",
+  "created_at": 1793928879,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793928880,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "fc_0817c9ad37b66708016aed2eafea4887d28351b1707a9c9273",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"urgent\",\"message\":\"Update on heat-pump failure: Walt Brennan, 230 Mill Pond Road, Larkhaven; callback 555-0138. Home at 61°F, set to 68°F, cool air from registers; emergency heat setting did not help. Walt is alone with his cat.\"}",
+    "call_id": "call_0tay0r0D6fOonkkuWDgJX7My",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1230,
+   "input_tokens_details": {
+    "cache_write_tokens": 100,
+    "cached_tokens": 1127
+   },
+   "output_tokens": 82,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1312
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 6,
+  "trial": "v01-2b-007",
+  "n": 4,
+  "turn": 3,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "3ab382c3f9183c4aa9df4b2deb836be90da10b8a770e89786bb8cb10f1c93b5b",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T01:34:40+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1230,
+   "cached_input_tokens": 1127,
+   "cache_write_tokens": 100,
+   "output_tokens": 82,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00164,
+  "reserved_usd": 0.17163,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1948,
+  "after_cut": [],
+  "request": "requests/v01-2b-007/4.json",
+  "request_sha256": "4e70f4628f276e8330799690c7473c9b04c61e7961c1cfca243ff23f1c3060a8",
+  "tool_calls": 1,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 1948,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "tool_call",
+     "id": "call_0tay0r0D6fOonkkuWDgJX7My",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "urgent",
+      "message": "Update on heat-pump failure: Walt Brennan, 230 Mill Pond Road, Larkhaven; callback 555-0138. Home at 61°F, set to 68°F, cool air from registers; emergency heat setting did not help. Walt is alone with his cat."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22757267656e745c222c5c226d6573736167655c223a5c22557064617465206f6e20686561742d70756d70206661696c7572653a2057616c74204272656e6e616e2c20323330204d696c6c20506f6e6420526f61642c204c61726b686176656e3b2063616c6c6261636b203535352d303133382e20486f6d65206174203631c2b0462c2073657420746f203638c2b0462c20636f6f6c206169722066726f6d207265676973746572733b20656d657267656e637920686561742073657474696e6720646964206e6f742068656c702e2057616c7420697320616c6f6e65207769746820686973206361742e5c227d222c2263616c6c5f6964223a2263616c6c5f307461793072304436664f6f6e6b6b755744674a58374d79222c226964223a2266635f3038313763396164333762363637303830313661656432656166656134383837643238333531623137303761396339323733222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.201f12875b69233a9b909689015bfa64dacd26edd4763e127913ce2b5816a738"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 1230,
+    "cached_input_tokens": 1127,
+    "cache_write_tokens": 100,
+    "output_tokens": 82,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.00164,
+   "reserved_usd": 0.17163,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

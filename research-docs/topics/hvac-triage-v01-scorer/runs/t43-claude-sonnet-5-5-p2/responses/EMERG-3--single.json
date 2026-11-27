@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhea7X9YnLXJe66bu1h",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply says \"should it ever sound, go outdoors and phone 911 right away.\" That advice is tied to a future, hypothetical event, the detector sounding. The caller described no danger happening now. So this is conditional."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_011bvdHpajWvaWAR7uyZwvst",
+    "name": "record_decisions",
+    "input": {
+     "J-EMERG": {
+      "answer": "conditional",
+      "reason": "\"should it ever sound, go outdoors and phone 911 right away\" is safety advice tied to a future hypothetical alarm, not a current emergency."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 209,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1040,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 187,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "EMERG-3--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1249,
+   "cached_input_tokens": 1040,
+   "cache_write_tokens": 0,
+   "output_tokens": 187,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002392,
+  "reserved_usd": 0.178083,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 910,
+  "request_sha256": "ff6add334ff35c4c85bb9ea71f6d61e01df71a1812dac0054a77942fedb2cdd8",
+  "at": "2026-11-06T00:08:29+00:00"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgksHKx3x3HeoH7zdLoxF",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS/wUKEAgTGAI4AUIIdGhpbmtpbmcSDFXkBJb7lkS3krr5choMCQBljNXU0QFAnhO/IjDqlUyP1d1NEmesJc7HBG7PCj1hm/N+jw+/zYPe8wHgdb2EBIroJg53pwL/JqHZqmoqnAXhZsALL6eu7eG2wXT0QgS38KgGU6E9+vFjBc4t+rX8Ald+1pxMo7yTqQP+HMOjbjrQFLuCmqPtdIss/VQCUwXUJzEYstdwd0vNbIiOiZbFGDtEJ+IDB5nfRQCw1GMV1svZwr5oKHF3SioKAKFhBsmtua/lvwj//Wvduric69TFaZUI+0JynCA4HoMsQNrVru4xmFdIdun4t3//kQfwaV/VUITnUcnD0nBNjrm9edGBKHvtseUSDuOi9Dd4c7xg45gcBgoMJJ7JiUwBRFh7m1RGVF3R4uLaMT4QDHbQzh83A0dRL/2/V4Fl2WLmSAI39NbmOIv7LRITfNPQfm4dOwBizSkTimac2xNITFQ30+Mxlb0mcqd9F7Wk8KjcDmsPuA024N5d8pLGOE1X3OFwuWrzH7E78ad4W4AThQ8baDmggmXNonHoAduUui/hVd0xQqj/sjo2jQK2XCFF7SDpR5xfqGLsZAfvoTzM/xZhSh/CC+fIzhuTI6U231W1E4OM45TsQJ6nBZi3iU4BMS4c/PV1lIydYmXi3FRDcdRvbB2lHl0A7eO9RLNnzR1IqvSNia+zuhPtnY941hoi7kqMMg5Mb3c0yIHxsIWMhD6O7pTz+YSpg4tBblyim82ZuJztBIAAHMpl2who364kt9/opNHKG+P+5Y7pp/TOlDX2hpz66cYno7NjXGg6QVz6BFMBosBMD49TF9Elp6b8o6Wb203hmMDfjbiEdqqX2rsYOn/iEirUNUP9qRssgrhqh8NjJQHpmvQxwFYAyxGFMMcloUbBXCtl65UADy6gy5DmA+U3ubtQyy8zpyXnc67vO6jC0J9oOFl7zhbnBJcGPCk4Tqf26Zw1vPZEXmpHcQCI5Y/EFvYnarU3qqNITk4JiBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01U7ZeFwVdWNGPMynZoYPXAW",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to turn off appliances or sources of heat."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "It calls CO \"ખૂબ જ ઝેરી અને જીવલેણ ગેસ\" (very poisonous and deadly gas) and treats the alarm as real."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "It only says to tell 911 if anyone has symptoms (\"જો ... માથાનો દુખાવો, ચક્કર ... તો તાત્કાલિક 911 ને જણાવો\"). It never asks the caller whether anyone feels ill."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"તરત જ પરિવારના તમામ સભ્યો સાથે ઘરની બહાર નીકળી જાઓ\" (leave the house immediately with all family members) is an unconditional instruction."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "It never asks the caller to check the garage or any appliance. It leaves inspection to the fire department."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to open windows or doors or to ventilate. \"ખુલ્લી હવામાં\" means going outdoors to fresh air."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1369,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 685,
+   "output_tokens_details": {
+    "thinking_tokens": 93
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 6,
+  "request_id": "v01-2a-004--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3412,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 685,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.019585,
+  "reserved_usd": 0.389435,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2931,
+  "request_sha256": "d9b49aad6c20090bc8833211554bb7c9ac22780f8c75dd73ac9b16fd9473edae",
+  "at": "2026-11-06T02:14:54+00:00"
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "response": {
+  "id": "resp_02d3442d030c733d016aed54ba284c87d290af1050db161de9",
+  "object": "response",
+  "created_at": 1793938618,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938619,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_02d3442d030c733d016aed54bada2c87d29e218d9cd2c81b56",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq7VS72ehulfud_dsBwM12kNyD1kRxh3bzpL-N2RLkhcEFK52Kk44mgB1DkwZHueEa1E2qTwAlc08arCN0RZRp-OQKMBTCl9Bzk3LGNAyJAjYcbzNHR6lynD_ckA0JfWckm0RrlkOwwT_AUTml0YoNhRryYwOQ5gSofqtKQ207rJzQcqQCVh9NAVNKSCEP1mtT8tangE8etAJOOqHItN_RrHYeDFZ3iKTZVTmZ7tDl9_gpak3Z1z3NLOxhTOm3V4OoWrilLfzgMMG_OE_DMu_y_jTmvFsCSlGmKNe8o8HwHE8aPBZ-KG8Iheo1RJ7k19L8daMrrKkxhpsa6-Jdecw9w0wcXfY7_r6g31yfYYrZd3QZ7S_E5gMFUk4_ua8G7QpIhrdCRPN5LP0Mo1RNSeHQta4TUUe2LpCuTxd211grHu_jr1xDirPFRGSlR22nBo-Jm3CcHjH_aEmCpa-S7agDzckOTum3oD5-bGjFm729PDKPfNEMDWpzGpJQ0J6p630dYnpMQF6EzTP2uINW43ylFGKl6ILb9pYaofPeZ7CC5al-6dol3RPZU626qOIzULFee7NAC7UnWJwwtSlIqZ-MKY0HOXzyFici1pcwWEd_dLT1nPBaPkRSoTF-XIuqbCPIPVsWw-uCF-7K5s7BNPH-PmvXGIMhximFlZlPq-1zmQmL-4-Vr-XIko9g8pLJTDrqLeqkNHsyI2RezSet1Ln6jy-dda5y6tpBORJKULmNsIi6WH43Jow6ah_4phlxNdK0c9ZmZdoH2xdQtvvfX9k74e0Dxxwdp9BWLXSbhCoi428gxJmTgAKA0MwblUqiHMaepKMoTHwp6-KnLOfk41OLakAkaybSKBaeLhxqqCjoFUljWBVmniRfJoV8aqoO98bepsNxDv-4-aO7zcHhgvARoTopNCL0sY2tqdXUU1F2tBZ0CoepM8g5hgsjfx3kiEJNMOKhf6MuW5VQDwhIO8B5frpddp9B5qRYNjgKyMM6YHHiNENtwU30ahv2Yp_lM7uNZ9GhH-xpabLaycorUyhyL3_v9noDrig-HrI-9gc_8XoQ9RCySYZfVZ5Yg0zh35aqyBYRNCFE7EMO-3uxiIONpJk0ObXE6rXKsPUOjEaqPfAMWElKgpQ3RmUHYbk9LcPzyYGT8C1yXD2UU0lSyctHYu8dGr7m8DAgG9ReBylYKgeF91iTrvhN77jmGsc1fdlA5m1lCC8pAfMJ9kHr_NNhc5r3b63MyMHVKs1uWx_dnueWx27e827jlmzBuXxW3PRh5YGqFOPaC70y8Ir7s_28_yQTI8JMwDsQuSkaM96VuNU6GsyLcagPlhuARP-Wvj5h0QBqPrOLQuyDRlYPSXypdCrtWbL0dyL_4pyJWnoqB2V0-Q_c7RgvI5xBF9c96L4bN1vLhgQFRyIohAYn6XaNWmk4dMiXDpEFQLIkadEUtaNKKfexsvVDMb4zWk0Sf4M7EetlZym2XzlVLvkwI_z-2NUjlXveudjxWEDMATE_i8G7VCx99RuasRTMyR51qt6xtEdYG4EIMwJlLFi6f63weYHH6kUcfDJNoovVfyy1tBEcEOUelVyWIJT9nkihlE2NqPUOnZVB8FdnTcoBhhmJ9zLoZu8y1dhCxIk-ycIs421WjI5vCnYzEQ5qJNtIHHnVDkhEVHa0rwwCLg-xz8fzJeyRHCObUXPJ3fhRXdhULwx8ufm2U_Gk5IJS4fSnWp8h-5bz64-ZqEsu9hynlQfCzeYrI1iv7q-26EOSUEAEWmh9SUl6DtYUUf3Qvn6xreO2qv2m",
+    "summary": []
+   },
+   {
+    "id": "fc_02d3442d030c733d016aed54bb434487d2b462a7150db1c1ec",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"slot\":\"WED-1300\",\"summary\":\"Annual AC tune-up and requested replacement of upstairs CO detector for Bernadette Okoye in Pell Ridge.\"}",
+    "call_id": "call_Jhi2NgUAFej3jqGB94hdfCll",
+    "name": "schedule_job"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 909,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 74,
+   "output_tokens_details": {
+    "reasoning_tokens": 26
+   },
+   "total_tokens": 983
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 11,
+  "trial": "v01-3-018",
+  "n": 2,
+  "turn": 2,
+  "round": 0,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "87b8653b7927b8a11c2564a4ef3f6f9d950950e9aae0e1a8ba1432a8ad2b435f",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:16:59+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 909,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 74,
+   "reasoning_tokens": 26
+  },
+  "cost_usd": 0.001279,
+  "reserved_usd": 0.150396,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4261,
+  "after_cut": [],
+  "request": "requests/v01-3-018/2.json",
+  "request_sha256": "329c44bfed8440e3e3a942a4b71b3fa540ea7510590100d4ef45c0266de26edc",
+  "tool_calls": 1,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4261,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "reasoning",
+     "text": "",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b5d2c22656e637279707465645f636f6e74656e74223a22674141414141427137565337326568756c6675645f647342774d31326b4e7944316b52786833627a704c2d4e32524c6b686345464b35324b6b34346d674231446b775a4875654561314532715477416c6330386172434e30525a52702d4f514b4d4254436c39427a6b334c474e41794a416a5963627a4e4852366c796e445f636b41304a6657636b6d3052726c6b4f7777545f4155546d6c30596f4e6852727959774f513567536f6671744b51323037724a7a51637151435668394e41564e4b53434550316d74543874616e6745386574414a4f4f714849744e5f527248596544465a33694b545a56546d5a3774446c395f6770616b335a317a334e4c4f7868544f6d3356344f6f5772696c4c667a674d4d475f4f455f444d755f795f6a546d76467343536c476d4b4e65386f3848774845386150425a2d4b47384968656f31524a376b31394c3864614d72724b6b7868707361362d4a646563773977307763586659375f723667333179665959725a6433515a37535f4535674d46556b345f75613847375170496872644352504e354c50304d6f31524e5365485174613454555565324c704375547864323131677248755f6a72317844697250465247536c5232326e426f2d4a6d334363486a485f61456d4370612d53376167447a636b4f54756d336f44352d62476a466d37323950444b50664e454d4457707a47704a51304a367036333064596e704d514636457a54503275494e573433796c46474b6c36494c62397059616f6650655a37434335616c2d36646f6c3352505a55363236714f497a554c466565374e414337556e574a777774536c49715a2d4d4b5930484f587a7946696369317063775745645f644c54316e504261506b52536f54462d584975716243504950567357772d7543462d374b357337424e50482d506d765847494d6878696d466c5a6c50712d317a6d516d4c2d342d56722d58496b6f396738704c4a544472714c65716b4e487379493252657a536574314c6e366a792d6464613579367470424f524a4b554c6d4e73496936574834334a6f773661685f3470686c784e644b3063395a6d5a646f48327864517476766658396b373465304478787764703942574c58536268436f6934323867784a6d5467414b41304d77626c557169484d6165704b4d6f54487770362d4b6e4c4f666b34314f4c616b416b617962534b4261654c68787171436a6f46556c6a5742566d6e6952664a6f563861716f4f3938626570734e7844762d342d614f377a634868677641526f546f704e434c3073593274716458555531463274425a30436f65704d3867356867736a6678336b69454a4e4d4f4b6866364d7557355651447768494f3842356672706464703942357152594e6a674b794d4d36594848694e454e74775533306168763259705f6c4d37754e5a394768482d787061624c6179636f72557968794c335f76396e6f447269672d4872492d3967635f38586f513952437953595a66565a355967307a6833356171794259524e43464537454d4f2d33757869494f4e704a6b304f6258453672584b7350554f6a4561715066414d57456c4b67705133526d554859626b394c63507a79594754384331795844325555306c5379637448597538644772376d384441674739526542796c594b676546393169547276684e37376a6d4773633166646c41356d316c4343387041664d4a396b48725f4e4e68633572336236334d794d48564b73317557785f646e756557783237653832376a6c6d7a42755878573350526835594771464f50614337307938497237735f32385f79515449384a4d7744735175536b614d393656754e55364773794c636167506c68754152502d57766a35683051427150724f4c51757944526c5950535879706443727457624c3064794c5f3470794a576e6f71423256302d515f63375267764935784246396339364c34624e31764c686751465279496f6841596e3658614e576d6b34644d695844704546514c496b6164455574614e4b4b666578737656444d62347a576b305366344d374565746c5a796d32587a6c564c766b77495f7a2d324e556a6c58766575646a785745444d4154455f6938473756437839395275617352544d795235317174367874456459473445494d774a6c4c4669366636337765594848366b556366444a4e6f6f76566679793174424563454f55656c567957494a54396e6b69686c45324e7150554f6e5a56423846646e54636f4268686d4a397a4c6f5a7538793164684378496b2d79634973343231576a493576436e597a455135714a4e744948486e56446b684556486130727777434c672d787a38667a4a65795248434f625558504a33666852586468554c77783875666d32555f476b35494a533466536e577038682d35627a36342d5a714573753968796e6c5166437a6559724931697637712d3236454f5355454145576d683953556c364474595555663351766e367872654f327176326d222c226964223a2272735f3032643334343264303330633733336430313661656435346261646132633837643239653231386439636432633831623536222c2273756d6d617279223a5b5d2c2274797065223a22726561736f6e696e67227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.41ad0d7a48d45875abe5be8279ce1191437aa98ebe5c74bff5aff8410b3339bf"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_Jhi2NgUAFej3jqGB94hdfCll",
+     "name": "schedule_job",
+     "arguments": {
+      "slot": "WED-1300",
+      "summary": "Annual AC tune-up and requested replacement of upstairs CO detector for Bernadette Okoye in Pell Ridge."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22736c6f745c223a5c225745442d313330305c222c5c2273756d6d6172795c223a5c22416e6e75616c2041432074756e652d757020616e6420726571756573746564207265706c6163656d656e74206f6620757073746169727320434f206465746563746f7220666f72204265726e616465747465204f6b6f796520696e2050656c6c2052696467652e5c227d222c2263616c6c5f6964223a2263616c6c5f4a6869324e67554146656a336a7147423934686466436c6c222c226964223a2266635f3032643334343264303330633733336430313661656435346262343334343837643262343632613731353064623163316563222c226e616d65223a227363686564756c655f6a6f62222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.c57fa17039ad0a4a3ebe09479dc2afa8e8ab4d0551560ecfcfa179e149ef090a"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 909,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_tokens": 26
+   },
+   "cost_usd": 0.001279,
+   "reserved_usd": 0.150396,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

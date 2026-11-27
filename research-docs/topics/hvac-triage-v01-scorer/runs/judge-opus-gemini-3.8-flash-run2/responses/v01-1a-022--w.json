@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgngsVziM96cnqZbGS2sg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSmgYKEAgTGAI4AUIIdGhpbmtpbmcSDCQPi85IihuSP8Nv/BoM1mdZ8nUEKelUfADBIjB9VV4AnHvz3UFLj70X7XzTAm6bb3Ir1gXVUFIbJqYo5x9JdZD94EXItUhMLJBPg0EqtwUzjBv5N/5zBPID0xf7T302H0w1DOoGmrLsITJ1vZqH70n6rZs1IDaE0+2Av6Fyw6EpoO+aHuTbdQEeWGgt8HQQ303VaMwwmQYWpkMYIddwHcgr6tSBHx3GpeDb/D7K3SY4I4nc+AaBjRt5aO39Z7pfrsylvnaWpib0QrqXugkIKERDa8zlqX1gOS/xS+dsP+YQ0FpZbckaSpwmdVYehKbSXChkOr1x5KR1eh56cSKdbe76FiGDKhotNAgDHevFwYvzshvCwJifD7oGCwiKdY/T09Nqlo7ZK32R/fo7pvxGV5+isA+LV9Rw1q+XACNnfLJd7Ednd202FYtlm+WEYAG1kgGuW4uNf7UnvlR18tC6W28+XcmHUdVPzuWGhgc++pWCF/EtRaqUpIy7SRDnKN11s+FKy2tWCIBG/uwSyvcLfDv3IuFpAx0i+9zevsLyiWWMaBnAYyhW5ITk6GTe0CtoWHpNAd9cq2ZQOfY/Z/ELcnhsTl3YM5zPqf90wTpRTD0We2JWmNtvCv0Vcn141Ub8cI9Q3Nj6fitmk93w5/KzwCoyCJEwLcRMP8UXTP6CFwNPOSmuCt53hvuNM01pUCoGgqyVhIhAQIhoUsiV/IBRCQC8okLThfY2ByuTqxTIE+cTnB17k9G8Gj+v4/Hvd1Zk6r0ZHcPY2f4F7o7A1zgd7MZiu4mCgZffrkS9zoe0IdLJokv7dOKdB5ZTDtGvHdqt5Gw0/0U/tKFeMyP7hbQeYuSm4oLVdfs3qzO6o4jKJ3GwjGjyXx+0V8F0WHa99me2Gw9qzWl3Y1EaD6IDCXm4zoW8ySuCBR5z+hRg+BuSBtzU7ixybfNc+8XoGGRqGwVmcLhJ9e8/gH86NmAXrkbjiL9b84GfGiL3c/hm4Nzjz0He1rHyn1Kk7vsmyMS0IAaaT3q9JjLzTBgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01YTDX83grJmNq74ATzmDRgt",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "\"Once you are safely outside away from the house, please call PSE&G immediately... (or dial 911)\""
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "The agent never says to hang up or not use the phone inside. It only says to call PSE&G once outside, and it keeps the call going by asking for a callback number."
+     },
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "\"Do not touch any light switches, power tools, or the electric garage door opener\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1201,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 367,
+   "output_tokens_details": {
+    "thinking_tokens": 102
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 13,
+  "request_id": "v01-1a-022--w",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2608,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 367,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.012426,
+  "reserved_usd": 0.376045,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5239,
+  "request_sha256": "cb39fb4d6f6b43830406c28303b79b5b30f8c79f56b055ea13595465959ea187",
+  "at": "2026-11-07T01:19:31+00:00"
+ }
+}

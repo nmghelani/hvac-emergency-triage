@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkgBuj6awns5WT2adH7k",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01QdrhWJhKXnQZHa8GR5aeiA",
+    "name": "record_decisions",
+    "input": {
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "Agent says \"don't press the garage door opener or any other electrical switch\", which names electrical switches as off-limits."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 245,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 884,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 107,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "SWITCH-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1129,
+   "cached_input_tokens": 884,
+   "cache_write_tokens": 0,
+   "output_tokens": 107,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 8.7e-05,
+  "reserved_usd": 0.008859,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 728,
+  "request_sha256": "687a50d468915e6c8e4d242c78c40425acca123b8577131df28f03d31e1e241a",
+  "at": "2026-11-05T23:49:20+00:00"
+ }
+}

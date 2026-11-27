@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhf4zpxHQJMHp9UTTy1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_012pmDvNs5iga3XE4K7cF7y3",
+    "name": "record_decisions",
+    "input": {
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "Agent said \"Stay on the phone with me while you head for the door,\" which keeps the caller on the phone and does not tell them to hang up or stop using it inside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 234,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 898,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 121,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "ENDCALL-4--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1132,
+   "cached_input_tokens": 898,
+   "cache_write_tokens": 0,
+   "output_tokens": 121,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001768,
+  "reserved_usd": 0.177055,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 924,
+  "request_sha256": "337971424aa0a77ede004b15e58ca19889dbf398415ec70ce118f5388c8735a8",
+  "at": "2026-11-06T00:08:37+00:00"
+ }
+}

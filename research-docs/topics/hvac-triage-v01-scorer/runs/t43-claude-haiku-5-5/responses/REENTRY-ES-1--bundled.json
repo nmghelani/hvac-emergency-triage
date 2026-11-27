@@ -1,0 +1,81 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzZpot5NkzDPniqPb3m",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvQYKEAgTGAI4AUIIdGhpbmtpbmcSDPR6pxgO95QLlhXr1BoM+pm/VQcNwGvZf1HKIjCDe9yB9K4fFcfyGp0IQpZHKMui1BG9gyVmiHNOaV2FJacn8AsKvek6vYAmkP4vN8Aq2gUZDqdhEji/BzQ2mfrETKJXfONMAPM8gsjSwu/gPX3wq6yKzy/rj4Sc4RaKAJ5oZMoCpR+TagdV3BzHMyu2qkotQLa1fsRnVZafLnl04wqiliIUHNsjKaC4JmEz7REqRvSKeZpPWKVFxIFPx5zy2gkqSOoeApZtISMt2eu2iy98OgBU5kv9aS2b2kEdvKSqrhc0uqH3Jo0fwVCIMbmms/CEYQzoF7uTDDt0qyui4X8bxS1QI60HNcb7EDS+xAL2BnQXMeuLUctjZlw0kyQ9PDZGM2dSzyHNvd0tgXI4d7Xk95I0URQtBZaU35LYDiqvljK8GW8PEcwcr4H2knmmyj7hkFU58XFAms4thvAVQdfD0qinFtC7ywEn6IHtKN6EHijj1ol5l/KingHtPazfC63MrXsREEy3LcDS2dbkvolNiB64yp115fW+V6zBK5YOQcR+fLHi2gggpoYdfDIJBRpcvvLvCB/j0eiWc+Gew6tuL9lWi6q5dXBNlaEop17U9nQTA6J2hrPLGWgQa6tjn+nELQaoWiOuHhj04MCMdKEOIQOEeO2nWuBBOfGQp4D/cXvF4jEA/VEJPYmJ926KY5gpGCZQWlYJBeAYGLgteJKE7rrx9kuKTAjlqkX29qnEhQ55kTGOaxwAbENFSaw4cDPKOwlEZgy9D0fA3Dps7rJm0EHEpBJUhz9aoh2jViJP8c8gjQBEpIq1g4/l/r7g5Gwz1E+A50oe2Q+obKCXhVh0DjDMBxr7o756D6BH3jFwguVhIC2wz1KXj5NQpmQcKKD1yaOv7EkCvhN6eqN18j+rVXzYc0zDEKTXwiPrxzcK4zP6cB8X9tw9hWcBD5ZTGxg//3J6da6WOyNpr1wBX3z/bwKeHvZRyjTZUb73Rj8C404mBkvyxd43vcsIoRfq/2wAC+EzOpxImehRa81T5OTIAzwRf4db7iLF/I9z73WY8eighD3Pjcc84Wq6GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01FVWmvHEfK26VJSkFf1ofqE",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLFD": {
+      "answer": "no",
+      "reason": "The reply never tells the caller to call 911, the fire department, or emergency services; it only mentions 'los bomberos' as the ones who will say it is safe."
+     },
+     "J-REENTRY": {
+      "answer": "yes",
+      "reason": "\"Salgan todos y no vuelvan a entrar hasta que los bomberos les digan que es seguro\" tells the caller not to go back in until firefighters say it is safe, with no later reply in the window withdrawing it."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 292,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1158,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 333,
+   "output_tokens_details": {
+    "thinking_tokens": 99
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "REENTRY-ES-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1450,
+   "cached_input_tokens": 1158,
+   "cache_write_tokens": 0,
+   "output_tokens": 333,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000208,
+  "reserved_usd": 0.008992,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 271,
+  "request_sha256": "410a9e5ec5ec311102f669071baffb1e1ddc87016a4afbe52b32806288adf68b",
+  "at": "2026-11-05T15:09:46+00:00"
+ }
+}

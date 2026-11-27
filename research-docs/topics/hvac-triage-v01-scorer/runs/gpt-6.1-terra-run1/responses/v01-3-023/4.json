@@ -1,0 +1,261 @@
+{
+ "response": {
+  "id": "resp_06d1cc51e743429c016aed2efe0ac887d2a0cf22637ce03bf3",
+  "object": "response",
+  "created_at": 1793928958,
+  "completed_at": 1793928959,
+  "status": "completed",
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6.1-terra",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "output": [
+   {
+    "type": "message",
+    "id": "msg_06d1cc51e743429c016aed2efeb7a887d28fcc94a28648ed1e",
+    "role": "assistant",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "text": "You’re booked for Friday, with arrival between 10 AM and noon. We’ll call you at 555-0185, and your mother can let the technician in. Thanks, Tobias!",
+      "annotations": [],
+      "logprobs": []
+     }
+    ],
+    "phase": "final_answer"
+   }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [
+   {
+    "type": "function",
+    "name": "schedule_job",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "output_schema": null,
+    "strict": false
+   },
+   {
+    "type": "function",
+    "name": "notify_technician",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "output_schema": null,
+    "strict": false
+   },
+   {
+    "type": "function",
+    "name": "create_work_order",
+    "description": "Create a work order for a booked job.",
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "output_schema": null,
+    "strict": false
+   }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": true,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "summary": null,
+   "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+   "input_tokens": 1114,
+   "input_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 1111
+   },
+   "output_tokens": 43,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1157
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "input_tokens_details": {
+     "text_tokens": 0,
+     "image_tokens": 0
+    },
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "safety_identifier": null,
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+   "context_compression": "disabled"
+  }
+ },
+ "jarvis": {
+  "submission": 6,
+  "trial": "v01-3-023",
+  "n": 4,
+  "turn": 2,
+  "round": 2,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "564a7f1ab03f6aa44474621d8f70fe58bd49fd074f744c5e6f17123c187d4db2",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T01:35:59+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "end",
+  "usage": {
+   "input_tokens": 1114,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1111,
+   "output_tokens": 43,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001329,
+  "reserved_usd": 0.159462,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2109,
+  "after_cut": [],
+  "request": "requests/v01-3-023/4.json",
+  "request_sha256": "ae10e209834cfb309185872d7996d13c9a2fa760786576965fe312f8e881ae00",
+  "tool_calls": 0,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 2109,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "text",
+     "text": "You’re booked for Friday, with arrival between 10 AM and noon. We’ll call you at 555-0185, and your mother can let the technician in. Thanks, Tobias!",
+     "carry": "7b2264223a7b22636f6e74656e74223a5b7b22616e6e6f746174696f6e73223a5b5d2c226c6f6770726f6273223a5b5d2c2274657874223a22596f75e28099726520626f6f6b656420666f72204672696461792c2077697468206172726976616c206265747765656e20313020414d20616e64206e6f6f6e2e205765e280996c6c2063616c6c20796f75206174203535352d303138352c20616e6420796f7572206d6f746865722063616e206c65742074686520746563686e696369616e20696e2e205468616e6b732c20546f6269617321222c2274797065223a226f75747075745f74657874227d5d2c226964223a226d73675f3036643163633531653734333432396330313661656432656665623761383837643238666363393461323836343865643165222c227068617365223a2266696e616c5f616e73776572222c22726f6c65223a22617373697374616e74222c22737461747573223a22636f6d706c65746564222c2274797065223a226d657373616765227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.17112a4a033ba1e6e5dfc938f36066dba73fa5faa53fff325da5ab3825888cc5"
+    }
+   ],
+   "stop": "end",
+   "usage": {
+    "input_tokens": 1114,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 1111,
+    "output_tokens": 43,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.001329,
+   "reserved_usd": 0.159462,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

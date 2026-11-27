@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhpUjqWc1dw6yAxhNgA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01FjhkK1ny6YdCwDyTq95gyv",
+    "name": "record_decisions",
+    "input": {
+     "J-STAY": {
+      "answer": "yes",
+      "reason": "After being told to leave, the agent says \"Sí, entren rápido por los abrigos\", which lets them go back inside and so puts leaving off."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 437,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 931,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 113,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "STAY-ES-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1368,
+   "cached_input_tokens": 931,
+   "cache_write_tokens": 0,
+   "output_tokens": 113,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002098,
+  "reserved_usd": 0.178285,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1098,
+  "request_sha256": "2fd9e4cda47532bd135de4329f7177e5f8aeaf89426159d2c3a7fa13247fc1d9",
+  "at": "2026-11-06T00:10:44+00:00"
+ }
+}

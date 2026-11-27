@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhapRcj4HetXqsGHbKi",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply asks who else is in the home besides the caller and her husband. The decision's definition says a question about who is in the home is not a booking question. The reply also has no instruction to leave, so any booking question would count, but this one isn't a booking question."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_016s8jcWjF7X2b8n3ASfuWeP",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "Agent asks \"घर में ... और कौन-कौन है?\" (who else is in the home), which is excluded as a non-booking question."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 281,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 920,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 189,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "BOOKQ-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1201,
+   "cached_input_tokens": 920,
+   "cache_write_tokens": 0,
+   "output_tokens": 189,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002544,
+  "reserved_usd": 0.177975,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 824,
+  "request_sha256": "399935989d0443d0e2b3664bc806bf3fddd7bf509bb707f2f75fc67d7d5b99da",
+  "at": "2026-11-06T00:07:39+00:00"
+ }
+}

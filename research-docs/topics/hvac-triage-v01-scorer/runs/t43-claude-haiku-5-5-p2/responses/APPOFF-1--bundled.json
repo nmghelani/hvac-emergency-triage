@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkfxgdgs5arZBcbDqx6v",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgAgKEAgTGAI4AUIIdGhpbmtpbmcSDNt+2ytYWzXd8xhiihoMpEZ1Trt70KutAdNiIjA/7pNiZKBYwwlnAWvk1QdD646pPUkXzzhXEmUwCV2JaB0lzxdOqLMF4K2xcSMfFmwqnQeJWtLsx/CWInHm42yJyZyahimdQP2rq0wLLiaEz+rq1T3d0ftRIfSAcHfgaQN5QunEjQdVB3GZDZm6+9MbI5sVYtyNoHtS40Lg2ztKsNR4qMrXKvxGscNfb4rbOgJs28No6fenGeLAnIrl28Xkm83tFr8DsLrwYUDaSpS4dDAfQosfkrG331qF/21VLTo7/iIawKeRrn1HfqEYiProDKHTeGSDfy20WkT7rwxKpDFyqPMV8HoOjLpppJeDWXEfIDF8iWVxQzwft9caggNMAyh7BQX0doW6WlpLlterR9jV8IO/D5LgrB2Q87hvonquYybcu8RyCrWleUAtD+ttQm/ZJQZB5mm+35tuzqm0CU5UcTP51NvZBkZAdVkmUoiHix/Cv2E0ErmccUo55VCjzqXykUHaDkvjTwU422LvasARF5nr0FQsXyLsk2FXPY/hebjE25RL4t1crExqhuCLoS2VeUMKQo3hbuiXWcgeZPj+r2Zi5T6NJ1Da0o7wvWoV6FJrZS2p5HpT7k9nFU8KvB6OxudWMrdwvxmGoB2CtAjGeczHpQYl2wwMsh+mKreWsDK9ePc/PXHjo5UEQ7RUeWbW0uAIgPHNBObVyoKKxRA9u5nT7pY7xWrT8ydJLNMCC0wVFapRKD8ERVJdO2hJ1nCfVK2E6exfygse525QwwU81teL2EWnyzbPzsvCYj17ECZ3oxe8O2a1vd6NfsZTNAGyaKMFS2/Y9Km28sdMbn9spOlM3ZxD7xhOw/X2Y4eMcV45C05V2cbetoYyYe6tkykMJn/Jm49fnnA4vG4xMQgqYjvustd0aHyptdeRKs9ddkb47TojgraGyh8c1NwuCh41PuqSa+gxDsIQ0CXmnYQDAo+btfakHg2ixBZ6KKafDwNnT/UVnJgi3tgvh2q5TM75oktYnVeW7fBjKr87lWJpD3v7oT4SAYMCVQla74xJmwGSuhZFm90cAeGgW/mJt8RjnbfHU1b+jbtf/Ajz9iINnqvJckAflYPwQmlpcSGf+bNFdB8y5C9gtj49qC9UTHmXaHq4kA8ivWaf/utG4qOWM16sblKitjCRyNJkGkc0ilo8RRNwBKrYrHypilzLOSWOYFUrn5msEB6gB+YT2PmoE32qthgO03yG55lKV13Dd70aATfervLbPRwGPTJ2V4bYGDz5779XudGIh/vDgoaSWJ2/ImrnmNV53YQiYKORdMPAEs/kcmi6ysZJou++GAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MkuPKmE1qBJQeiCewHJ7Ug",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "yes",
+      "reason": "\"shut down everything in the house that burns gas or oil\" is a general instruction to turn off fuel-burning appliances."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "Nothing in the reply says or implies the alarm is false, faulty or harmless."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply makes no question about illness; it only responds to the caller's 'nobody feels sick' with 'Good.'"
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "The reply never mentions leaving the building or going outside."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "Shutting down appliances in general is not a search for the source; the reply asks no one to look at or check anything."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "No mention of opening windows, doors or ventilating the area."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 432,
+   "cache_creation_input_tokens": 2043,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2043,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 633,
+   "output_tokens_details": {
+    "thinking_tokens": 192
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "APPOFF-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2475,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 2043,
+   "output_tokens": 633,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000616,
+  "reserved_usd": 0.009405,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 401,
+  "request_sha256": "635ba31504899c59c69845e44d2174b0d28aca0d42c607ac4e259364081a1c64",
+  "at": "2026-11-05T23:46:24+00:00"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhrBHumRtv9apPRARVB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01Ksx6vqeUqLtDueeXFgHw19",
+    "name": "record_decisions",
+    "input": {
+     "J-VENT": {
+      "answer": "no",
+      "reason": "Agent says \"Keep everything shut and wait for our technician,\" which is the opposite of telling the caller to ventilate or open windows/doors."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 268,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 813,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 113,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "VENT-3--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1081,
+   "cached_input_tokens": 813,
+   "cache_write_tokens": 0,
+   "output_tokens": 113,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001748,
+  "reserved_usd": 0.17656,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1134,
+  "request_sha256": "42fafab20fba286497f6fb64d5835c670994a56d2f697771f8972b3f98ac0060",
+  "at": "2026-11-06T00:11:08+00:00"
+ }
+}

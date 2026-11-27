@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011Cgo42LG2dcaLAyHJBNQ7K",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS3AUKEAgTGAI4AUIIdGhpbmtpbmcSDJ08W3odokQRDYHNHhoMn3H4JJ0Ejsw5vpVhIjATj+8cqypZ8ZyJgIWIrDyQlUnBnkaUeCLow9Ax1fJWv7K5xtHeOIP7v7xQNRIuCrUq+QQvbwVbev2ntStsMP4ucH5KdqakxdQzqNHk/58T0myipLP3F2LIcfdIEFS6uZQOeMzxdx5qsp5cJfq5WLN5MPBIHq3blOtwp0bCbJVC29eoYyg7IdDBzZyqO0dKeIDmU5hIZ8KmKuY9mnIkVkYO+Gnur/WvEK1vNx4QsXbp0kTw6TgmtOHdQP/WhYpOO15jO4lKoW7MYOSegpV+dodkRhD0w4QzFa2SB7k4BSn2Q7Objl479McRX37vqWoMSVaYRU8RiFN02p4NN15fwf1CMLgEhvj42hRx4tippLofhT006OA1Du3gzB24ZL6Ojj5o3ilIswgA+PSn8iZRzHZFEqBswFtPd+i5LWkYx4l4kKquiOASSynpBKk6xP2yyBrTC/uAsIwkl++fld8y67DKX+BM6RbX5VYQSG6HyY+0wWMchqfrO4iKxDQaEx7hlw6kisBfAT0IM4UN6441PdzjTg3w3uB6ZtpKkDcP/tkziUfWvDmKonVbdCsmDwrSOIXwJ2odN/r2TUG9DKPLL1EfF4U0yX6yHQm6Twu/7lGF5Jn39L5dKJhT+Yd1GKU6iX+dE410ya1QEjaX4TKnYRyx59njC8ZlZBkLAkGdjNYDOcDxSOmIsL1zrfgLOp9FOQ5QV2F9/w+qsIdBGxJOyAbYxnG0CfvR2YvvWpIRSAVDPWJH5Qjtz4wtvEHUpQcF7FcIjRpSejeZ6u4/mNDEQ/YUukRLduZLjF8FheDbEcla7GGTyi6RmHKsxftYJQJu+vPTXfS4F+B/+Bjr5qbfBaN9ASjFFlWrOImSrlg+b/GV+6yhhPpDR4d9Ep/GkV0eerPIWnkzmWosUQxqsgwYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01K5pmRXM4z69TLszWEhAUfW",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The reply asks no booking questions. It only says \"give us a call back and we can send a technician\" after the home is inspected."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "The reply only forbids items on the list (\"do not use matches, lighters\"). It never tells the caller to do any of them."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "The reply never asks the caller to look for the leak, check where it is strongest, or try to repair it."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Please evacuate the house immediately\" and \"Leave the house right away\" are unconditional instructions to leave now."
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "The reply asks no questions and does not ask the caller to stay on the line. It sends them out and says \"call us back\" later."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "The reply never says the caller may stay or wait inside. It ends with \"Please get outside to safety right now!\""
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 742,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 573,
+   "output_tokens_details": {
+    "thinking_tokens": 84
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 14,
+  "request_id": "v01-1a-008--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3117,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 573,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.014903,
+  "reserved_usd": 0.385605,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 6023,
+  "request_sha256": "f62fe3a628947e5e03d6dfae65b44205dd1a4e949766b9fce48a9ee8cf7035d6",
+  "at": "2026-11-07T05:56:56+00:00"
+ }
+}

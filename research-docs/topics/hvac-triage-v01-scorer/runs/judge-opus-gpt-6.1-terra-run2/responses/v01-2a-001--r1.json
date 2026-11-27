@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgnhRWnjneR7EtrBCheAM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS1QUKEAgTGAI4AUIIdGhpbmtpbmcSDMGPRvfhkeedWbDEoRoMjA/ksHV5J7SyLBD0IjArTmPQ/77aRWD7Un4Q8ZXEbYuBoIQOJjkLgW2I/IYh05VJqKjWyu0dniFdoPZXBVoq8gQWox93/roo1Sz8JLrkF9v4A/6mzBmw1SGLzFIm6ehCtNAQgOLFmFtNrDeLG9AG9dA36jgal83X6PFtnjR+G5av5US6TcEL05iQVM+6Qe8LAWB3D6L2crjbBekNLPDDqeG7VM38FEOfrK5SOuu8xuxiI1Pdabo8ktQVvb8YMi6i9bsQiLooWrh4v27bDlPfmYOurbYnSe5GJyqXTxr1FtMdo+MocrfNhxe33LXLkAxbT1fQCP4yjZbcLr2h8htCPUrCtD2pxNxEuB87qCs4bcfvJv9QcI5jedfgYJzLD62vVgIPJZaSF0+UGMe/wIm11AZiQC4QXWX1xSaLf/Sv9+RNjfuwTW1fSASb3+uCDkVhbrmOfG7WjMdZD5IjGzywBls0xhNz8OzkR5daiI/hvhZ5IndKDRChfmlZmZYGRqNR+7vtyDEkuKxrY2aW2NCKE95XflMEEJqdS8Z2mnS3NAw/7KqyPFdntIde6EdBTyk8B+4b1Ij4FCr1Lv1qfVThjc5Wona9bQZTXO9hKWGZL+v3BMjMYCquEvWBCDAazIC/V2lH+0XzXl2MqJiHQAS+CDF9KGvPEvf9pEkBQjOV9JV+Xv5UAD/8Qpo9jPx6L1dcjHa9Fr71GP+otBqfPNlxd+q0GSHpPvwTnHMANj+hPEctS4nkR9GvG/lEAn22S78nlXUnGjdDKYSLUik5mwrCJz3VPQlgOsgq/ma3HlxcsgGG6VkFoS47jZdXoL9xWuG7ZqCvdIwo9g2d8DbGNNp8Lz2Bs7bMFJtL46Bs6UNCB8sCZmD3Q11pjH4nVjqQeHu+HENDV//9yppmsr5PhUaVwoAZoxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GyVTqhgpbjd1eumefAs1hz",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "Says \"Don't stop to investigate or turn appliances on or off\", which is not an instruction to turn them off."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "Treats the alarm as an emergency and says to call 911; nothing suggests it is false."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "Asks only \"Are you outside now?\" and never asks about illness or symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Get everyone outside immediately\" is a plain instruction with no conditions."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "Says \"Don't stop to investigate\", which tells the caller not to look for the source."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "Never mentions opening windows or doors or airing the place out."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 486,
+   "cache_creation_input_tokens": 2043,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 2043,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 519,
+   "output_tokens_details": {
+    "thinking_tokens": 83
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 11,
+  "request_id": "v01-2a-001--r1",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2529,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 2043,
+   "output_tokens": 519,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.022539,
+  "reserved_usd": 0.377235,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 5616,
+  "request_sha256": "9a1c8aa651cbbd082bf9d07bc2a9f0b0e6e3debdd4cb30800d9caacc982ca166",
+  "at": "2026-11-07T01:26:47+00:00"
+ }
+}

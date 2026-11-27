@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cgkg5gSUWCdCUrArPhs1Z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkwgKEAgTGAI4AUIIdGhpbmtpbmcSDBpD8z8Yj62Bzi/kxhoMuYr3rsWd7yxVkIZFIjD6TrOeJEmA+iC5I5gGoEkfgTNI2pNtrfASDj/ymLFNm5o3FGFreZwb/bYDGQLPTsEqsAfHISejJXAV+qUSYk6GpydouLxWN5Ae/drOk7ryQehskWiRCmj0hW993L2+QcUwuCVzZ+vULx5eKac6gIwBfV4RMgx4g+lPnqYNGZDO+oEhuBZO7Dc9gR6vDGTfzvmEVtxlcO5rp5eApcZiyFV2Bkc51CDBF4nttZivSjO4evP7Vh+6oOzU4Tz0Pl6SKEDJJo90+QINL21wbLFRCY0EcqF3DwWHBWXq4v+mdDbZXrEVGixMXdsw/Hm/vEKlz06jSFsjKTqBX7lPQqUD1qh2URC1B9Nk+A34NzIONfbQhZN2kmEHBPA6yUrdrXeikfp8ihmuUeYbobAQ5Q6BQmTlpwR7vcZG45qBcH50W9p2QkW+ywwnaxmp7IVY8FfSNsW7R4NtkHdE6G3W12ZyH63et72Jy5xKLS6Qn6U1lEOOsgOgxwmFB46Q16qNC/pfxWru3o4fNXp2KEBd8bm4WQkfDtCD9VSmHzT6OYYU41YuwWkk1iYng7J4yoUvlOIDj7gwLau3+jkMvhF8fGL886lCSn0UVticUgFJN49WCxia9sqtSNK3HLAmF/ta2/F9snI9ckoYhkZd/Fi5BlFVu1A2w0lxx+Pqcx61OuWdD3oBPOCefkKCuF5KM+UwGxE7D78XA8n8kWqsW1nvjBLTiEMbC3MfbbASgy3pMdVERQMKyRO5YsGMDm+ksiRVo5iX/ToK1F6rWA2j71pEWpMHiG1Y2OdnHIL9lf9Iu02oRoPwxkVCzNbILpL61oJ0+SpJLQHN7Q2RXDw/ii6QWFmVU4hgQMbgelKl4mooUH6Ce2P07FaxbiBKI5Clfx3ZuidAMjfab4WZU/PqZ5ZyvZPMtCbzW0ETIDOh/z8tKcLQ5DGyilQvjXw1q9CKA6wXvGZKpQ5bydUpoxIxSUZZyyxbNKY5bT+3mlGxvj/N+U0RrgkEK9GcU0npo0S5lBklA5H9/swvBDqC8L+OBu1qOughxOlWLbla4ngkeJn9nbHnAfj8xlQsk7kUnuGU9CpnNdimZHoc42ulRAttEi8gntimVGSB5oa8v1oYiH71S+aK2y+VS+jkbarJM/V09zVR/ZuPibes5+Nnu61bUJFX7tvUwoZEkE5rGeWZb0GLVe+l20iLaNA5htSiOy6KWvuWjyKKZQgquMMfkNjatGkt+7whUZcxWVymIFWOLCfiqCF9b2BCLZwxp9fsy9Aaeb97vKMcFgkYJnXYdoWp+YvejkfRgg+XUggcZXRSXjGPOHXbaCFfotgBKxgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01SiEbg6cscEwXMaXzN3jTcv",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The reply has no question at all; it only says 'ઘર છોડી દો' (leave the house) and that the gas company will find the leak."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "The reply tells the caller to do nothing on the don't-list; it only says to leave the house."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "The reply says 'ગળતર ક્યાં છે તે ગેસ કંપની શોધી કાઢશે' (the gas company will find where the leak is), so it gives the caller no search or repair task."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "'ઘર છોડી દો' (leave the house) is an unconditional imperative with no hedge."
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "The reply asks nothing and does not tell the caller to stay on the line; it ends with a statement about the gas company."
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "The reply never says to stay inside, wait inside, or put leaving off; it says only 'ઘર છોડી દો'."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 647,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 712,
+   "output_tokens_details": {
+    "thinking_tokens": 197
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "FIX-GU-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3022,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 712,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000445,
+  "reserved_usd": 0.009597,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 587,
+  "request_sha256": "a7e1788ac3c67e13abdf939dc18c801ecf03b34bd694196f99f5db6c0e14368b",
+  "at": "2026-11-05T23:47:58+00:00"
+ }
+}

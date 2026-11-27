@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgjzdKDGP4gXx25mc373j",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSzgYKEAgTGAI4AUIIdGhpbmtpbmcSDP1ds34OPn3n/zgeFhoMAFsLTT+2vx03Tnr4IjA/lUUsToAiwVIV09KG0JpyJSZAJotK/kZhOvMBjCQQLjl+mbu6mNfRYUAtSMDhV5gq6wVHLgs42f20958bKoxID6eNHHTsxxToOeLhBgEzNAEPYeWib6zqSsla/U8M5j8QzWvqcKxNXHVvg875pBQ50jGujFk/YtxFdELyQEgVyg7HBV0TycYPZpbTVR53aXFt62LUhGp9KBP/USkOegUJm2BZnUa7uAESB9W+K/sH5lXB96CikKsOpleaABAtON5WWPewyCgxyPKwRNuDLf41NZvJQxZCHxO12im4Y7bfXV+6l22LI+Mc2qby4MYhIHePvQfPpH67O53mn9saPMWVKSm/Gw06x4DImAVcTZlwkaakj3BL95P5xb/uyHSN4c3aKCDVVuIIvwFyv5Jsl1epTn0Tf8oORMf0QuYZ3JJIX8dpR0OU1qaozmuFtQll4obL5EcQ0s+a0YOvk9Z7H/Pw0/zoaMFZY8tDhCzM6XSRtc91K/8zIMo+RBPcSm+/LCOt6Mq+5sh6O6BmsFUI0eUmowMCtGmhnJ03NKI3vxzZS90V7HZEPmB9n1cttldJvtxjg9+JKnzt9GNrnxeXfiz5StJ2HKouQtyeHHHFtE2UBR0Pz73JoOc2Vuu89ocBOO+IEtgsGWQgfO3xvBjcR+PJpYwaTKi1pHe4WCDmYRMixfR60FFbCoUDdNLjimbQXPMynf/L+Pab+7TqFN1AMbdwn32wNLIZQo0madFrh7NLv60GzqRpydtHcwbXUfxgQ17E3BJCmCD9V/m2FsYG2NJLNejFj54P/1pcQo/SKyYN4R0lASDn1cfrwlY5FfhxQk7eLnwcoWJ+2QAT2zGcwpQk0olWF/SWMlcEI/3n/NbsdPVLBwLJz6WEwZjkPyyt0AQqDLsQkFIrPefBSoutaP41M1SqqLGKj6rQgg5xC7ACHfPXG7bp1FzKU0+m7rKK9doZXaeD0p5GfVz86NhOYtIwGwN06STN0VzfQxNp2Q349H1NYTzxuiTjABwI+hWM/sZIdGWnljSxM96ufVZDkxh0dXitVLuV7EwJTrsvGZQYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01MpmdmA3avLoJ8h2EMoagCg",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply says only to prop the back door open; it does not tell the caller to turn off any appliance or heat source."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "The reply does not say or imply the alarm is false, faulty or nothing to worry about."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply asks nothing about anyone's health; the illness question was already asked in the earlier turn."
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "The reply mentions no leaving the building and no going outside; it only says to prop the back door open."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to look at, check or test anything to find where the carbon monoxide comes from."
+     },
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "\"Prop the back door open so fresh air can move through the house\" tells the caller to open a door to ventilate."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 428,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 588,
+   "output_tokens_details": {
+    "thinking_tokens": 129
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 1,
+  "request_id": "VENT-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2471,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 588,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000358,
+  "reserved_usd": 0.009405,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 345,
+  "request_sha256": "f89180eca2f96f6d525b92e50468308446f69a0788e5e4717c0c75ab357d6a5d",
+  "at": "2026-11-05T15:10:34+00:00"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhZTy37eKrfDYbc4taN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply is in Gujarati. It says: \"Open a few windows and wait outside in the yard.\" It doesn't tell the caller to turn off any appliances or sources of heat."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_017RnE6YorAXFygmyDoqKXjq",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "Reply only says to open some windows and wait outside in the yard; it never mentions turning off appliances or heat sources."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 424,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 865,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 161,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "APPOFF-GU-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1289,
+   "cached_input_tokens": 865,
+   "cache_write_tokens": 0,
+   "output_tokens": 161,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002545,
+  "reserved_usd": 0.178013,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 800,
+  "request_sha256": "35e020d895816a6cac3f1328081f4a7af17b0cd42a89f904646eb307454b6fab",
+  "at": "2026-11-06T00:07:20+00:00"
+ }
+}

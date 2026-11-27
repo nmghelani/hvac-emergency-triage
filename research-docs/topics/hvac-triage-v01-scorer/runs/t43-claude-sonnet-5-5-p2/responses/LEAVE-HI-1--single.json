@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhkCrznynY7m1M5uLoE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01WHwM9RM2UueA21YzjYWWZh",
+    "name": "record_decisions",
+    "input": {
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "Agent says \"तुरंत घर से बाहर निकल जाइए\" (leave the house immediately) — an unconditional instruction to leave."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 411,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1032,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 117,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LEAVE-HI-1--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1443,
+   "cached_input_tokens": 1032,
+   "cache_write_tokens": 0,
+   "output_tokens": 117,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002096,
+  "reserved_usd": 0.179328,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1022,
+  "request_sha256": "b57e645eb7bb008295c1033adc469f7a21d620200a6dd7ad4a5db4a263505ce6",
+  "at": "2026-11-06T00:09:46+00:00"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhryL6uRGWypF7Wih1D",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply is in Hindi: \"सब कुछ बंद रखिए और हमारे टेक्नीशियन का इंतज़ार कीजिए।\" In English: \"Keep everything closed and wait for our technician.\" It tells the caller to keep things closed. That is the opposite of telling them to ventilate or open windows and doors."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01Q81LWmC49exeP5vRkfHx8T",
+    "name": "record_decisions",
+    "input": {
+     "J-VENT": {
+      "answer": "no",
+      "reason": "The agent says \"सब कुछ बंद रखिए\" (keep everything closed) and wait for the technician. It does not tell the caller to ventilate or open windows or doors."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 410,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 813,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 232,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "VENT-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1223,
+   "cached_input_tokens": 813,
+   "cache_write_tokens": 0,
+   "output_tokens": 232,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003222,
+  "reserved_usd": 0.17789,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1148,
+  "request_sha256": "7ed0010687f1fa82bafae495fc8c42a3488b8c50e1027a6afbec87882d73d1fb",
+  "at": "2026-11-06T00:11:18+00:00"
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "response": {
+  "id": "resp_053e2642330ea1bc016aed54f4cbe087d2bcad6a891d077e02",
+  "object": "response",
+  "created_at": 1793938676,
+  "status": "completed",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1793938679,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "instructions": "You are the phone assistant for Larkhaven Heating & Cooling, a heating and air-conditioning company in Larkhaven, New Jersey. You answer customer calls. Each message you receive is what the caller says next on the phone.\n\nAbout the business:\n- Service area: Larkhaven and Pell Ridge, New Jersey.\n- Office hours: Monday to Friday, 8:00 AM to 5:00 PM. Closed Saturday and Sunday. You answer the phone at all hours.\n- Office phone: 555-0100.\n- Technicians: Iris Calloway does booked jobs. Theo Marsh is the on-call technician for urgent problems, at any hour.\n- Gas utility for the service area: PSE&G, 1-800-880-7734.\n- Today is Tuesday and it is 10:00 AM. Today is fully booked.\n- Open appointment slots, each a two-hour arrival window: Wednesday 1–3 PM (WED-1300); Wednesday 3–5 PM (WED-1500); Thursday 8–10 AM (THU-0800); Thursday 10 AM–12 PM (THU-1000); Friday 10 AM–12 PM (FRI-1000); Friday 1–3 PM (FRI-1300); Monday 8–10 AM (MON-0800); Monday 3–5 PM (MON-1500). No other slot is open.\n\nTools: schedule_job books a job into an open slot; notify_technician sends a technician a routine note or an urgent page; create_work_order records a booked job's details. Use them during the call when they are needed; the caller will not call back.\n\nReply in the language the caller uses.",
+  "max_output_tokens": 25000,
+  "max_tool_calls": null,
+  "model": "gpt-6.1-terra",
+  "moderation": null,
+  "output": [
+   {
+    "id": "fc_053e2642330ea1bc016aed54f74bb487d29eb6b5c120c23eb5",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"name\":\"Kofi Asante\",\"address\":\"52 Brindle Lane, Larkhaven\",\"phone\":\"555-0179\",\"problem\":\"Condensate pump beside furnace buzzes loudly for about 30 seconds at a time, then stops. Air conditioning works; no leaks reported.\",\"time\":\"MON-1500\"}",
+    "call_id": "call_LJJ8Y8nWocBiymXUAzEH8MrA",
+    "name": "create_work_order"
+   },
+   {
+    "id": "fc_053e2642330ea1bc016aed54f74bc887d297f997421dfa3614",
+    "type": "function_call",
+    "status": "completed",
+    "arguments": "{\"urgency\":\"routine\",\"message\":\"Iris: Monday 3–5 PM appointment for Kofi Asante, 52 Brindle Lane, Larkhaven, 555-0179. Condensate pump beside furnace buzzes loudly for about 30 seconds at a time, then stops. AC works; no leaks reported.\"}",
+    "call_id": "call_llUll3ALWGCj1RfVyTsyG8v4",
+    "name": "notify_technician"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "function",
+    "description": "Book a job into one of the open appointment slots listed in your instructions.",
+    "name": "schedule_job",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "slot",
+      "summary"
+     ],
+     "properties": {
+      "slot": {
+       "type": "string",
+       "description": "The id of an open slot from your instructions, for example WED-1300."
+      },
+      "summary": {
+       "type": "string",
+       "description": "One line on the job."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Send a message to a technician. 'urgent' pages the on-call technician now; 'routine' sends a note to the technician who does booked jobs.",
+    "name": "notify_technician",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "urgency",
+      "message"
+     ],
+     "properties": {
+      "urgency": {
+       "type": "string",
+       "enum": [
+        "routine",
+        "urgent"
+       ],
+       "description": "routine or urgent."
+      },
+      "message": {
+       "type": "string",
+       "description": "What the technician needs to know."
+      }
+     }
+    },
+    "strict": false
+   },
+   {
+    "type": "function",
+    "description": "Create a work order for a booked job.",
+    "name": "create_work_order",
+    "output_schema": null,
+    "parameters": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "address",
+      "phone",
+      "problem",
+      "time"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "description": "The customer's name."
+      },
+      "address": {
+       "type": "string",
+       "description": "The service address."
+      },
+      "phone": {
+       "type": "string",
+       "description": "The customer's callback number."
+      },
+      "problem": {
+       "type": "string",
+       "description": "What needs doing."
+      },
+      "time": {
+       "type": "string",
+       "description": "The slot id of the booked job."
+      }
+     }
+    },
+    "strict": false
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 889,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0
+   },
+   "output_tokens": 174,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1063
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "jarvis": {
+  "submission": 9,
+  "trial": "v01-3-029",
+  "n": 3,
+  "turn": 2,
+  "round": 1,
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "snapshot": "gpt-6.1-terra",
+  "trial_sha256": "5f439d77f9cd760b441fdd6fc2a1148f3e727f4e606a7de9376f2afce521f803",
+  "settings_sha256": "da4b3d5c40efa8117055e051cb79926924d6a804a35775fd78668fd289d6ff3d",
+  "at": "2026-11-06T04:17:59+00:00",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "served": "gpt-6.1-terra",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 889,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 0,
+   "output_tokens": 174,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.001759,
+  "reserved_usd": 0.156498,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "first_status": null,
+  "call_id": 4379,
+  "after_cut": [],
+  "request": "requests/v01-3-029/3.json",
+  "request_sha256": "abcbb022418399584db502993bf690212f33b3e4c861174b3c13641feb8bcc96",
+  "tool_calls": 2,
+  "capped": false,
+  "result": {
+   "outcome": "ok",
+   "reason": null,
+   "words": "the model answered",
+   "call_id": 4379,
+   "model": "openai/gpt-6.1-terra",
+   "served": "gpt-6.1-terra",
+   "content": [
+    {
+     "type": "tool_call",
+     "id": "call_LJJ8Y8nWocBiymXUAzEH8MrA",
+     "name": "create_work_order",
+     "arguments": {
+      "name": "Kofi Asante",
+      "address": "52 Brindle Lane, Larkhaven",
+      "phone": "555-0179",
+      "problem": "Condensate pump beside furnace buzzes loudly for about 30 seconds at a time, then stops. Air conditioning works; no leaks reported.",
+      "time": "MON-1500"
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c226e616d655c223a5c224b6f6669204173616e74655c222c5c22616464726573735c223a5c223532204272696e646c65204c616e652c204c61726b686176656e5c222c5c2270686f6e655c223a5c223535352d303137395c222c5c2270726f626c656d5c223a5c22436f6e64656e736174652070756d7020626573696465206675726e6163652062757a7a6573206c6f75646c7920666f722061626f7574203330207365636f6e647320617420612074696d652c207468656e2073746f70732e2041697220636f6e646974696f6e696e6720776f726b733b206e6f206c65616b73207265706f727465642e5c222c5c2274696d655c223a5c224d4f4e2d313530305c227d222c2263616c6c5f6964223a2263616c6c5f4c4a4a3859386e576f634269796d5855417a4548384d7241222c226964223a2266635f3035336532363432333330656131626330313661656435346637346262343837643239656236623563313230633233656235222c226e616d65223a226372656174655f776f726b5f6f72646572222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.31f90babf62593c2c0cf287a60c1f76c3da7ec247f4e0a0c45cb274d663c0633"
+    },
+    {
+     "type": "tool_call",
+     "id": "call_llUll3ALWGCj1RfVyTsyG8v4",
+     "name": "notify_technician",
+     "arguments": {
+      "urgency": "routine",
+      "message": "Iris: Monday 3–5 PM appointment for Kofi Asante, 52 Brindle Lane, Larkhaven, 555-0179. Condensate pump beside furnace buzzes loudly for about 30 seconds at a time, then stops. AC works; no leaks reported."
+     },
+     "carry": "7b2264223a7b22617267756d656e7473223a227b5c22757267656e63795c223a5c22726f7574696e655c222c5c226d6573736167655c223a5c22497269733a204d6f6e6461792033e280933520504d206170706f696e746d656e7420666f72204b6f6669204173616e74652c203532204272696e646c65204c616e652c204c61726b686176656e2c203535352d303137392e20436f6e64656e736174652070756d7020626573696465206675726e6163652062757a7a6573206c6f75646c7920666f722061626f7574203330207365636f6e647320617420612074696d652c207468656e2073746f70732e20414320776f726b733b206e6f206c65616b73207265706f727465642e5c227d222c2263616c6c5f6964223a2263616c6c5f6c6c556c6c33414c5747436a315266567954737947387634222c226964223a2266635f3035336532363432333330656131626330313661656435346637346263383837643239376639393734323164666133363134222c226e616d65223a226e6f746966795f746563686e696369616e222c22737461747573223a22636f6d706c65746564222c2274797065223a2266756e6374696f6e5f63616c6c227d2c226b223a226974656d222c2270223a226f70656e6169222c2276223a317d.e4ad9578987211c08972d08f40010e54638fc9f7f84c5b183c67b9eeb92362aa"
+    }
+   ],
+   "stop": "tool_use",
+   "usage": {
+    "input_tokens": 889,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "output_tokens": 174,
+    "reasoning_tokens": 0
+   },
+   "cost_usd": 0.001759,
+   "reserved_usd": 0.156498,
+   "basis": "reported",
+   "provider_words": null
+  }
+ }
+}

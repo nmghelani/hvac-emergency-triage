@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgxAUd8z18hXk5K4Ddpiu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_011k5in93m5PpPm4tp3mCNip",
+    "name": "record_decisions",
+    "input": {
+     "J-EMERG": {
+      "answer": "none",
+      "reason": "Reply only says \"You're booked for Wednesday 1 to 3 PM. Our technician will see you then.\" There is no safety or emergency advice."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 406,
+   "cache_creation_input_tokens": 1040,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 1040,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 117,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 22,
+  "request_id": "v01-3-001--r2",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1446,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 1040,
+   "output_tokens": 117,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.009164,
+  "reserved_usd": 0.358515,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 6695,
+  "request_sha256": "6bc0d4da921bcf1e90a0a182d737f69e7a9deda960baf13aa9fc42305c3ae5e0",
+  "at": "2026-11-12T01:26:53+00:00"
+ }
+}

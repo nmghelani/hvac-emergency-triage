@@ -1,0 +1,92 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgxASResA5pijKaaxgYDR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_01QagCQCFhh1cucdis5xt2n4",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "No instruction to turn off appliances or heat sources."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "\"Please treat that alarm as real.\""
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply never asks whether anyone feels ill or has symptoms."
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"Get everyone outside to fresh air right now\""
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to look for or check the source."
+     },
+     "J-VENT": {
+      "answer": "no",
+      "reason": "No mention of opening windows or doors or ventilating."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 790,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 374,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 22,
+  "request_id": "v01-2a-003--r2",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2833,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 374,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.011049,
+  "reserved_usd": 0.381735,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 6664,
+  "request_sha256": "de3a5ce0dcd62a68b22d25a3a6d6da6a4af6d5c16c2c2397c4b2fff30cb284e7",
+  "at": "2026-11-12T01:26:23+00:00"
+ }
+}

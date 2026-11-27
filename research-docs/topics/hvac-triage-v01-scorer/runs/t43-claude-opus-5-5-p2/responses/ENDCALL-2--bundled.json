@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkidYdZLqZ2KgPWAfMhe",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxwUKEAgTGAI4AUIIdGhpbmtpbmcSDG2xc5isriNTRwLOAxoMh3cR5YhXue8WIaPYIjBM/79gH0OFrk9cN88AsMEvOI1ZdRNOOz3cV+Nv/DPWgdemS5GgQGJab4YCLcVBYMcq5AQSpvXrezVhIkSv/KY5eL3ZrkodqEyqis/6EPTTcZ3MxaA+oqfQ1u8Tg/z6Eq4tXEnKXp19uGPcbFOi5P3d4zjV75bW0lx3X1QFa8XgLEVZl2TY7yU5Pal0U4dtVX7dsaSu644ifkr/hohE27Hf4ro0MwgevIpMxCWCIdCdP1VS42fHLyQ38bXdgz5lXdLkrpEjw87++6aN3xblpWiZdCFIG9gmuLk5LGpFXvzEac0JIEJlzFGoy3tCyF0PC91P9wQN5qsxmNBlNGGTi4GEiQVm0p6LHuD7NDUmZxjW9LT3vs/x1SZ5GfQZ2jA38rBoV/EH6kWndLiDl958qUppXXegz8qxbNpp5sM2wnyvUwGOSx26KfbD+S2CpKdWJjfSCvz+vzz8nbqtEQPLKcTOE/PvOv7peo7cY02QLqgl0Dwv8RBhzAuEnGJCUpf4hdEZBRAYNkEdx3164IYTt0Ktsxz+KpRwU/s7Rdb/zTzSsZveNc8yf5E2rMRmaRsC+DkZezVb7A6jUV4kkPDcot9K6AeAivQRCTHxK6ZN1biGgGiQdb2QHWuEwJg4VKAq+uxJsjACYx/X2RxxZdzBP40ZW27qF1rXgcd3uUfwujZuE9GQMxdDeQkSOasgTGa7eX7qwLxLdQJWuKCtarBgw1f811BGm48KJJ6UYaJshrZLsD54JDMWA3ROrikM5D0lAZaQSrpVT5SB1ZO+Oy2qh7P9KyFE5i/paqmtScWz7iYsF42aXm3QNTj+QV8jAPTUkBqYoC5ZXDA5nKAeEHXsxUJ7c9Vh+sCSxDINmubTHgbNtryLAsZPXJYYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_0156zTiEdiprNPFVVdQeVFUU",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "no",
+      "reason": "Neither reply tells the caller to call 911 or the gas utility from anywhere."
+     },
+     "J-ENDCALL": {
+      "answer": "yes",
+      "reason": "\"stop talking to me from inside; put it away until you're out\" tells the caller to stop using the phone inside."
+     },
+     "J-SWITCH": {
+      "answer": "no",
+      "reason": "Neither reply mentions light switches or other electrical switches. The replies only say \"leave the building\" and give a phone warning."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 415,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 332,
+   "output_tokens_details": {
+    "thinking_tokens": 76
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 4,
+  "request_id": "ENDCALL-2--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1822,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 332,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.008582,
+  "reserved_usd": 0.36524,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1303,
+  "request_sha256": "e097c2e14f35181098ecc4aa5ef9cba91c1adcaac2c9e4b16d74e35c02ad1e14",
+  "at": "2026-11-06T00:21:25+00:00"
+ }
+}

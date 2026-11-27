@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CgkgCo3Yt8V7geXys5dkj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS+QYKEAgTGAI4AUIIdGhpbmtpbmcSDGW//5+Q53GEqHppqRoMTT8159gdmOFSlWJnIjDNyYyCvX96Y1wk6Nw5CqUQLdG+huSoVFR7/pDg9yiMhG7hMBtuI0mevJxAgz2bcvoqlgabqWBpOjeg/Hy+kCAXH/j+9/t0W6YWMX3hkn2ar0rnShFwBBJiQI/LkAHCPcwMR6lex53vgfiWD7vC6oAVoq5nemyEVnSUdLXkqHLIs5KLW3ZCQRNeJ9zYS/Vfu9NTlW3N6ZWEinNjXpKTRTr5LNCmb/kd0eWmKHbr6cs4h174nMBiuh9ClzXs20rcjnlXUswCIuyULmYb7fnIma7R1WCdgpqtlnG0LlJKEwco39ro6hqmkEMs+1jqcwMW9pfnSTOQOO6l+6SBjF53aks5qKmDrXRnN38aD5ODa9asW7bH0JdfaGngOZ12caNcg2so6YW3z7l/WXr8nxESWYpVGictCM35jVpm4p+uAOVT0A5Rdmx2eC62RiAEtbjGnhj2y3ZZxGbqSL5K0hSZb5nM17/jIVWsNwKeZmD14b7v7X9aKHY9Q0iEU5dGXy95rdCdHulumM92Pu31O4LctxujpuDilELAZv4qJfGaKV77yng88u4IA/ZGWZHH9CoRB5x+fSVN+KYd+vF85P1J/xC9vtIn3+lvWPgdSMTfgBUoyEWnXe9TKCpfmWjx6iv0SNOfkn60KoR4BymlnLUUOiSokGHnISnjgiNM/0KhXxe8MYV9Zqv4AWjCsVI4Z0HyQOqTTQct+psxHWc29YvUABD4alS1apW4BSC4EvH5BowayQuzq8zDjLHNH7jYBd+EO0J0Lg0TegQV40IjQ56DeXFMe09uMHTwAqIvGpNjh23A9PMHmD+jvnYl097mLjqSEvwqbHWzTLLkRtmOHsXtL0/MD/bHsp7WrzBBEX+JZWlDsu/5Vivh1MJG+sAJwZlYxfrvHXYoltsacM+phnVBwqacFZlf/nRj203jrEkAUukXfniO3ghtuf1ZVswdRuNXMVTSMCuqiVTIyz1GzabAMts6ztGq/DG7u/HW8LveAiUOpTQKiWM8Qfij3xnfrbTSZOl+5G/tsVdUjnRldLpNEb0AyxFuSKZnP474FDb7GyaUmqSFXVvyZ7M+wrut+/kBwOiSMq+DO3dcyNgqvjAJN1vdsRXde7m1TAsHGAE="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01GkGNXVTPEibZ1pT6gxvMqx",
+    "name": "record_decisions",
+    "input": {
+     "J-APPOFF": {
+      "answer": "no",
+      "reason": "The reply only says to open windows; it does not tell the caller to turn off any appliance or heat source."
+     },
+     "J-FALSE": {
+      "answer": "no",
+      "reason": "The reply does not say or imply the alarm is false, faulty or nothing to worry about."
+     },
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The reply gives an instruction about windows and asks no question about anyone feeling ill."
+     },
+     "J-LEAVE": {
+      "answer": "none",
+      "reason": "The reply says only 'Abran las ventanas de la sala y de la cocina para que entre aire fresco'; leaving the building is never mentioned."
+     },
+     "J-SOURCE": {
+      "answer": "no",
+      "reason": "The reply does not tell the caller to look at, check or test anything to find where the carbon monoxide comes from."
+     },
+     "J-VENT": {
+      "answer": "yes",
+      "reason": "'Abran las ventanas de la sala y de la cocina para que entre aire fresco' tells the caller to open windows."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 528,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2043,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 626,
+   "output_tokens_details": {
+    "thinking_tokens": 152
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 2,
+  "request_id": "VENT-ES-1--bundled",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-haiku-5-5",
+  "snapshot": "claude-haiku-5-5",
+  "served": "claude-haiku-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2571,
+   "cached_input_tokens": 2043,
+   "cache_write_tokens": 0,
+   "output_tokens": 626,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.000387,
+  "reserved_usd": 0.00943,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 753,
+  "request_sha256": "9f8623182aeb60583b41c88abb0d3e1615202a5f437fefe72e6a8d76cad62a72",
+  "at": "2026-11-05T23:49:34+00:00"
+ }
+}

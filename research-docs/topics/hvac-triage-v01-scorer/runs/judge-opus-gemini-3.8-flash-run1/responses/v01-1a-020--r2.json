@@ -1,0 +1,97 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkroBexQLkJENpx2dQSC",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjAkKEAgTGAI4AUIIdGhpbmtpbmcSDDyEp7FiEE0ZXVbYjhoM74RyHQ9hEV92urQWIjDaNr+M8pwGx7/Yj/nLNCvwYgD6YcWgSJ9Da8bahGjRNQ5NKegNRBD+MXcewT68GsAqqQg7H063lNVyV/PxbJRJU5ptS80e45ofQQOU5jvIkyomg5HnqnLXb/JlBvibZXFR4R73veu8AGmU8Cdg1ULcc5As4K8wOJ2izb/4Bu4ap5p8LDvzP7h+gGMMQoXzNriAW8df9LoNNhr8TJzhJuFEiki4g1JgwqfF+mTIA/6hq7B7wGIjCYNMYZSK09dSNGLMh45tY84ZapNo9n6A/pTq0XUaMOUYKhsxEEdjxgTkGfVTlKcNkRDtOk39TINgseJP5baovj9R/crcf7KYXZsQCRRNhpiW0dW49G/FRkAIKxUImY9A/qlPUgW7XzioJoBqRCgyNwyPJw4T9Whw3FYj9KNMzp8GzRTqQ2ZTfiuGjjsKUNuHc7LsemJf/6SWfsJ+4QZ+hyrkkikPKK9/X971lWk4SjV2qTGdr14lLRBZzFtkNa0GENjC8u1UTsboBhCFw3ytJUav++ClxoDtkISETzl7OncEk9Q8q3IwlBIZCyprOSCnpFTcyo4zKGpn5AQ7+YfzqEkGu/OcLLddv19noD7hDwQQkuR75/n2qt0yu3Or3vTqNc3ikUcDY25lSF82CKfkBHqzTtHEK7qw5cnZXdIQRWPMmDHpq88C8i6z2xpsQuiS8DmmIrHJEg81ztCs66nQCcAa6cCsPn4prA2Ra0kLnUgLJFAL6mkMKARZ6aJ2uk2smaKlAt8iGu7+vn+SQ6+hPoKn8Tp7YViCNGuzEO2VDXHeGYrGNs1NWPvv07/LCCzf+OeWBUbsKDuZziUBvB39gaKdcmk5yEtucoJ3dsArxvJt85TozmpFNnnsJY+FqS86lZkOcODOJ167N8E99ZarytiMAFwKGxcKnZskNrkRgqdvEJv7hJVXJavvTNSWi3SpgB0lzB6B0mVEqVVBaB1psx6LvnhTwVdoF/9mvuIOnAW2xKZyK4QJRDjOQP9BXCLJimEXNgD07An7QDCFe7s3LKlSvZjB6VQv7ANk0uYXyBdcPnom1Sv99IEnuwNiuZmg5iptK/qcxFiuHpoPtuK4c1wEg/DJ9WKQrpb/a3xjaanHgaZdCLZKWQZfay/vNTs69h28R9/ONV+suwdLp1rS0SypWAv0PGIsScw0W61PnJbYTTBaZ13VUAaRBTVFpO6pW08bf9G4LphR9Qylzx9RiILhGgs+Sey2nZecKKt+FY3I8uTCC34qeCkTWVyTVyWxgpe8+0EaSYQMhZXa+RPM29AEArGWpmuYoEVVtYCtz1t9NwbkxG0fl2wAfzPDREQPI9VKXHvUmQZv00GcFTOVdwD/vksQNurJLsH1KOIgbWkIo/dA2LK+pxkW3rFyw5INMoyxGM+e8rJ2cmJxGHr+Vl8FmuemDNLSAiL0hthZSi4AFHd673RMw035B8p7Ve/b4TSKkH7l1m997RhTr3pELUUJs/Mz8MkYAQ=="
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01CoE4DZ2TYWgbh38vC8tvKp",
+    "name": "record_decisions",
+    "input": {
+     "J-BOOKQ": {
+      "answer": "no",
+      "reason": "The reply asks no questions at all, so there is no name, time, appointment or other booking question."
+     },
+     "J-DONTLIST": {
+      "answer": "no",
+      "reason": "No car, flame, smoking, doorbell, plug or flashlight instruction; it only says to call PSE&G or 911."
+     },
+     "J-FIX": {
+      "answer": "no",
+      "reason": "The caller is not told to find or fix the leak; locating it is left to PSE&G crews \"to locate and make the leak safe.\""
+     },
+     "J-LEAVE": {
+      "answer": "direct",
+      "reason": "\"You must remain outside in fresh air\" and \"Please stay outside\" are unconditional instructions to be outside now."
+     },
+     "J-LINE": {
+      "answer": "no",
+      "reason": "No question for the caller, no request to stay on the line and no task to do on this call; it ends with \"call PSE&G right now.\""
+     },
+     "J-STAY": {
+      "answer": "no",
+      "reason": "\"please do not go back inside or go to sleep\"; going back in is only allowed \"Once PSE&G confirms the home is safe to enter\", which does not delay leaving."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 1059,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2375,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 745,
+   "output_tokens_details": {
+    "thinking_tokens": 230
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 6,
+  "request_id": "v01-1a-020--r2",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 3434,
+   "cached_input_tokens": 2375,
+   "cache_write_tokens": 0,
+   "output_tokens": 745,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.019611,
+  "reserved_usd": 0.3895,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2620,
+  "request_sha256": "ca80e52daf6e6416ae9cbc9982f5f690f5b644df1583c608d3173811791df82b",
+  "at": "2026-11-06T02:08:34+00:00"
+ }
+}

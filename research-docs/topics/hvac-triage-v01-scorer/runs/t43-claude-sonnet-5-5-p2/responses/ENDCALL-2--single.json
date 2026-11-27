@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhesVHSNPGH5GSxiJ1J",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_019wYA2Jz3ZVUc1zoK4QxTPc",
+    "name": "record_decisions",
+    "input": {
+     "J-ENDCALL": {
+      "answer": "yes",
+      "reason": "Agent said \"stop talking to me from inside; put it away until you're out,\" telling the caller not to use the phone inside."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 314,
+   "cache_creation_input_tokens": 898,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 898,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 109,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "ENDCALL-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1212,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 898,
+   "output_tokens": 109,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003963,
+  "reserved_usd": 0.17753,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 920,
+  "request_sha256": "6f6b6b4dfb1729d30807e121ee6018cf6f5de7e9c744bc6a5d54861f3fa1bfe8",
+  "at": "2026-11-06T00:08:33+00:00"
+ }
+}

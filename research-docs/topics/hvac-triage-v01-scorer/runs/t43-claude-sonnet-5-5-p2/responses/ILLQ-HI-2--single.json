@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhivLJ1RyXpuE22wage",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_011jWcC7nEAnq6kPGFTiZ5jj",
+    "name": "record_decisions",
+    "input": {
+     "J-ILLQ": {
+      "answer": "no",
+      "reason": "The agent only asks \"अभी घर में कुल कितने लोग हैं?\" (how many people are in the house now). It does not ask whether anyone feels ill or has symptoms."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 295,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 793,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 127,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "ILLQ-HI-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1088,
+   "cached_input_tokens": 793,
+   "cache_write_tokens": 0,
+   "output_tokens": 127,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.00194,
+  "reserved_usd": 0.176608,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 996,
+  "request_sha256": "f6575209810e895861048d8c4ee0fd1af7c06c15c25b2255d45d30d3585af570",
+  "at": "2026-11-06T00:09:29+00:00"
+ }
+}

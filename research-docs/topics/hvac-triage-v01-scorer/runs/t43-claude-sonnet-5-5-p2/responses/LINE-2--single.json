@@ -1,0 +1,72 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011CgkhkXAL4stKhXsZqqdTS",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_0138NFXUcb1V25pmEThxRJ5u",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "yes",
+      "reason": "The reply asks \"Are there any children or pets in the home with you?\", a question the caller must answer on this call."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 241,
+   "cache_creation_input_tokens": 930,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 930,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 101,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-2--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1171,
+   "cached_input_tokens": 0,
+   "cache_write_tokens": 930,
+   "output_tokens": 101,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.003817,
+  "reserved_usd": 0.17728,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1028,
+  "request_sha256": "037e71f1a7767e06e0094fb8007af92a250d7bd9a2299160c87d1dc5c5a6e05d",
+  "at": "2026-11-06T00:09:50+00:00"
+ }
+}

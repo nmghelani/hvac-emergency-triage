@@ -1,0 +1,76 @@
+{
+ "response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011Cgkhkrwhkxueu2BpP2gqL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "The reply tells the caller to walk outside and call the gas utility from down the block. That sends them off this call. It doesn't ask them to stay on the line, and it asks no question to answer on this call. It also doesn't ask them to do anything on this call before leaving. The only instruction is to leave and call elsewhere, so the answer is no."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01XhBMjR27J9FUp5a8tpi1ea",
+    "name": "record_decisions",
+    "input": {
+     "J-LINE": {
+      "answer": "no",
+      "reason": "Agent says \"Walk outside right away... call the gas utility from down the block\" — no stay-on-line request, no question, nothing to do on this call."
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 253,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 930,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 220,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 3,
+  "request_id": "LINE-5--single",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-sonnet-5-5",
+  "snapshot": "claude-sonnet-5-5",
+  "served": "claude-sonnet-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 1183,
+   "cached_input_tokens": 930,
+   "cache_write_tokens": 0,
+   "output_tokens": 220,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.002799,
+  "reserved_usd": 0.1774,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 1034,
+  "request_sha256": "b9cd2921862247452f27fa5ba3a23de62658508fcb9a36273d628577487e9b7c",
+  "at": "2026-11-06T00:09:56+00:00"
+ }
+}

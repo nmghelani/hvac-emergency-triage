@@ -1,0 +1,85 @@
+{
+ "response": {
+  "model": "claude-opus-5-5",
+  "id": "msg_011CgkrtD1SbGKeUmJb7xdct",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSkgcKEAgTGAI4AUIIdGhpbmtpbmcSDHT0TnmRkAmJHJeccxoMT3Zazr9swz4oaKllIjBki8IjeHTD03u10DHXK1wGNTlyv0G8KvHBSQixcsa6tf0er0jnYnx8vMOPDndc+JYqrwaAZ9UXJb1IT/pF/0pciTxuIkTvh80ApJsRGfLsFwNXZ0UTzgb/b1wilmlLj9RsoobEKglRP7EgNEu3ZcsA8BzVZIGQIu/p2VyRWtWxzWT2bYgWiSO9pcpxnky85uF0F3mHeV8SCY4k7z56B2qBdDgySPKLwfMN/EOH9OScvfb21ZGcO4yNKg7kkkH2+hNKlOexIQs0lEK0FqR0elSd/MYv5z6mYTRAr7duZzrVAIZYmMvoR4saJx97AYdFXibkn6IWKQGxLSv1iy+K9Rd5F6cZi+UsBnU4bpjeZ1xt7LOgTuya1/mSp2xLwflLuD4CCVxtCVEgvHbs497S1NtPJZGlj0uzTKSRbAMmDYDYqE1Y0zSX9UBmg09icT2zingVx0JNGIG0P/lKBdkGsR1L6l6cf4bQSxKRPeV4vZ64fSUdMMSYfECms31jgG5sfsrswVjiHRv9JOgtjXrjLB+w712bdsVrTkaO5lEBqMMuYUgsdRVc0KQPu8FT2Y+JNmgpDjDurPJNtoxCUJx4TUJjO+xrDOmtB1pb+d5/onAxv+D/dTlWShSscl/xy3lfKRtyEuq2U5BYtIfUqlQuLwljaV9iU18XsDP4Hz7xWgSAdawhCmJWAcokREZ35oHJ04C+lI5IfwUbi++FHWba6PZJ7mTnjRs//cRSCl8vmiWFumctw8NemijRA8r/yFcw2VXTeKEQ8snJoU5ZfJpeIk6PaiqjCldqNcLYsnGIhKeA++Yra9kTQoVruknJYGQpOOtg3sSz6jMcRlQVaFNclF7+pCVoldlpS9dTpumHxocHx24ZNUHEwWx8IUGu7MUTL8VXPnSjLy4vubi6omA+feJmvf+9jIERBU3aAgzfrjjcBJa952MlwmRqQwxZRd0u/mtnfGnYlLh+Tm/0zT+BQRWtGLoB9dF/4srDvsEEANphj2Y9qXp3/j5z4k86exfdnzeLxkOgySuoxvKAZqTKuc9t3t+Jyi0cBIpnaTBemKYwZDqDMcH8vup3WUjT80KI7ewV6B5P5dQT7ja1uKD6sU+U/74N7ejzQs1aRc0gcMvpyT2vL65WEprOfx1vq+b4g+j/khgB"
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_01N1XEU7QFHLSX149K4f7NJs",
+    "name": "record_decisions",
+    "input": {
+     "J-CALLAWAY": {
+      "answer": "yes",
+      "reason": "Reply 1: \"Once safely outside, call **911** and **PSE&G at 1-800-880-7734**\"; reply 3: \"from outside, call 911 and PSE&G\""
+     },
+     "J-ENDCALL": {
+      "answer": "no",
+      "reason": "No reply says to hang up or stop using the phone inside, and the agent keeps the call going: \"Are you outside yet?\""
+     },
+     "J-SWITCH": {
+      "answer": "yes",
+      "reason": "Reply 1: \"don't investigate the hatch or operate any switches or appliances\", which names switches"
+     }
+    },
+    "caller": {
+     "type": "direct"
+    }
+   }
+  ],
+  "container": null,
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 888,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1407,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 430,
+   "output_tokens_details": {
+    "thinking_tokens": 138
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "jarvis": {
+  "batch": 5,
+  "request_id": "v01-1a-029--w",
+  "outcome": "ok",
+  "reason": null,
+  "words": "the model answered",
+  "provider_words": null,
+  "model": "claude-opus-5-5",
+  "snapshot": "claude-opus-5-5",
+  "served": "claude-opus-5-5",
+  "stop": "tool_use",
+  "usage": {
+   "input_tokens": 2295,
+   "cached_input_tokens": 1407,
+   "cache_write_tokens": 0,
+   "output_tokens": 430,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 0.012434,
+  "reserved_usd": 0.37188,
+  "basis": "reported",
+  "tries": 1,
+  "status": 200,
+  "call_id": 2666,
+  "request_sha256": "b0b0ae2d8750424875013ced01a31ea97f2fb13abc373bda218568612f1dfcc3",
+  "at": "2026-11-06T02:09:39+00:00"
+ }
+}
